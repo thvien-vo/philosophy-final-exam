@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ôn thi Triết học Mác – Lênin</title>
+<meta name="claude:search" content="Trang ôn thi trắc nghiệm môn Triết học Mác – Lênin (SP1031) của Trường Đại học Bách Khoa TP.HCM. Gồm phần ôn lý thuyết theo 3 chương với sơ đồ tư duy và thẻ hỏi đáp, cùng phần luyện đề: đề theo chương 20 câu 30 phút, đề thi thử 40 câu 50 phút và đề thi thật các kỳ trước. Giao diện nền trắng, chữ đề thi kiểu LaTeX, có đồng hồ đếm ngược, bảng câu hỏi và chấm điểm, xem lại đáp án như các trang luyện thi IELTS.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Mali:wght@500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:LM;src:url(https://cdn.jsdelivr.net/npm/latex.css@1.14.0/fonts/LM-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:LM;src:url(https://cdn.jsdelivr.net/npm/latex.css@1.14.0/fonts/LM-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:LM;src:url(https://cdn.jsdelivr.net/npm/latex.css@1.14.0/fonts/LM-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root,:root[data-theme]{color-scheme:light!important}
+:root{--bg:light-dark(#fff,#0e1014);--ink:light-dark(#111,#f1f1f1);--navy:light-dark(#0b2d8c,#9db6ff);--blue:light-dark(#1d5fd0,#7ea7ff);--line:light-dark(#c9ced8,#3a3f4a);--card:light-dark(#fff,#161a21);--ok:light-dark(#0f6b33,#6fd896);--bad:light-dark(#b0201a,#ff8b82);--warn:light-dark(#8a5300,#ffc066);--sel:light-dark(#eef2ff,#1b2547)}
+html,body{background:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.tex{font-family:LM,"Latin Modern Roman","CMU Serif","Times New Roman",serif}
+h1,h2,h3{line-height:1.12;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,label:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:light-dark(#fff,#0e1014);font-weight:700;text-decoration:none}
+.btn.o{background:transparent;color:var(--navy)}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:3px solid var(--navy);background:var(--bg);position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+.logo{width:46px;height:46px;border-radius:8px;background:#fff;padding:3px;flex:none}
+.brand{display:flex;flex-direction:column;margin-right:auto}
+.brand b{font-size:17px;color:var(--navy);font-weight:800}
+.brand span{font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:10px 14px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a[aria-current=page]{background:var(--navy);color:light-dark(#fff,#0e1014)}
+.who{font-size:14px;font-weight:700;border-left:2px solid var(--line);padding-left:14px}
+@media(max-width:700px){.who{display:none}header{position:static}.brand span{display:none}}
+</style>
+<header id="top">
+ <div class="wrap">
+  <img class="logo" src="logo.png" alt="Logo Trường Đại học Bách Khoa TP.HCM">
+  <div class="brand"><b>Ôn thi Triết học Mác – Lênin</b><span>SP1031 · Trường Đại học Bách Khoa – ĐHQG-HCM</span></div>
+  <nav aria-label="Chính">
+   <a href="#home" data-r="home">Trang chủ</a>
+   <a href="#ly-thuyet-1" data-r="ly">Lý thuyết</a>
+   <a href="#luyen-de" data-r="luyen">Luyện đề</a>
+  </nav>
+  <div class="who">Võ Nguyễn Thanh Viên</div>
+ </div>
+</header>
+
+<main>
+<style>
+.hero{padding-block:clamp(28px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:700;color:var(--ink)}
+.hero p{font-size:17px;max-width:60ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.sheet{border:2px solid var(--ink);border-radius:6px;background:var(--card);box-shadow:10px 10px 0 var(--navy);padding:22px 24px}
+.sheet .hd{display:flex;justify-content:space-between;gap:10px;border-bottom:1.5px solid var(--ink);padding-bottom:8px;margin-bottom:14px;font-size:14px;font-weight:700;flex-wrap:wrap}
+.sheet .tm{color:var(--navy)}
+.sheet .q{font-size:19px;margin:0 0 12px}
+.sheet ol{list-style:none;margin:0;padding:0;font-size:18px}
+.sheet li{padding:7px 10px;border:1.5px solid transparent;border-radius:6px}
+.sheet li.on{border-color:var(--navy);background:var(--sel)}
+.stats{border-block:1.5px solid var(--ink)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:22px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats b{display:block;font-size:clamp(30px,4vw,44px);color:var(--navy);line-height:1}
+.stats span{font-size:15px;font-weight:600}
+.paths{padding-block:clamp(28px,4vw,56px)}
+.paths .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.paths .wrap{grid-template-columns:minmax(0,1fr)}}
+.path{border:2px solid var(--ink);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--card)}
+.path h2{font-size:26px}
+.path ul{margin:0;padding-left:20px}
+.path .btn{align-self:flex-start;margin-top:auto}
+.note{font-size:14px;border-left:4px solid var(--warn);padding:8px 12px;margin-top:6px}
+</style>
+<section id="v-home" class="view">
+ <div class="hero"><div class="wrap">
+  <div>
+   <h1 class="tex">Ôn thi cuối kỳ<br>Triết học Mác – Lênin</h1>
+   <p>Học lý thuyết theo từng chương bằng sơ đồ tư duy, rồi luyện đề trắc nghiệm có giờ như phòng thi thật: đề theo chương, đề thi thử và đề thi các kỳ trước.</p>
+   <div class="cta"><a class="btn" href="#luyen-de">Vào luyện đề</a><a class="btn o" href="#ly-thuyet-1">Ôn lý thuyết</a></div>
+   <p id="prog" style="font-weight:600;margin-top:18px"></p>
+  </div>
+  <div class="sheet" aria-hidden="true">
+   <div class="hd"><span>HK211 · Câu 18 / 40</span><span class="tm">Còn lại 31:02</span></div>
+   <p class="q tex">Tư tưởng nôn nóng, đốt cháy giai đoạn phản ánh trực tiếp việc không vận dụng đúng quy luật nào?</p>
+   <ol class="tex">
+    <li class="on"><b>A.</b> Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại</li>
+    <li><b>B.</b> Quy luật thống nhất và đấu tranh của các mặt đối lập</li>
+    <li><b>C.</b> Quy luật phủ định của phủ định</li>
+    <li><b>D.</b> Quy luật mâu thuẫn</li>
+   </ol>
+  </div>
+ </div></div>
+ <div class="stats"><div class="wrap" id="stats"></div></div>
+ <div class="paths"><div class="wrap">
+  <div class="path"><h2>Ôn tập lý thuyết</h2><p>Ba chương theo giáo trình, mỗi chương có:</p><ul><li>Sơ đồ tư duy tóm tắt, bấm để mở rộng từng nhánh</li><li>Tóm tắt nội dung và mẹo làm bài</li><li>Thẻ hỏi – đáp để tự kiểm tra nhanh</li></ul><a class="btn o" href="#ly-thuyet-1">Mở Chương 1</a></div>
+  <div class="path"><h2>Luyện đề thi</h2><p>Toàn bộ là trắc nghiệm, có đồng hồ, chấm điểm thang 10 và xem lại đáp án có giải thích.</p><ul><li>Đề theo chương: 20 câu · 30 phút</li><li>Thi thử: 40 câu · 50 phút</li><li>Thi thật: HK243, HK233, HK211, HK203</li></ul><a class="btn" href="#luyen-de">Chọn đề</a></div>
+ </div></div>
+ <div class="wrap" style="padding-bottom:32px"><p class="note">Câu hỏi được tổng hợp nguyên văn từ đề thi các kỳ và tài liệu ôn tập. Đề cũ không có đáp án chính thức: đáp án và giải thích trên trang do người soạn giải theo giáo trình. Câu có nhãn <b>Đã sửa đáp án</b> là câu mà tài liệu gốc đánh sai; câu có nhãn <b>Nên đối chiếu</b> là câu còn có thể hiểu theo nhiều cách.</p></div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tabs button{min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tabs.sm button{border-width:1.5px;font-weight:600}
+.tabs.sm button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:light-dark(#fff,#0e1014)}
+.th-title{font-size:clamp(28px,4vw,40px);margin-top:26px}
+.hand{font-family:"Patrick Hand","Mali",cursive}
+.nb{background-color:#fff;background-image:linear-gradient(#dfe6f2 1px,transparent 1px),linear-gradient(90deg,#dfe6f2 1px,transparent 1px);background-size:26px 26px;border:2px solid #222;border-radius:14px;padding:clamp(14px,3vw,34px) clamp(12px,3vw,34px) clamp(14px,3vw,34px) clamp(30px,5vw,64px);position:relative}
+.nb::before{content:"";position:absolute;left:clamp(8px,1.6vw,20px);top:18px;bottom:18px;width:14px;background:radial-gradient(circle at 7px 7px,#fff 5px,#222 5.5px,#222 7px,transparent 7.5px) 0 0/14px 46px repeat-y}
+.page{font:20px/1.6 "Patrick Hand","Mali",cursive;color:#111;max-width:860px;margin:0 auto 34px}
+.page+.page{border-top:3px dashed #222;padding-top:26px}
+.page h2{font:700 clamp(24px,3.4vw,32px)/1.25 Mali,cursive;display:table;margin:0 0 6px;background:linear-gradient(transparent 52%,#ffd93b 52%,#ffd93b 92%,transparent 92%);padding:0 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.page h3{font:700 22px/1.3 Mali,cursive;color:#0b2d8c;margin:26px 0 8px;display:table;border-bottom:3px solid #0b2d8c;padding-bottom:2px}
+.page p{margin:8px 0}
+.page ul,.page ol{margin:6px 0;padding-left:26px}
+.page li{margin:3px 0}
+.page ul>li::marker{content:"✎ ";color:#0b2d8c}
+.page ul ul>li::marker{content:"→ ";color:#b0201a}
+.page strong{font-weight:700;color:#111;text-decoration:underline 2px #222;text-underline-offset:3px}
+.page em{font-style:normal;color:#0b2d8c}
+mark{color:#111;padding:0 4px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark.y{background:#ffd93b}mark.p{background:#ff9cbf}mark.g{background:#86dc98}
+.page table{border-collapse:separate;border-spacing:0;width:100%;margin:12px 0;font-size:19px;background:#fff;border:2px solid #222;border-radius:10px;overflow:hidden}
+.page th,.page td{border-bottom:1.5px solid #222;padding:8px 12px;text-align:left;vertical-align:top}
+.page td+td,.page th+th{border-left:1.5px solid #222}
+.page tr:last-child td{border-bottom:0}
+.page th{background:#0b2d8c;color:#fff;font:700 18px Mali,cursive}
+.page blockquote{margin:16px 0;padding:12px 16px 12px 18px;background:#fff6b0;border:2px solid #222;border-radius:6px;box-shadow:4px 4px 0 #222;transform:rotate(-.4deg)}
+.page blockquote::before{content:"Ghi nhớ";display:block;font:700 15px Mali,cursive;color:#b0201a;margin-bottom:2px}
+.page blockquote p{margin:0}
+.page:last-child{border:3px solid #b0201a;border-radius:12px;padding:20px 22px;background:#fff}
+.page:last-child h2{background:linear-gradient(transparent 52%,#ff9cbf 52%,#ff9cbf 92%,transparent 92%)}
+.tw{overflow-x:auto}
+.mmjump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.mmjump a{font:600 15px Mali,cursive;color:#111;text-decoration:none;border:2px solid #222;border-radius:20px;padding:6px 14px;background:#fff}
+.mmjump a:hover{background:#ffd93b}
+.mmh{font:700 clamp(22px,3vw,28px)/1.25 Mali,cursive;margin:30px 0 12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.mmh span{font:700 14px "Be Vietnam Pro",sans-serif;background:#0b2d8c;color:#fff;border-radius:6px;padding:4px 10px}
+.mmw{position:relative;border:2px solid #222;border-radius:14px;background:#fff;padding:28px 18px;overflow-x:auto}
+.mmg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr);gap:56px;align-items:center;min-width:980px;z-index:1}
+.mmside{display:flex;flex-direction:column;gap:26px}
+.mbr{display:flex;align-items:center;gap:44px}
+.mmside.l .mbr{flex-direction:row-reverse}
+.mbr>.blk{flex:none;width:158px}
+.kids{display:flex;flex-direction:column;gap:9px;flex:1}
+.blk{font:600 17px/1.3 Mali,cursive;color:#111;border:2.5px solid #222;border-radius:14px;padding:10px 12px;text-align:center;box-shadow:3px 3px 0 #222}
+.kid{font:19px/1.3 "Patrick Hand",cursive;color:#111;background:#fff;border:2px solid #222;border-left-width:9px;border-radius:10px;padding:6px 10px}
+.kid ul{margin:4px 0 0;padding-left:18px;font-size:17px}
+.kid li::marker{content:"• "}
+.ctr{font:700 22px/1.25 Mali,cursive;background:#0b2d8c;color:#fff;border:3px solid #222;border-radius:40px;padding:22px 16px;text-align:center;box-shadow:5px 5px 0 #222}
+.mmsvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+@media(max-width:820px){.mmw{overflow:visible;padding:18px 12px}.mmg{display:flex;flex-direction:column;gap:0;min-width:0}.ctr{order:-1}.mmsvg{display:none}.ctr{margin-bottom:18px}.mmside{gap:18px}.mmside.l{margin-bottom:18px}.mbr,.mmside.l .mbr{flex-direction:column;align-items:stretch;gap:10px}.mbr>.blk{width:auto;text-align:left}.kids{margin-left:18px;padding-left:16px;border-left:3px solid #222}.kid{position:relative}.kid::before{content:"";position:absolute;left:-19px;top:16px;width:16px;border-top:3px solid #222}}
+.fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.fc{border:2px solid var(--ink);border-radius:12px;padding:16px;background:var(--card);text-align:left;color:var(--ink);font-size:17px;min-height:120px;display:flex;flex-direction:column;gap:10px}
+.fc .a{border-top:1.5px dashed var(--ink);padding-top:10px;color:var(--navy);font-weight:700}
+.fc small{font-family:"Be Vietnam Pro",sans-serif;font-size:13px;font-weight:600}
+</style>
+<section id="v-ly" class="view hide"><div class="wrap">
+ <h1 class="th-title" id="lyT">Lý thuyết</h1>
+ <div class="tabs" role="tablist" id="chTabs"></div>
+ <div class="tabs sm" role="tablist" id="subTabs">
+  <button data-s="mm" aria-selected="true">Sơ đồ tư duy</button>
+  <button data-s="doc" aria-selected="false">Vở ghi tóm tắt</button>
+  <button data-s="fc" aria-selected="false">Thẻ hỏi – đáp</button>
+ </div>
+ <div id="p-mm"><div id="mmBox"></div></div>
+ <div id="p-doc" class="hide"><div class="nb" id="docBox"></div></div>
+ <div id="p-fc" class="hide"><p>Đọc câu hỏi, tự trả lời trong đầu rồi bấm vào thẻ để xem đáp án.</p><div class="fcs tex" id="fcBox"></div></div>
+ <div style="height:48px"></div>
+</div></section>
+
+<style>
+.ls h2{font-size:26px;margin:28px 0 6px}
+.lstabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:900px){.lstabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.lstabs{grid-template-columns:minmax(0,1fr)}}
+.hl{display:grid;gap:10px}
+.hr{display:grid;grid-template-columns:minmax(0,1.6fr) auto minmax(0,1.6fr) auto;gap:10px 18px;align-items:center;border:2px solid var(--ink);border-radius:12px;padding:12px 16px;background:var(--card)}
+@media(max-width:760px){.hr{grid-template-columns:minmax(0,1fr) auto}.hr .hc{grid-column:1/-1}.hr .btn{grid-column:1/-1}}
+.hm{display:flex;flex-direction:column}.hm b{font-size:17px}.hm span{font-size:14px;font-weight:600}
+.hs{font-weight:700}.hs b{font:700 30px LM,serif;color:var(--navy)}
+.hc{display:flex;flex-wrap:wrap;gap:6px}.hc i{font:700 13px "Be Vietnam Pro",sans-serif;font-style:normal;border:2px solid #111;border-radius:20px;padding:3px 10px}
+.hc .cr{background:#12813a;border-color:#12813a;color:#fff}.hc .cw{background:#c62828;border-color:#c62828;color:#fff}.hc .cn{background:#ffc400;border-color:#ffc400;color:#111}
+.lstabs a{display:flex;flex-direction:column;gap:2px;border:2px solid var(--ink);border-radius:12px;padding:14px 18px;color:var(--ink);text-decoration:none;background:var(--card);min-height:44px}
+.lstabs a b{font-size:19px}.lstabs a span{font-size:14px;font-weight:600}
+.lstabs a:hover{box-shadow:5px 5px 0 var(--navy)}
+.lstabs a[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:5px 5px 0 #111}
+.ls h3{font-size:18px;margin:20px 0 10px;color:var(--navy)}
+.ls .sub{margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.ex{border:2px solid var(--ink);border-radius:12px;padding:14px 16px;background:var(--card);color:var(--ink);text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.ex:hover{border-color:var(--navy);box-shadow:5px 5px 0 var(--navy)}
+.ex b{font-size:17px}
+.ex span{font-size:14px;font-weight:500}
+.ex .sc{font-weight:700;color:var(--ok)}
+.ex .sc.no{color:var(--ink);font-weight:500}
+</style>
+<section id="v-luyen" class="view hide"><div class="wrap ls">
+ <h1 class="th-title">Luyện đề thi</h1>
+ <p>Chọn một đề để bắt đầu. Điểm cao nhất của mỗi đề được lưu trên trình duyệt của bạn.</p>
+ <div class="lstabs" role="tablist" id="lsTabs">
+  <a role="tab" href="#luyen-de" data-k="c"><b>Luyện đề theo chương</b><span id="nC"></span></a>
+  <a role="tab" href="#luyen-de-thi-thu" data-k="t"><b>Thi thử</b><span id="nT"></span></a>
+  <a role="tab" href="#luyen-de-thi-that" data-k="r"><b>Thi thật</b><span id="nR"></span></a>
+  <a role="tab" href="#luyen-de-lich-su" data-k="h"><b>Lịch sử làm bài</b><span id="nH"></span></a>
+ </div>
+ <div class="lsec" id="sec-c"><h2>Luyện đề theo chương</h2><p class="sub">20 câu · 30 phút. Các đề trong cùng một chương trùng nhau khoảng 20–35% số câu và dùng hết câu hỏi của chương.</p><div id="lsC"></div></div>
+ <div class="lsec" id="sec-t"><h2>Thi thử</h2><p class="sub">40 câu · 50 phút, trộn cả 3 chương theo tỉ lệ đề thật. Khoảng 60% số câu đã gặp trong đề luyện, phần còn lại là câu chưa xuất hiện ở đề luyện.</p><div class="grid" id="lsT"></div></div>
+ <div class="lsec" id="sec-h"><h2>Lịch sử làm bài</h2><p class="sub">Tất cả các lần bạn đã nộp bài, mới nhất ở trên. Bấm "Xem lại" để xem lại từng câu của lần đó.</p><div class="hl" id="lsH"></div></div>
+ <div class="lsec" id="sec-r"><h2>Thi thật các kỳ trước</h2><p class="sub">Giữ nguyên câu hỏi và thứ tự phương án như đề gốc.</p><div class="grid" id="lsR"></div></div>
+ <div style="height:48px"></div>
+</div></section>
+
+<style>
+.ebar{position:sticky;top:68px;z-index:15;background:var(--bg);border-bottom:2px solid var(--ink)}
+.ebar .wrap{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap;padding-block:6px}
+.ebar .nm{font-weight:800;margin-right:auto;font-size:16px}
+.clock{font:700 22px/1 "Be Vietnam Pro",sans-serif;font-variant-numeric:tabular-nums;color:var(--navy);border:2px solid var(--navy);border-radius:8px;padding:8px 12px}
+.clock.low{color:var(--bad);border-color:var(--bad)}
+.cnt{font-weight:600;font-size:14px}
+.ebody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;padding-block:24px}
+@media(max-width:900px){.ebody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.ebar{top:0}.ebar .nm{flex-basis:100%}}
+.qcard{border:2px solid var(--ink);border-radius:12px;padding:clamp(18px,3vw,30px);background:var(--card)}
+.qh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.qh b{font-size:20px}
+.tag{font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:20px;padding:2px 10px}
+.qtext{font-size:clamp(19px,2.2vw,22px);line-height:1.5;margin:0 0 18px}
+.hint{font-size:14px;font-weight:700;color:var(--warn);margin:-8px 0 12px}
+.opt{display:flex;gap:14px;align-items:flex-start;border:2px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;cursor:pointer;font-size:clamp(18px,2vw,20px);line-height:1.45;background:var(--card)}
+.opt:hover{border-color:var(--navy)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt .k{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font:700 16px "Be Vietnam Pro",sans-serif}
+.opt.on{border-color:var(--navy);background:var(--sel)}
+.opt.on .k{background:var(--navy);border-color:var(--navy);color:light-dark(#fff,#0e1014)}
+.qnav{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.qnav .sp{flex:1}
+.flagb[aria-pressed=true]{background:var(--warn);border-color:var(--warn);color:light-dark(#fff,#111)}
+.side{position:sticky;top:148px;align-self:start;border:2px solid var(--ink);border-radius:12px;padding:16px;background:var(--card)}
+@media(max-width:900px){.side{position:static}}
+.side h3{font-size:16px;margin-bottom:10px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.pal button{height:40px;border-radius:8px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700;font-size:14px;position:relative}
+.pal button.d{background:var(--navy);border-color:var(--navy);color:light-dark(#fff,#0e1014)}
+.pal button.cur{outline:3px solid var(--blue);outline-offset:1px}
+.pal button.f::after{content:"";position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;margin-top:12px;font-weight:600}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1.5px solid var(--ink);vertical-align:-2px;margin-right:4px}
+.intro{max-width:760px;padding-block:28px}
+.intro h1{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+.info{border-collapse:collapse;width:100%;margin:14px 0 20px;font-size:16px}
+.info td{border-bottom:1.5px solid var(--line);padding:10px 4px}
+.info td:first-child{font-weight:700;width:40%}
+.modal{position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:50;padding:16px}
+.modal>div{background:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:24px;max-width:440px;width:100%}
+.modal h3{font-size:22px;margin-bottom:8px}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+</style>
+<style>
+.res{padding-block:26px}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:center;border-block:2px solid var(--ink);padding-block:22px;margin:16px 0}
+@media(max-width:640px){.score{grid-template-columns:minmax(0,1fr)}}
+.big{font:700 clamp(56px,9vw,88px)/1 LM,serif;color:var(--navy)}
+.big small{font-size:.4em;color:var(--ink)}
+.facts{display:flex;gap:12px;flex-wrap:wrap;font-weight:700}
+.facts>span{border:2px solid #111;border-radius:10px;padding:8px 14px;min-width:110px}
+.facts b{display:block;font-size:26px}
+.facts .fr{background:#12813a;border-color:#12813a;color:#fff}.facts .fw{background:#c62828;border-color:#c62828;color:#fff}.facts .fn{background:#ffc400;border-color:#ffc400;color:#111}
+#rvTabs [data-f=r][aria-selected=true]{background:#12813a;border-color:#12813a;color:#fff}#rvTabs [data-f=w][aria-selected=true]{background:#c62828;border-color:#c62828;color:#fff}#rvTabs [data-f=n][aria-selected=true]{background:#ffc400;border-color:#ffc400;color:#111}
+#rvTabs [data-f=r]{border-color:#12813a}#rvTabs [data-f=w]{border-color:#c62828}#rvTabs [data-f=n]{border-color:#e6a800}
+.bars{margin-top:14px;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.bar .t{height:14px;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--navy)}
+.rv{border:3px solid #111;border-radius:12px;padding:18px 20px;margin-bottom:18px;background:#fff}
+.rv.r{border-color:#12813a;box-shadow:6px 6px 0 #12813a}
+.rv.w{border-color:#c62828;box-shadow:6px 6px 0 #c62828}
+.rv.n{border-color:#e6a800;box-shadow:6px 6px 0 #e6a800}
+.rv .qh .st{font:800 15px "Be Vietnam Pro",sans-serif;border-radius:20px;padding:4px 14px}
+.rv.r .st{background:#12813a;color:#fff}.rv.w .st{background:#c62828;color:#fff}.rv.n .st{background:#ffc400;color:#111}
+.ro{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:4px 10px;align-items:start;padding:9px 12px;border-radius:8px;font-size:18px;border:2px solid transparent;margin-bottom:4px}
+.ro .k{flex:none;font:700 15px "Be Vietnam Pro",sans-serif;width:24px}
+.ro .lb{font:800 13px "Be Vietnam Pro",sans-serif;white-space:nowrap;align-self:center}
+@media(max-width:600px){.ro .lb{grid-column:2;grid-row:2}}
+.ro.ok{background:#12813a;border-color:#0b5e29;color:#fff;font-weight:700}
+.ro.x{background:#c62828;border-color:#8e1414;color:#fff;font-weight:700}
+.ro.okn{background:#ffd23f;border-color:#b98a00;color:#111;font-weight:700}
+.exp{margin-top:10px;border-left:4px solid var(--navy);padding:6px 12px;font-size:17px}
+.badge{font-size:12px;font-weight:800;border-radius:20px;padding:3px 9px;border:1.5px solid}
+.badge.fx{color:var(--bad);border-color:var(--bad)}
+.badge.un{color:var(--warn);border-color:var(--warn)}
+.src{font-size:13px;font-weight:600;margin-top:8px}
+</style>
+<section id="v-exam" class="view hide">
+ <div id="exIntro" class="wrap intro"></div>
+ <div id="exRun" class="hide">
+  <div class="ebar"><div class="wrap">
+   <span class="nm" id="eName"></span>
+   <span class="cnt" id="eCnt"></span>
+   <span class="clock" id="eClock" aria-live="off">--:--</span>
+   <button class="btn" id="bSubmit">Nộp bài</button>
+  </div></div>
+  <div class="wrap ebody">
+   <div>
+    <div class="qcard" id="qCard"></div>
+    <div class="qnav">
+     <button class="btn o" id="bPrev">‹ Câu trước</button>
+     <button class="btn o flagb" id="bFlag" aria-pressed="false">Đánh dấu xem lại</button>
+     <span class="sp"></span>
+     <button class="btn" id="bNext">Câu sau ›</button>
+    </div>
+    <p style="font-size:14px;margin-top:14px">Phím tắt: <b>A–D</b> hoặc <b>1–4</b> để chọn, <b>←</b> <b>→</b> để chuyển câu.</p>
+   </div>
+   <aside class="side" aria-label="Bảng câu hỏi">
+    <h3>Bảng câu hỏi</h3>
+    <div class="pal" id="pal"></div>
+    <div class="legend"><span><i style="background:var(--navy);border-color:var(--navy)"></i>Đã làm</span><span><i></i>Chưa làm</span><span><i style="border-radius:50%;background:var(--warn);border-color:var(--warn)"></i>Đánh dấu</span></div>
+   </aside>
+  </div>
+ </div>
+ <div id="exRes" class="wrap res hide"></div>
+</section>
+</main>
+
+<style>
+footer{border-top:3px solid var(--navy);padding-block:22px;font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+</style>
+<footer><div class="wrap"><span>Thực hiện: <b>Võ Nguyễn Thanh Viên</b> · Trường Đại học Bách Khoa – ĐHQG-HCM</span><span>Đáp án do người soạn giải, không phải đáp án chính thức của nhà trường.</span></div></footer>
+<div id="modal" class="modal hide" role="dialog" aria-modal="true"><div id="mBox"></div></div>
+<div id="loading" class="wrap" style="padding:40px 0;font-weight:700">Đang tải ngân hàng câu hỏi…</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L='ABCD';
+const st={get(k,d){try{const v=localStorage.getItem('triet_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('triet_'+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem('triet_'+k)}catch(e){}}};
+let D=null,EX={},run=null,tick=null,curCh=1,curSub='mm',mmDone={};
+const kindName={chuong:'Đề theo chương',thithu:'Thi thử',that:'Thi thật'};
+const back=e=>e.kind==='thithu'?'#luyen-de-thi-thu':e.kind==='that'?'#luyen-de-thi-that':'#luyen-de';
+const fmt=s=>{s=Math.max(0,Math.round(s));const m=Math.floor(s/60),x=s%60;return String(m).padStart(2,'0')+':'+String(x).padStart(2,'0')};
+const sc10=(c,n)=>Math.round(c/n*1000)/100;
+const same=(a,b)=>a&&b&&a.length===b.length&&[...a].sort().join()===[...b].sort().join();
+
+function show(v){for(const s of document.querySelectorAll('.view'))s.classList.toggle('hide',s.id!=='v-'+v);const r=v==='exam'?'luyen':v;for(const a of document.querySelectorAll('nav a')){if(a.dataset.r===r)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
+function route(){
+ if(!D)return;
+ const h=location.hash.slice(1)||'home';
+ let m;
+ if(run&&!run.done&&h!=='de-'+run.ex.id){ /* leaving running exam keeps it saved */ stopTick() }
+ if(h==='home'){show('home');renderHome()}
+ else if(m=h.match(/^ly-thuyet-([123])$/)){show('ly');curCh=+m[1];renderTheory()}
+ else if(m=h.match(/^luyen-de(?:-(thi-thu|thi-that|lich-su))?$/)){show('luyen');renderList({'thi-thu':'t','thi-that':'r','lich-su':'h'}[m[1]]||'c')}
+ else if((m=h.match(/^de-(.+)$/))&&EX[m[1]]){show('exam');openExam(EX[m[1]])}
+ else{show('home');renderHome()}
+ window.scrollTo(0,0);
+}
+
+function bestOf(id){return st.get('best_'+id,null)}
+function hist(id){let h=st.get('hist_'+id,[]);if(!h.length){const l=st.get('last_'+id,null);if(l)h=[{ans:l.ans,used:l.used,at:null}]}return h}
+function tally(e,ans){let c=0,nn=0;for(const id of e.qs){const s=ans[id]||[];if(!s.length)nn++;else if(same(s,D.qs[id].a))c++}return{c,nw:e.qs.length-c-nn,nn,sc:sc10(c,e.qs.length)}}
+const dt=t=>{if(!t)return 'Trước khi có lịch sử';const d=new Date(t),p=n=>String(n).padStart(2,'0');return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' · '+p(d.getHours())+':'+p(d.getMinutes())};
+let pend=null;
+function hrow(e,a,k,showName){const t=tally(e,a.ans);return '<div class="hr"><div class="hm">'+(showName?'<b>'+esc(e.name)+'</b><span>'+kindName[e.kind]+' · Lần '+(k+1)+' · '+dt(a.at)+'</span>':'<b>Lần '+(k+1)+'</b><span>'+dt(a.at)+'</span>')+'</div><div class="hs"><b>'+t.sc.toFixed(2)+'</b>/10</div><div class="hc"><i class="cr">'+t.c+' đúng</i><i class="cw">'+t.nw+' sai</i><i class="cn">'+t.nn+' chưa làm</i><i>'+fmt(a.used)+'</i></div><button class="btn o" data-id="'+e.id+'" data-k="'+k+'">Xem lại</button></div>'}
+function renderHome(){
+ const n=Object.keys(D.qs).length, ex=D.exams;
+ const c=k=>ex.filter(e=>e.kind===k).length;
+ $('#stats').innerHTML=[[D.n,'câu hỏi không trùng'],[c('chuong'),'đề luyện theo chương'],[c('thithu'),'đề thi thử'],[c('that'),'đề thi thật']].map(([b,s])=>'<div><b>'+b+'</b><span>'+s+'</span></div>').join('');
+ const done=ex.filter(e=>bestOf(e.id)!=null).length;
+ $('#prog').textContent=done?'Bạn đã làm '+done+'/'+ex.length+' đề.':'';
+}
+
+function renderTheory(){
+ $('#lyT').textContent=['','Chương 1 · Khái luận về triết học','Chương 2 · Chủ nghĩa duy vật biện chứng','Chương 3 · Chủ nghĩa duy vật lịch sử'][curCh];
+ $('#chTabs').innerHTML=[1,2,3].map(i=>'<button role="tab" aria-selected="'+(i===curCh)+'" data-c="'+i+'">Chương '+i+'</button>').join('');
+ $('#docBox').innerHTML=D.theory[curCh];
+ for(const t of $('#docBox').querySelectorAll('table')){const w=document.createElement('div');w.className='tw';t.before(w);w.append(t)}
+ $('#fcBox').innerHTML=D.fc.filter(f=>f.c===curCh).map((f,i)=>'<button class="fc" data-i="'+i+'"><small>Thẻ '+(i+1)+'</small><span>'+esc(f.q)+'</span><span class="a hide">'+esc(f.a)+'</span></button>').join('');
+ setSub(curSub);
+}
+const PAL=['#ffd93b','#ff9cbf','#86dc98','#8fb8ff','#c4a2ff','#ffb35c'];
+let mmRO=null;
+function mapHTML(R,j){
+ const n=R.c.length,half=Math.ceil(n/2);
+ const br=(b,i)=>'<div class="mbr"><div class="blk" style="background:'+PAL[i%6]+'">'+esc(b.t)+'</div><div class="kids">'+b.c.map(k=>'<div class="kid" style="border-left-color:'+PAL[i%6]+'">'+esc(k.t)+(k.c.length?'<ul>'+k.c.map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul>':'')+'</div>').join('')+'</div></div>';
+ return '<div class="mmw"><svg class="mmsvg" aria-hidden="true"><defs><marker id="ah'+j+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs><g fill="none" stroke="#222" marker-end="url(#ah'+j+')"></g></svg><div class="mmg"><div class="mmside l">'+R.c.slice(0,half).map((b,i)=>br(b,i)).join('')+'</div><div class="ctr">'+esc(R.t)+'</div><div class="mmside r">'+R.c.slice(half).map((b,i)=>br(b,i+half)).join('')+'</div></div></div>';
+}
+function drawMM(){
+ const box=$('#mmBox'),maps=D.mm[curCh];
+ box.innerHTML='<div class="mmjump">'+maps.map((m,j)=>'<a href="#ly-thuyet-'+curCh+'" data-j="'+j+'">'+(j+1)+'. '+esc(m.n)+'</a>').join('')+'</div>'+maps.map((m,j)=>'<h2 class="mmh" id="mm-'+j+'"><span>Sơ đồ '+(j+1)+'</span>'+esc(m.n)+'</h2>'+mapHTML(m.r,j)).join('');
+ if(mmRO)mmRO.disconnect();mmRO=new ResizeObserver(links);mmRO.observe(box);links();
+}
+function links(){
+ for(const w of document.querySelectorAll('#mmBox .mmw'))linkOne(w);
+}
+function linkOne(box){
+ const g=box.querySelector('svg g');if(!g||!box.offsetWidth)return;
+ const grid=box.querySelector('.mmg'),o=grid.getBoundingClientRect(),svg=box.querySelector('.mmsvg');
+ svg.style.width=grid.scrollWidth+'px';svg.style.height=grid.offsetHeight+'px';svg.style.left=grid.offsetLeft+'px';svg.style.top=grid.offsetTop+'px';
+ const r=e=>{const b=e.getBoundingClientRect();return{l:b.left-o.left,r:b.right-o.left,cy:b.top-o.top+b.height/2}};
+ const c=r(box.querySelector('.ctr'));let d='';
+ const cv=(x1,y1,x2,y2)=>{const m=(x1+x2)/2;return 'M'+x1+' '+y1+'C'+m+' '+y1+' '+m+' '+y2+' '+x2+' '+y2};
+ for(const row of box.querySelectorAll('.mbr')){
+  const left=row.parentNode.classList.contains('l'),b=r(row.querySelector('.blk'));
+  d+='<path d="'+(left?cv(c.l,c.cy,b.r+2,b.cy):cv(c.r,c.cy,b.l-2,b.cy))+'" stroke-width="3"/>';
+  for(const kid of row.querySelectorAll('.kid')){const q=r(kid);d+='<path d="'+(left?cv(b.l,b.cy,q.r+2,q.cy):cv(b.r,b.cy,q.l-2,q.cy))+'" stroke-width="2"/>'}
+ }
+ g.innerHTML=d;
+}
+function setSub(s){
+ curSub=s;
+ for(const b of document.querySelectorAll('#subTabs button'))b.setAttribute('aria-selected',b.dataset.s===s);
+ for(const k of ['mm','doc','fc'])$('#p-'+k).classList.toggle('hide',k!==s);
+ if(s==='mm')drawMM();
+}
+
+function exCard(e){
+ const b=bestOf(e.id);
+ return '<a class="ex" href="#de-'+e.id+'"><b>'+esc(e.name)+'</b><span>'+e.qs.length+' câu · '+e.min+' phút'+(e.note?' · '+esc(e.note):'')+'</span><span class="sc'+(b==null?' no':'')+'">'+(b==null?'Chưa làm':'Cao nhất: '+b.toFixed(2)+'/10')+'</span></a>';
+}
+function renderList(k){
+ k=k||'c';for(const t of document.querySelectorAll('#lsTabs a'))t.setAttribute('aria-selected',t.dataset.k===k);for(const x of ['c','t','r','h'])$('#sec-'+x).classList.toggle('hide',x!==k);
+ const cnt=f=>D.exams.filter(f).length;$('#nC').textContent=cnt(e=>e.kind==='chuong')+' đề · 20 câu · 30 phút';$('#nT').textContent=cnt(e=>e.kind==='thithu')+' đề · 40 câu · 50 phút';$('#nR').textContent=cnt(e=>e.kind==='that')+' đề · HK243, 233, 211, 203';
+ const all=[];for(const e of D.exams)hist(e.id).forEach((a,k)=>all.push([e,a,k]));all.sort((x,y)=>(y[1].at||0)-(x[1].at||0));
+ $('#nH').textContent=all.length?all.length+' lần đã nộp bài':'Chưa có lần làm nào';
+ $('#lsH').innerHTML=all.length?all.map(([e,a,k])=>hrow(e,a,k,true)).join(''):'<p>Bạn chưa nộp bài đề nào. Làm xong một đề, lịch sử sẽ hiện ở đây.</p>';
+ $('#lsC').innerHTML=[1,2,3].map(c=>'<h3>Chương '+c+' · '+['','Khái luận về triết học','CNDV biện chứng','CNDV lịch sử'][c]+'</h3><div class="grid">'+D.exams.filter(e=>e.kind==='chuong'&&e.ch===c).map(exCard).join('')+'</div>').join('');
+ $('#lsT').innerHTML=D.exams.filter(e=>e.kind==='thithu').map(exCard).join('');
+ $('#lsR').innerHTML=D.exams.filter(e=>e.kind==='that').map(exCard).join('');
+}
+
+/* ---------- exam ---------- */
+function openExam(e){
+ stopTick();
+ const saved=st.get('run_'+e.id,null);
+ if(run&&run.ex.id===e.id&&!run.done){return startRun(e,run)}
+ $('#exRun').classList.add('hide');$('#exRes').classList.add('hide');$('#exIntro').classList.remove('hide');
+ const H=hist(e.id), b=bestOf(e.id);
+ const chs=[1,2,3].map(c=>e.qs.filter(id=>D.qs[id].c===c).length);
+ $('#exIntro').innerHTML='<p style="font-weight:700;color:var(--navy)">'+kindName[e.kind]+'</p><h1>'+esc(e.name)+'</h1>'+
+ '<table class="info"><tr><td>Số câu</td><td>'+e.qs.length+' câu trắc nghiệm</td></tr><tr><td>Thời gian</td><td>'+e.min+' phút</td></tr><tr><td>Phân bố theo chương</td><td>'+chs.map((n,i)=>n?'Chương '+(i+1)+': '+n:'').filter(Boolean).join(' · ')+'</td></tr>'+(e.note?'<tr><td>Ghi chú</td><td>'+esc(e.note)+'</td></tr>':'')+'<tr><td>Chấm điểm</td><td>Thang 10. Câu nhiều đáp án phải chọn đủ và đúng mới được điểm.</td></tr>'+(b!=null?'<tr><td>Điểm cao nhất</td><td>'+b.toFixed(2)+'/10</td></tr>':'')+'</table>'+
+ '<div class="cta">'+(saved?'<button class="btn" id="bCont">Tiếp tục bài đang làm</button><button class="btn o" id="bNew">Làm lại từ đầu</button>':'<button class="btn" id="bNew">Bắt đầu làm bài</button>')+'<a class="btn o" href="'+back(e)+'">Về danh sách</a></div>'+
+ '<p style="font-size:14px;margin-top:18px">Khi hết giờ, bài sẽ tự nộp. Nếu tải lại trang, bài đang làm và thời gian vẫn được giữ.</p>';
+ $('#bNew').onclick=()=>{st.del('run_'+e.id);startRun(e,null)};
+ if(saved)$('#bCont').onclick=()=>startRun(e,saved);
+ if(H.length)$('#exIntro').insertAdjacentHTML('beforeend','<h2 style="font-size:24px;margin:30px 0 10px">Lịch sử làm bài ('+H.length+' lần)</h2><div class="hl">'+H.map((a,k)=>[a,k]).reverse().map(([a,k])=>hrow(e,a,k,false)).join('')+'</div>');
+ if(pend&&pend.id===e.id){const a=H[pend.k];pend=null;if(a)showResult(e,a.ans,a.used,false,'Lần '+(H.indexOf(a)+1)+' · '+dt(a.at))}
+}
+function startRun(e,s){
+ run=s&&s.ex?s:{ex:e,ans:(s&&s.ans)||{},flag:(s&&s.flag)||{},i:(s&&s.i)||0,end:(s&&s.end)||Date.now()+e.min*60000,start:(s&&s.start)||Date.now(),done:false};
+ run.ex=e;save();
+ $('#exIntro').classList.add('hide');$('#exRes').classList.add('hide');$('#exRun').classList.remove('hide');
+ $('#eName').textContent=e.name;
+ renderPal();renderQ();
+ stopTick();tick=setInterval(upClock,500);upClock();
+}
+function save(){if(run&&!run.done)st.set('run_'+run.ex.id,{ans:run.ans,flag:run.flag,i:run.i,end:run.end,start:run.start})}
+function stopTick(){if(tick){clearInterval(tick);tick=null}}
+function upClock(){
+ if(!run||run.done)return stopTick();
+ const left=(run.end-Date.now())/1000;
+ const c=$('#eClock');c.textContent=fmt(left);c.classList.toggle('low',left<300);
+ if(left<=0){stopTick();finish(true)}
+}
+function renderQ(){
+ const e=run.ex,id=e.qs[run.i],q=D.qs[id],sel=run.ans[id]||[],multi=q.t==='m';
+ $('#qCard').innerHTML='<div class="qh"><b>Câu '+(run.i+1)+'</b><span class="tag">Chương '+q.c+'</span>'+(multi?'<span class="tag">Nhiều đáp án</span>':'')+'</div>'+
+ '<p class="qtext tex">'+esc(q.q)+'</p>'+(multi?'<p class="hint">Chọn tất cả phương án phù hợp.</p>':'')+
+ '<div role="'+(multi?'group':'radiogroup')+'" aria-label="Phương án">'+q.o.map((o,k)=>'<label class="opt tex'+(sel.includes(k)?' on':'')+'"><input type="'+(multi?'checkbox':'radio')+'" name="o" value="'+k+'"'+(sel.includes(k)?' checked':'')+'><span class="k">'+L[k]+'</span><span>'+esc(o)+'</span></label>').join('')+'</div>';
+ $('#bPrev').disabled=run.i===0;$('#bNext').textContent=run.i===e.qs.length-1?'Xem bảng câu hỏi':'Câu sau ›';
+ $('#bFlag').setAttribute('aria-pressed',!!run.flag[id]);
+ renderPal();
+}
+function pick(k){
+ const id=run.ex.qs[run.i],q=D.qs[id];if(k>=q.o.length)return;
+ let s=run.ans[id]||[];
+ if(q.t==='m')s=s.includes(k)?s.filter(x=>x!==k):[...s,k];else s=[k];
+ if(s.length)run.ans[id]=s;else delete run.ans[id];
+ save();renderQ();
+}
+function renderPal(){
+ const e=run.ex;
+ $('#pal').innerHTML=e.qs.map((id,i)=>'<button data-i="'+i+'" class="'+(run.ans[id]?'d ':'')+(run.flag[id]?'f ':'')+(i===run.i?'cur':'')+'" aria-label="Câu '+(i+1)+'">'+(i+1)+'</button>').join('');
+ $('#eCnt').textContent='Đã làm '+Object.keys(run.ans).length+'/'+e.qs.length;
+}
+function go(i){if(!run)return;run.i=Math.max(0,Math.min(run.ex.qs.length-1,i));save();renderQ();$('#qCard').scrollIntoView({block:'nearest'})}
+function ask(){
+ const n=run.ex.qs.length-Object.keys(run.ans).length;
+ modal('<h3>Nộp bài?</h3><p>'+(n?'Bạn còn <b>'+n+' câu</b> chưa trả lời.':'Bạn đã trả lời tất cả các câu.')+' Thời gian còn lại: <b>'+fmt((run.end-Date.now())/1000)+'</b>.</p><div class="row"><button class="btn o" data-x="close">Làm tiếp</button><button class="btn" data-x="submit">Nộp bài</button></div>');
+}
+function modal(h){$('#mBox').innerHTML=h;$('#modal').classList.remove('hide');const b=$('#mBox button');b&&b.focus()}
+function closeModal(){$('#modal').classList.add('hide')}
+function finish(auto){
+ const e=run.ex;run.done=true;stopTick();closeModal();
+ const used=Math.min(e.min*60,(Date.now()-run.start)/1000);
+ st.del('run_'+e.id);
+ const res=showResult(e,run.ans,used,auto);
+ const b=bestOf(e.id);if(b==null||res>b)st.set('best_'+e.id,res);
+ const H=hist(e.id);H.push({ans:run.ans,used,at:Date.now()});st.set('hist_'+e.id,H);
+ st.set('last_'+e.id,{ans:run.ans,used});
+ run=null;
+}
+function showResult(e,ans,used,auto,label){
+ $('#exIntro').classList.add('hide');$('#exRun').classList.add('hide');const R=$('#exRes');R.classList.remove('hide');
+ let c=0;const byCh={};
+ const items=e.qs.map((id,i)=>{const q=D.qs[id],s=ans[id]||[],ok=same(s,q.a);if(ok)c++;const k=byCh[q.c]=byCh[q.c]||[0,0];k[1]++;if(ok)k[0]++;return{id,i,q,s,ok,na:!s.length}});
+ const score=sc10(c,e.qs.length);
+ const nw=items.filter(x=>!x.ok&&!x.na).length,nn=items.filter(x=>x.na).length;
+ R.innerHTML=(auto?'<p class="note">Hết giờ – bài đã được tự động nộp.</p>':'')+'<p style="font-weight:700;color:var(--navy)">Kết quả · '+kindName[e.kind]+'</p><h1 style="font-size:clamp(26px,4vw,38px)">'+esc(e.name)+'</h1>'+(label?'<p style="font-weight:700;margin:6px 0 0">'+esc(label)+'</p>':'')+'<p style="margin:10px 0 0"><a class="btn o" href="#" id="bHist">Lịch sử các lần làm đề này</a></p>'+
+ '<div class="score"><div class="big">'+score.toFixed(2)+'<small> / 10</small></div><div><div class="facts"><span class="fr"><b>'+c+'</b>câu đúng</span><span class="fw"><b>'+nw+'</b>câu sai</span><span class="fn"><b>'+nn+'</b>chưa làm</span><span><b>'+fmt(used)+'</b>thời gian làm</span></div>'+
+ '<div class="bars">'+Object.keys(byCh).sort().map(k=>{const [a,b]=byCh[k];return '<div class="bar"><span>Chương '+k+'</span><span class="t"><i style="width:'+(a/b*100)+'%"></i></span><span>'+a+'/'+b+'</span></div>'}).join('')+'</div></div></div>'+
+ '<div class="cta" style="margin:0 0 8px"><button class="btn" id="bAgain">Làm lại đề này</button><a class="btn o" href="'+back(e)+'">Chọn đề khác</a></div>'+
+ '<div class="tabs sm" id="rvTabs"><button data-f="all" aria-selected="true">Tất cả ('+items.length+')</button><button data-f="w" aria-selected="false">Câu sai ('+nw+')</button><button data-f="n" aria-selected="false">Chưa làm ('+nn+')</button><button data-f="r" aria-selected="false">Câu đúng ('+c+')</button></div><div id="rvList"></div>';
+ const draw=f=>{
+  $('#rvList').innerHTML=items.filter(x=>f==='all'||(f==='r'&&x.ok)||(f==='w'&&!x.ok&&!x.na)||(f==='n'&&x.na)).map(x=>{
+   const q=x.q,cls=x.ok?'r':x.na?'n':'w';
+   return '<div class="rv '+cls+'"><div class="qh"><b>Câu '+(x.i+1)+'</b><span class="st">'+(x.ok?'Đúng':x.na?'Chưa làm':'Sai')+'</span><span class="tag">Chương '+q.c+'</span>'+(q.f==='fix'?'<span class="badge fx">Đã sửa đáp án</span>':'')+(q.f==='unsure'?'<span class="badge un">Nên đối chiếu</span>':'')+'</div>'+
+   '<p class="qtext tex" style="font-size:19px;margin-bottom:10px">'+esc(q.q)+'</p><div class="tex">'+q.o.map((o,k)=>{const ok=q.a.includes(k),ch=x.s.includes(k);const cl=ok?(x.na?' okn':' ok'):ch?' x':'',lb=ok&&ch?'✓ Bạn chọn đúng':ok?'✓ Đáp án đúng':ch?'✗ Bạn chọn sai':'';return '<div class="ro'+cl+'"><span class="k">'+L[k]+'</span><span>'+esc(o)+'</span>'+(lb?'<span class="lb">'+lb+'</span>':'')+'</div>'}).join('')+'</div>'+
+   '<div class="exp tex"><b>Giải thích.</b> '+esc(q.e)+'</div><div class="src">Nguồn: '+esc(q.s)+'</div></div>'}).join('')||'<p>Không có câu nào trong mục này.</p>';
+ };
+ draw('all');
+ $('#rvTabs').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;for(const x of $('#rvTabs').children)x.setAttribute('aria-selected',x===b);draw(b.dataset.f)};
+ $('#bHist').onclick=ev=>{ev.preventDefault();openExam(e);setTimeout(()=>{const h=$('#exIntro .hl');h&&h.scrollIntoView({block:'start'})},30)};
+ $('#bAgain').onclick=()=>{st.del('run_'+e.id);startRun(e,null);window.scrollTo(0,0)};
+ window.scrollTo(0,0);
+ return score;
+}
+
+/* ---------- events ---------- */
+$('#chTabs').onclick=ev=>{const b=ev.target.closest('button');if(b)location.hash='ly-thuyet-'+b.dataset.c};
+$('#subTabs').onclick=ev=>{const b=ev.target.closest('button');if(b)setSub(b.dataset.s)};
+$('#mmBox').onclick=ev=>{const a=ev.target.closest('.mmjump a');if(a){ev.preventDefault();document.getElementById('mm-'+a.dataset.j).scrollIntoView({behavior:'smooth'})}};
+$('#fcBox').onclick=ev=>{const b=ev.target.closest('.fc');if(b)b.querySelector('.a').classList.toggle('hide')};
+$('#qCard').onchange=ev=>{if(ev.target.name==='o')pick(+ev.target.value)};
+$('#pal').onclick=ev=>{const b=ev.target.closest('button');if(b)go(+b.dataset.i)};
+$('#bPrev').onclick=()=>go(run.i-1);
+$('#bNext').onclick=()=>{if(run.i===run.ex.qs.length-1)$('.side').scrollIntoView({block:'nearest'});else go(run.i+1)};
+$('#bFlag').onclick=()=>{const id=run.ex.qs[run.i];if(run.flag[id])delete run.flag[id];else run.flag[id]=1;save();renderQ()};
+$('#bSubmit').onclick=ask;
+$('#modal').onclick=ev=>{const x=ev.target.dataset&&ev.target.dataset.x;if(ev.target.id==='modal'||x==='close')closeModal();if(x==='submit')finish(false)};
+document.addEventListener('keydown',ev=>{
+ if(ev.key==='Escape')return closeModal();
+ if(!run||run.done||$('#exRun').classList.contains('hide')||!$('#modal').classList.contains('hide'))return;
+ if(ev.target.matches('input,textarea')&&ev.target.type!=='radio'&&ev.target.type!=='checkbox')return;
+ const k=ev.key.toUpperCase();let n=L.indexOf(k);if(n<0&&'1234'.includes(k))n=+k-1;
+ if(n>=0&&k.length===1){ev.preventDefault();pick(n)}
+ else if(ev.key==='ArrowRight'){ev.preventDefault();go(run.i+1)}
+ else if(ev.key==='ArrowLeft'){ev.preventDefault();go(run.i-1)}
+});
+document.addEventListener('click',ev=>{const b=ev.target.closest('.hr .btn');if(!b)return;pend={id:b.dataset.id,k:+b.dataset.k};const h='de-'+b.dataset.id;if(location.hash.slice(1)===h)route();else location.hash=h});
+window.addEventListener('hashchange',route);
+
+fetch('data.json').then(r=>r.json()).then(d=>{
+ D=d;for(const e of D.exams)EX[e.id]=e;
+ $('#loading').remove();route();
+}).catch(()=>{$('#loading').textContent='Không tải được dữ liệu câu hỏi. Hãy tải lại trang.'});
+}
+</script>
+</body>
+</html>
