@@ -7,7 +7,7 @@
   "bai": "c3-b2",
   "trich": "bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa những thành tựu của nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt là về khoa học công nghệ, để phát triển nhanh lực lượng sản xuất",
   "truc_tiep": false,
-  "giai_thich": "Câu trích chia làm hai phần: cái phải bỏ qua và cái được kế thừa. Phần kế thừa nhằm “phát triển nhanh lực lượng sản xuất”, tức là những thứ giúp sản xuất tốt hơn. Giáo trình chỉ nêu đích danh “khoa học công nghệ”, không nhắc chữ “quản lý”. Trong bốn phương án, chỉ trình độ tổ chức quản lý sản xuất là kinh nghiệm phục vụ trực tiếp cho việc sản xuất, nên đây là lựa chọn hợp lý nhất.",
+  "giai_thich": "Câu trích chia làm hai phần: cái phải bỏ qua và cái được kế thừa. Phần kế thừa nhằm “phát triển nhanh lực lượng sản xuất”, tức là những thứ giúp sản xuất tốt hơn. Giáo trình chỉ nêu đích danh “khoa học công nghệ”, không nhắc chữ “quản lý”. Trong bốn phương án, chỉ trình độ tổ chức quản lý sản xuất là kinh nghiệm phục vụ trực tiếp cho việc sản xuất, nên đây là lựa chọn hợp lý nhất. Giáo trình nhấn mạnh khoa học công nghệ, nhưng câu này không có phương án đó nên chọn D là gần nhất.",
   "sai": {
    "A": "Nhà nước thuộc kiến trúc thượng tầng, nằm trong phần phải bỏ qua. Cụm “nền văn minh” thì quá rộng, không chỉ ra được cần kế thừa điều gì.",
    "B": "Ngược hẳn với câu trích: vị trí thống trị của kiến trúc thượng tầng tư bản chủ nghĩa chính là cái bị bỏ qua.",
@@ -311,14 +311,15 @@
   "trang": "144",
   "bai": "c3-b1",
   "trich": "Công cụ lao động là yếu tố vật chất \"trung gian\", \"truyền dẫn\" giữa người lao động và đối tượng lao động trong tiến hành sản xuất.",
-  "truc_tiep": false,
-  "giai_thich": "Đáp án của đề là tư liệu lao động. Lưu ý: câu trong giáo trình bản 2019 gán chữ “trung gian”, “truyền dẫn” cho công cụ lao động. Công cụ là một bộ phận của tư liệu lao động: “Tư liệu lao động gồm công cụ lao động và phương tiện lao động” (tr. 144). Có thể hiểu là đề lấy khái niệm rộng hơn, bao cả công cụ.",
+  "truc_tiep": true,
+  "giai_thich": "Đề chép gần nguyên câu này và giấu chủ ngữ: “Công cụ lao động”. Người nông dân không cày đất bằng tay không; cái cày đứng giữa, truyền sức của người xuống đất, nên gọi là “trung gian”.",
   "sai": {
    "A": "Phương thức lao động là cách làm, không phải yếu tố vật chất.",
    "B": "Lực lượng lao động là con người, tức là một đầu chứ không phải khâu trung gian.",
-   "C": "Theo đáp án của đề, công cụ chỉ là một phần của tư liệu lao động. Tuy vậy câu chữ giáo trình lại nói về chính công cụ lao động, nên bạn hãy hỏi lại giảng viên khi ôn câu này."
+   "D": "Đây là bẫy, vì nghe rộng hơn nên dễ tưởng là chắc hơn. “Tư liệu lao động gồm công cụ lao động và phương tiện lao động” (tr. 144), mà giáo trình chỉ gọi riêng công cụ là yếu tố trung gian."
   },
-  "meo": "Người → tư liệu lao động (có công cụ) → đối tượng."
+  "meo": "Người → CÔNG CỤ → đối tượng.",
+  "ghi_chu": "Đã sửa đáp án: tài liệu gốc chọn “tư liệu lao động”, không khớp giáo trình tr. 144."
  },
  "233-26": {
   "chuong": 3,
@@ -510,15 +511,15 @@
   "trang": "160",
   "bai": "c3-b2",
   "trich": "tiếp thu, kế thừa những thành tựu của nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt là về khoa học công nghệ, để phát triển nhanh lực lượng sản xuất",
-  "truc_tiep": false,
-  "giai_thich": "Câu trong giáo trình viết “đặc biệt là về khoa học công nghệ”, không nhắc trình độ tổ chức quản lý. Đáp án của đề chọn trình độ tổ chức quản lý, hiểu là kinh nghiệm quản lý sản xuất của chủ nghĩa tư bản cũng cần học. Hai cách nói khác nhau, nên bạn hãy hỏi lại giảng viên khi ôn câu này.",
+  "truc_tiep": true,
+  "giai_thich": "Đề hỏi đúng chỗ giáo trình viết “đặc biệt là về khoa học công nghệ”. Ta bỏ qua sự thống trị của quan hệ sản xuất tư bản, nhưng vẫn học máy móc, kỹ thuật của họ để “phát triển nhanh lực lượng sản xuất”.",
   "sai": {
    "A": "“Sự phát triển xã hội” quá chung, không chỉ ra được cái gì cần kế thừa.",
-   "C": "Đây lại là cụm giáo trình bản 2019 nêu đích danh, nhưng đáp án theo đề không chọn.",
+   "B": "Đây là bẫy, vì nghe hợp lý: kinh nghiệm quản lý cũng đáng học. Nhưng sau hai chữ “đặc biệt”, giáo trình chỉ ghi khoa học công nghệ, không nhắc quản lý.",
    "D": "Thành tựu kinh tế cũng quá rộng, không phải điều được nhấn mạnh."
   },
-  "meo": "Theo đề: QUẢN LÝ. Theo giáo trình: KHOA HỌC CÔNG NGHỆ.",
-  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+  "meo": "Sau chữ ĐẶC BIỆT là KHOA HỌC CÔNG NGHỆ.",
+  "ghi_chu": "Đã sửa đáp án: tài liệu gốc chọn “Trình độ tổ chức quản lý”, không khớp giáo trình tr. 160."
  },
  "211a-29": {
   "chuong": 3,
@@ -632,14 +633,15 @@
   "trang": "230",
   "bai": "c3-b8",
   "trich": "Tha hóa con người là thuộc tính vốn có của các nền sản xuất dựa trên chế độ tư hữu tư liệu sản xuất, nhưng nó được đẩy lên ở mức cao nhất trong nền sản xuất tư bản chủ nghĩa.",
-  "truc_tiep": false,
-  "giai_thich": "Lưu ý kỹ câu này: giáo trình bản 2019 viết “Tha hóa con người là thuộc tính vốn có”, trong khi đáp án của đề là tha hóa lao động. Hai ý gắn với nhau, vì giáo trình cũng viết “Lao động bị tha hóa là nội dung chính yếu, là nguyên nhân, là thực chất của sự tha hóa của con người” (tr. 229). Bạn hãy hỏi lại giảng viên khi ôn câu này.",
+  "truc_tiep": true,
+  "giai_thich": "Đề chép gần nguyên câu trong giáo trình và giấu mấy chữ đầu: “Tha hóa con người”. Ở chế độ tư hữu, người làm ra của cải lại không được làm chủ của cải đó. Sang chủ nghĩa tư bản, tình trạng này lên tới “mức cao nhất”.",
   "sai": {
    "A": "Giáo trình không dùng cụm tha hóa sản xuất ở đoạn này.",
-   "C": "Giáo trình cũng không dùng cụm tha hóa nhân cách ở đoạn này.",
-   "D": "Đây lại chính là chữ mở đầu câu trích của giáo trình. Đề chọn tha hóa lao động, có thể hiểu là lấy cái gốc của nó."
+   "B": "Đây là bẫy, vì giáo trình cũng nói nhiều về lao động bị tha hóa. Nhưng lao động bị tha hóa là “nguyên nhân, là thực chất của sự tha hóa của con người” (tr. 229), tức là trả lời câu hỏi vì đâu con người bị tha hóa. Còn cái được gọi là “thuộc tính vốn có” thì giáo trình ghi là tha hóa con người.",
+   "C": "Giáo trình cũng không dùng cụm tha hóa nhân cách ở đoạn này."
   },
-  "meo": "Lao động bị tha hóa là GỐC, con người bị tha hóa là HỆ QUẢ."
+  "meo": "Thuộc tính vốn có → tha hóa CON NGƯỜI. Nguyên nhân, thực chất → LAO ĐỘNG bị tha hóa.",
+  "ghi_chu": "Đã sửa đáp án: tài liệu gốc chọn “Tha hóa lao động”, không khớp giáo trình tr. 230."
  },
  "211b-15": {
   "chuong": 3,
