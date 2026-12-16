@@ -262,7 +262,10 @@ for lid, ten, gt in BAI:
     lessons.append(L)
 
 # ---------------------------------------------------------------- ghi file
-data = dict(n=len([q for q in Q if q['group'] == q['id']]), qs=qs, exams=exams, chuong=CHUONG, lessons=lessons)
+# câu -> bài học; câu trùng giữa các đề đi theo câu đại diện (group)
+q2l = {i: lid for lid, ids in LQ.items() for i in ids}
+ql = {q['id']: q2l[q['id'] if q['id'] in q2l else q['group']] for q in Q}
+data = dict(n=len([q for q in Q if q['group'] == q['id']]), qs=qs, exams=exams, chuong=CHUONG, lessons=lessons, ql=ql)
 s = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 (ROOT / 'data.json').write_text(s, encoding='utf-8')
 ready = [l for l in lessons if l['ready']]
