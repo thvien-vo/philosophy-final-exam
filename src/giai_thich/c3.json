@@ -15,6 +15,203 @@
   },
   "meo": "Học cách làm ra của cải, không rước bộ máy chính trị của chủ nghĩa tư bản."
  },
+ "243-03": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "156",
+  "bai": "c3-b3",
+  "trich": "Tuyệt đối hoá kinh tế, hạ thấp hoặc phủ nhận yếu tố chính trị là rơi vào quan điểm duy vật tầm thường, duy vật kinh tế",
+  "giai_thich": "Đề chép gần nguyên câu và hỏi tên gọi: “duy vật tầm thường, duy vật kinh tế”. Trong các phương án chỉ có tên thứ hai. Người mắc lỗi này nghĩ cứ có tiền là xong, không cần chính trị, pháp luật.",
+  "sai": {
+   "A": "Chủ quan duy ý chí là lỗi ngược lại, khi tuyệt đối hóa chính trị.",
+   "B": "Không có tên này; giáo trình viết là duy vật tầm thường, không phải duy tâm.",
+   "C": "Duy vật biện chứng thấy cả vai trò quyết định của kinh tế lẫn tác động trở lại của chính trị."
+  },
+  "meo": "Chỉ biết KINH TẾ → duy vật KINH TẾ."
+ },
+ "243-04": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "142",
+  "bai": "c3-b1",
+  "trich": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội loài người.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình nói sản xuất vật chất là cơ sở để xã hội phát triển, còn thứ tự các xã hội thì nêu ở trang 149: từ “phương thức sản xuất tư bản chủ nghĩa” và “đang phát triển đến phương thức sản xuất cộng sản chủ nghĩa”. Phương án đúng nêu đúng hai hình thái kế tiếp nhau, từ thấp lên cao.",
+  "sai": {
+   "A": "“Thời kỳ quá độ” chỉ là giai đoạn chuyển tiếp, không phải một hình thái để xã hội phát triển lên.",
+   "C": "Chủ nghĩa xã hội là giai đoạn đầu của chủ nghĩa cộng sản, nên đây chưa phải bước chuyển giữa hai hình thái.",
+   "D": "Đảo ngược thứ tự, đi từ cao xuống thấp."
+  },
+  "meo": "Đi LÊN: tư bản → cộng sản.",
+  "ghi_chu": "Nên đối chiếu: giáo trình nói sản xuất vật chất là cơ sở phát triển của mọi xã hội loài người, không riêng bước chuyển nào; đáp án chọn theo cách loại trừ."
+ },
+ "243-06": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b1",
+  "trich": "Lực lượng sản xuất là nội dung của quá trình sản xuất có tính năng động, cách mạng, thường xuyên vận động và phát triển",
+  "giai_thich": "Đề hỏi “nội dung”, mà giáo trình gọi lực lượng sản xuất là “nội dung của quá trình sản xuất”. Nội dung gồm người làm và đồ nghề; còn cách chia phần, ai làm chủ là hình thức.",
+  "sai": {
+   "A": "Người lao động chỉ là một phần của lực lượng sản xuất, còn thiếu tư liệu sản xuất.",
+   "B": "Quan hệ sản xuất là “hình thức xã hội” của quá trình sản xuất, không phải nội dung.",
+   "D": "Hoạt động thực tiễn quá rộng, sản xuất vật chất chỉ là một hình thức của nó."
+  },
+  "meo": "LỰC LƯỢNG = nội dung. QUAN HỆ = hình thức."
+ },
+ "243-08": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Như vậy, nhờ lao động sản xuất mà con người vừa tách khỏi tự nhiên, vừa hoà nhập với tự nhiên, cải tạo tự nhiên, sáng tạo ra mọi giá trị vật chất và tinh thần, đồng thời sáng tạo ra chính bản thân con người.",
+  "giai_thich": "Giáo trình liệt kê đúng những việc đề nêu và mở đầu bằng “nhờ lao động sản xuất”. Con vật chỉ hái lượm cái có sẵn, còn con người lao động để làm ra cái mới.",
+  "sai": {
+   "A": "Ngôn ngữ cũng hình thành nhờ lao động, nên là kết quả.",
+   "B": "Khoa học ra đời rất muộn, khi con người đã tách khỏi tự nhiên từ lâu.",
+   "C": "Đạo đức cũng hình thành nhờ hoạt động sản xuất vật chất."
+  },
+  "meo": "LAO ĐỘNG làm nên con người."
+ },
+ "243-10": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Lực lượng sản xuất và quan hệ sản xuất là các khái niệm chỉ hai mối quan hệ “song trùng” của nền sản xuất vật chất xã hội, đó là quan hệ giữa con người với tự nhiên và quan hệ giữa người với người trong quá trình sản xuất vật chất.",
+  "giai_thich": "Hai quan hệ “song trùng”: lực lượng sản xuất là “quan hệ giữa con người với tự nhiên”, quan hệ sản xuất là “quan hệ giữa người với người”. Đề hỏi lực lượng sản xuất nên chọn tự nhiên.",
+  "sai": {
+   "A": "Pháp luật thuộc kiến trúc thượng tầng.",
+   "B": "Chính trị cũng thuộc kiến trúc thượng tầng.",
+   "C": "Tư duy là hoạt động tinh thần, không phải đối tượng mà sản xuất tác động vào."
+  },
+  "meo": "LỰC LƯỢNG: người – tự nhiên. QUAN HỆ: người – người."
+ },
+ "243-13": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "153",
+  "bai": "c3-b3",
+  "trich": "Cơ sở kinh tế thay đổi thì toàn bộ cái kiến trúc thượng tầng đồ sộ cũng bị đảo lộn ít nhiều nhanh chóng",
+  "giai_thich": "Câu trích của Mác mở đầu bằng “Cơ sở kinh tế thay đổi”. Móng nhà dịch chuyển thì cả ngôi nhà trên đó cũng phải nghiêng theo.",
+  "sai": {
+   "A": "Nói đến quan hệ sản xuất mà không có động từ thay đổi nên câu cụt nghĩa, cũng không đúng lời Mác.",
+   "B": "Lực lượng sản xuất đi lên là nguyên nhân xa hơn, không phải chữ Mác dùng ở câu này.",
+   "D": "Quan hệ xã hội mới là kết quả, không phải nguyên nhân."
+  },
+  "meo": "MÓNG đổi → NHÀ đổi."
+ },
+ "243-14": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "227",
+  "bai": "c3-b8",
+  "trich": "con người luôn là chủ thể của lịch sử, nhưng cũng luôn là sản phẩm của lịch sử",
+  "giai_thich": "Câu trích dùng hai lần cùng một chữ: “chủ thể của lịch sử” và “sản phẩm của lịch sử”. Con người làm nên lịch sử, rồi lịch sử lại nhào nặn thế hệ sau.",
+  "sai": {
+   "A": "Đúng chữ sau, sai chữ đầu.",
+   "B": "Đúng chữ đầu, sai chữ sau.",
+   "D": "Sai cả hai chữ so với giáo trình."
+  },
+  "meo": "LỊCH SỬ – LỊCH SỬ, đừng sợ chữ lặp lại."
+ },
+ "243-15": {
+  "chuong": 3,
+  "muc": "II.1.a",
+  "ten_muc": "Giai cấp",
+  "trang": "169",
+  "bai": "c3-b3",
+  "trich": "Đó là giai cấp chủ nô và nô lệ trong xã hội chiếm hữu nô lệ; giai cấp địa chủ và nông dân trong xã hội phong kiến; giai cấp tư sản và vô sản trong xã hội tư bản chủ nghĩa.",
+  "giai_thich": "Câu trích liệt kê từng cặp giai cấp theo từng xã hội. Xã hội tư bản chủ nghĩa đi với “giai cấp tư sản và vô sản”, nên quan hệ sản xuất thống trị ở đó là giữa hai giai cấp này.",
+  "sai": {
+   "A": "Trí thức là một tầng lớp, không phải giai cấp cơ bản.",
+   "B": "Chủ nô và nô lệ thuộc xã hội chiếm hữu nô lệ.",
+   "C": "Địa chủ và nông dân thuộc xã hội phong kiến."
+  },
+  "meo": "Nô lệ: chủ nô – nô lệ. Phong kiến: địa chủ – nông dân. Tư bản: TƯ SẢN – VÔ SẢN."
+ },
+ "243-16": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "228",
+  "bai": "c3-b8",
+  "trich": "Quan hệ quá khứ, quan hệ hiện tại, quan hệ vật chất, quan hệ tinh thần, quan hệ trực tiếp, gián tiếp, tất nhiên hoặc ngẫu nhiên, bản chất hoặc hiện tượng, quan hệ kinh tế, quan hệ phi kinh tế, v.v.. Tất cả các quan hệ đó đều góp phần hình thành lên bản chất của con người.",
+  "giai_thich": "Câu thứ hai trong khung trích trả lời: các quan hệ ấy “góp phần hình thành lên bản chất của con người”. Đề còn có chữ “tổng hòa”, gợi ngay câu nổi tiếng của Mác về bản chất con người.",
+  "sai": {
+   "A": "Nhân cách là phẩm chất riêng của từng cá nhân.",
+   "B": "Phẩm chất cũng là nét riêng, hẹp hơn bản chất.",
+   "D": "Bản tính thường chỉ nét bẩm sinh, không phải do các quan hệ xã hội tạo nên."
+  },
+  "meo": "TỔNG HÒA → BẢN CHẤT."
+ },
+ "243-17": {
+  "chuong": 1,
+  "muc": "II.1.a",
+  "ten_muc": "Những điều kiện lịch sử của sự ra đời triết học Mác",
+  "trang": "24",
+  "bai": "c3-b1",
+  "trich": "\"Giai cấp tư sản, trong quá trình thống trị giai cấp chưa đầy một thế kỷ, đã tạo ra những lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước kia gộp lại\".",
+  "giai_thich": "Đây là câu trích nguyên văn, cụm cần điền là “lực lượng sản xuất”. Nghĩ theo ý cũng ra: chữ “nhiều hơn và đồ sộ hơn” hợp với máy móc, nhà xưởng, tức là thứ đếm được.",
+  "sai": {
+   "A": "Quan hệ sản xuất không nói là “đồ sộ” được.",
+   "B": "Kiến trúc thượng tầng là nhà nước, pháp luật, tư tưởng, không phải thứ được so sánh ở đây.",
+   "D": "Cơ sở hạ tầng trong triết học là các quan hệ sản xuất, không phải đường sá, nhà máy."
+  },
+  "meo": "“Đồ sộ” = máy móc = LỰC LƯỢNG SẢN XUẤT."
+ },
+ "243-18": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "155",
+  "bai": "c3-b3",
+  "trich": "Vì vậy, phát triển kinh tế nhiều thành phần theo định hướng xã hội chủ nghĩa là vấn đề có tính quy luật để phát triển cơ sở hạ tầng xã hội chủ nghĩa.",
+  "giai_thich": "Câu trích trùng với đáp án: “phát triển kinh tế nhiều thành phần theo định hướng xã hội chủ nghĩa” là để “phát triển cơ sở hạ tầng xã hội chủ nghĩa”.",
+  "sai": {
+   "A": "Sai ở “định hướng chủ nghĩa cộng sản”; giáo trình viết là định hướng xã hội chủ nghĩa.",
+   "C": "Phát huy vai trò kiến trúc thượng tầng là việc làm đồng thời, không phải cách phát triển cơ sở hạ tầng được nêu.",
+   "D": "Giáo trình nói nhiều thành phần, không giao vai trò chính cho kinh tế tư nhân."
+  },
+  "meo": "Nhiều THÀNH PHẦN + định hướng XÃ HỘI CHỦ NGHĨA."
+ },
+ "243-21": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "142",
+  "bai": "c3-b1",
+  "trich": "Sản xuất vật chất là tiền đề của mọi hoạt động lịch sử của con người.",
+  "giai_thich": "Câu trích gần như là câu hỏi: “Sản xuất vật chất là tiền đề của mọi hoạt động lịch sử”. Có cơm ăn áo mặc rồi mới làm chính trị, nghiên cứu hay sáng tác được.",
+  "sai": {
+   "A": "Hoạt động chính trị xã hội phải dựa trên nền sản xuất vật chất.",
+   "B": "Thực nghiệm khoa học ra đời muộn, cũng phục vụ và dựa vào sản xuất.",
+   "D": "Sản xuất tinh thần cần có sản xuất vật chất làm cơ sở."
+  },
+  "meo": "Có thực mới vực được đạo."
+ },
+ "243-26": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Công cụ lao động là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất, là nguyên nhân sâu xa của mọi biến đổi kinh tế xã hội trong lịch sử; là thước đo trình độ tác động, cải biến tự nhiên của con người",
+  "giai_thich": "Giáo trình gọi công cụ lao động là “thước đo trình độ tác động, cải biến tự nhiên của con người”. Nhìn cái rìu đá hay cái máy cày là biết người thời đó làm chủ tự nhiên đến đâu.",
+  "sai": {
+   "A": "Tư liệu lao động rộng hơn, gồm cả phương tiện như nhà kho, đường vận chuyển.",
+   "B": "Phương thức lao động không được giáo trình gọi là thước đo.",
+   "C": "Đối tượng lao động là cái bị tác động (đất, quặng), không cho thấy trình độ của con người."
+  },
+  "meo": "THƯỚC ĐO → CÔNG CỤ."
+ },
  "243-39": {
   "chuong": 3,
   "muc": "V.3.a",
@@ -30,6 +227,328 @@
   },
   "meo": "Tổng hòa các quan hệ xã hội luôn đổi theo thời gian, nên gắn với lịch sử.",
   "ghi_chu": "Nên đối chiếu: giáo trình tr. 235 nêu cả nguyên tắc lịch sử – cụ thể và nguyên tắc toàn diện. Đáp án A (lịch sử) theo đề thi vì nhấn vào tổng hòa các quan hệ xã hội thay đổi theo lịch sử; phương án D cũng có cơ sở trong giáo trình."
+ },
+ "233-09": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "141",
+  "bai": "c3-b1",
+  "trich": "nhân tố quyết định trong lịch sử xét đến cùng là sự sản xuất và tái sản xuất ra đời sống hiện thực",
+  "giai_thich": "Giáo trình dùng đúng cụm “sản xuất và tái sản xuất ra đời sống hiện thực”. Chữ tái sản xuất nghĩa là làm đi làm lại không ngừng, vì xã hội ngừng sản xuất là không tồn tại được.",
+  "sai": {
+   "B": "Tư liệu tiêu dùng chỉ là một phần của sản xuất vật chất.",
+   "C": "Tư liệu sinh hoạt cũng chỉ là một phần.",
+   "D": "Giá trị tinh thần thuộc sản xuất tinh thần, dựa trên sản xuất vật chất."
+  },
+  "meo": "Thấy “ĐỜI SỐNG HIỆN THỰC” là trúng câu của Ăngghen."
+ },
+ "233-17": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "157",
+  "bai": "c3-b2",
+  "trich": "thông qua sự tác động tổng hợp của hai quy luật cơ bản là quy luật quan hệ sản xuất phù hợp với trình độ của lực lượng sản xuất",
+  "giai_thich": "Giáo trình đặt quy luật này đứng đầu trong “hai quy luật cơ bản” của xã hội. Nó cơ bản nhất vì nói về sản xuất, là nền của mọi thứ khác.",
+  "sai": {
+   "A": "Cũng là một quy luật cơ bản của xã hội và được nêu cùng chỗ, nhưng đứng sau, vì cơ sở hạ tầng chính là các quan hệ sản xuất.",
+   "B": "Đây là quy luật chung của phép biện chứng, không riêng xã hội.",
+   "D": "Đây cũng là quy luật chung của phép biện chứng."
+  },
+  "meo": "Xã hội chuyển động từ SẢN XUẤT."
+ },
+ "233-21": {
+  "chuong": 3,
+  "muc": "IV.1.b",
+  "ten_muc": "Các yếu tố cơ bản của tồn tại xã hội",
+  "trang": "209",
+  "bai": "c3-b7",
+  "trich": "Tồn tại xã hội bao gồm các yếu tố cơ bản là phương thức sản xuất vật chất, điều kiện tự nhiên, hoàn cảnh địa lý, dân số và mật độ dân số, v.v., trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất",
+  "giai_thich": "Tồn tại xã hội là “toàn bộ sinh hoạt vật chất” của xã hội (tr. 209). Trong các yếu tố của nó, “phương thức sản xuất vật chất là yếu tố cơ bản nhất”, vì có sản xuất mới có sinh hoạt.",
+  "sai": {
+   "A": "Điều kiện tự nhiên là môi trường sống, không tự tạo ra sinh hoạt của con người.",
+   "C": "Tài nguyên phải nhờ sản xuất khai thác mới thành của cải.",
+   "D": "Dân số là một yếu tố, nhưng không phải cơ bản nhất."
+  },
+  "meo": "Tồn tại xã hội: cơ bản nhất là PHƯƠNG THỨC SẢN XUẤT."
+ },
+ "233-22": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Nếu quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất thì thúc đẩy lực lượng sản xuất phát triển, ngược lại, nếu không phù hợp sẽ kìm hãm sự phát triển của lực lượng sản xuất.",
+  "giai_thich": "Chữ khóa là “trình độ phát triển của lực lượng sản xuất”. Công cụ và tay nghề đến đâu thì cách tổ chức, sở hữu phải hợp đến đó. Mang cách quản lý của nhà máy lớn vào một thửa ruộng cuốc tay thì không hợp.",
+  "sai": {
+   "A": "Kiến trúc thượng tầng là tầng trên, quan hệ sản xuất không chạy theo nó.",
+   "B": "Cơ sở hạ tầng chính là tổng hợp các quan hệ sản xuất, không thể tự phù hợp với chính mình.",
+   "D": "Gần giống nhưng sai chữ: giáo trình viết “trình độ”, không viết mức độ."
+  },
+  "meo": "Phù hợp với TRÌNH ĐỘ, học đúng từng chữ."
+ },
+ "233-23": {
+  "chuong": 3,
+  "muc": "IV.2.e",
+  "ten_muc": "Các hình thái ý thức xã hội",
+  "trang": "215–216",
+  "bai": "c3-b7",
+  "trich": "mọi học thuyết về đạo đức đã có từ trước đến nay đều là sản phẩm của tình hình kinh tế của xã hội lúc bấy giờ",
+  "giai_thich": "Câu trích có sẵn chữ cần điền: “mọi học thuyết về đạo đức”. Ăngghen muốn nói chuẩn mực tốt xấu cũng do đời sống kinh tế của từng thời tạo ra.",
+  "sai": {
+   "A": "Khoa học không có trong câu này.",
+   "B": "Chính trị gắn với giai cấp, nhà nước nên xuất hiện muộn hơn.",
+   "D": "Quá chung, không phải tên một hình thái ý thức xã hội."
+  },
+  "meo": "Câu của Ăngghen: học thuyết về ĐẠO ĐỨC ← KINH TẾ.",
+  "ghi_chu": "Câu trích này có trong giáo trình; riêng cách hỏi về hình thái “tồn tại sớm nhất” thì giáo trình không ghi trực tiếp, đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "233-24": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Công cụ lao động là yếu tố vật chất \"trung gian\", \"truyền dẫn\" giữa người lao động và đối tượng lao động trong tiến hành sản xuất.",
+  "truc_tiep": false,
+  "giai_thich": "Đáp án của đề là tư liệu lao động. Lưu ý: câu trong giáo trình bản 2019 gán chữ “trung gian”, “truyền dẫn” cho công cụ lao động. Công cụ là một bộ phận của tư liệu lao động: “Tư liệu lao động gồm công cụ lao động và phương tiện lao động” (tr. 144). Có thể hiểu là đề lấy khái niệm rộng hơn, bao cả công cụ.",
+  "sai": {
+   "A": "Phương thức lao động là cách làm, không phải yếu tố vật chất.",
+   "B": "Lực lượng lao động là con người, tức là một đầu chứ không phải khâu trung gian.",
+   "C": "Theo đáp án của đề, công cụ chỉ là một phần của tư liệu lao động. Tuy vậy câu chữ giáo trình lại nói về chính công cụ lao động, nên bạn hãy hỏi lại giảng viên khi ôn câu này."
+  },
+  "meo": "Người → tư liệu lao động (có công cụ) → đối tượng."
+ },
+ "233-26": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "quan hệ sản xuất là hình thức xã hội của quá trình sản xuất có tính ổn định tương đối",
+  "giai_thich": "Giáo trình ghi “có tính ổn định tương đối”. Máy móc đổi mới liên tục, còn luật lệ sở hữu, cách chia phần thì lâu lâu mới đổi.",
+  "sai": {
+   "B": "Biến đổi thường xuyên là đặc điểm của lực lượng sản xuất.",
+   "C": "Không có gì ổn định tuyệt đối; quan hệ sản xuất cũ rồi cũng bị thay.",
+   "D": "Cũng là đặc điểm nghiêng về lực lượng sản xuất."
+  },
+  "meo": "LỰC LƯỢNG chạy nhanh, QUAN HỆ đi chậm."
+ },
+ "233-35": {
+  "chuong": 1,
+  "muc": "II.3",
+  "ten_muc": "Vai trò của triết học Mác - Lênin trong đời sống xã hội và trong sự nghiệp đổi mới ở Việt Nam hiện nay",
+  "trang": "57",
+  "bai": "c3-b1",
+  "trich": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng sản xuất trên cơ sở tri thức khoa học ngày càng trở thành lực lượng sản xuất trực tiếp.",
+  "giai_thich": "Phương án đúng gần như chép câu này: “sự cải biến về chất các lực lượng sản xuất”, và khoa học “trở thành lực lượng sản xuất trực tiếp”. Ngày xưa phát minh nằm trong sách nhiều năm, bây giờ vào thẳng nhà máy.",
+  "sai": {
+   "B": "Kinh tế tri thức là kết quả kéo theo, không phải bản chất.",
+   "C": "Có chữ bước nhảy về chất nhưng không nói đến vai trò của khoa học.",
+   "D": "Tăng năng suất là kết quả, không phải bản chất."
+  },
+  "meo": "Bản chất: KHOA HỌC → lực lượng sản xuất TRỰC TIẾP."
+ },
+ "233-36": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "150",
+  "bai": "c3-b2",
+  "trich": "Trong thực tiễn, muốn phát triển kinh tế phải bắt đầu từ phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động.",
+  "giai_thich": "Câu trích trùng với đáp án: bắt đầu từ “phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động”. Tức là đào tạo người và sắm máy trước.",
+  "sai": {
+   "B": "Tồn tại xã hội quá rộng, gồm cả điều kiện tự nhiên, dân số.",
+   "C": "Quan hệ sản xuất phải đi theo lực lượng sản xuất, không đi trước.",
+   "D": "Cơ sở hạ tầng là các quan hệ sản xuất, cũng không phải điểm bắt đầu."
+  },
+  "meo": "Muốn giàu: NGƯỜI giỏi + CÔNG CỤ tốt trước."
+ },
+ "233-38": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "147",
+  "bai": "c3-b1",
+  "trich": "Quan hệ này có vai trò đặc biệt quan trọng, kích thích trực tiếp lợi ích con người; là \"chất xúc tác\" kinh tế thúc đẩy tốc độ, nhịp điệu sản xuất, làm năng động hoá toàn bộ đời sống kinh tế xã hội.",
+  "giai_thich": "“Quan hệ này” là quan hệ phân phối sản phẩm lao động, được nói ngay câu trước. Chia phần công bằng thì ai cũng hăng hái làm, nên nó giống “chất xúc tác” làm phản ứng nhanh hơn.",
+  "sai": {
+   "A": "Quan hệ sở hữu giữ vai trò quyết định, không phải xúc tác.",
+   "B": "Quan hệ tổ chức quản lý quyết định trực tiếp quy mô, tốc độ, hiệu quả, nhưng không được gọi là chất xúc tác.",
+   "C": "Không có mặt nào của quan hệ sản xuất mang tên này."
+  },
+  "meo": "Chia phần hợp lý → XÚC TÁC → phân phối."
+ },
+ "233-39": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Khoa học kịp thời giải quyết những mâu thuẫn, những yêu cầu do sản xuất đặt ra; có khả năng phát triển “vượt trước” và thâm nhập vào tất cả các yếu tố của sản xuất",
+  "giai_thich": "Chủ ngữ của câu trong giáo trình là “Khoa học”, và có đủ hai chữ của đề: “vượt trước” và “thâm nhập”. Lý thuyết có trước, máy móc làm theo sau.",
+  "sai": {
+   "A": "Kỹ nghệ là cách nói về ngành sản xuất, không phải yếu tố được nêu.",
+   "B": "Kỹ thuật là thứ ứng dụng, đi sau khoa học.",
+   "D": "Công nghệ cũng là kết quả ứng dụng của khoa học."
+  },
+  "meo": "VƯỢT TRƯỚC = KHOA HỌC."
+ },
+ "233-40": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Ngày nay, trong điều kiện cuộc cách mạng khoa học và công nghệ hiện đại đang phát triển, công cụ lao động được tin học hoá, tự động hoá và trí tuệ hoá càng có vai trò đặc biệt quan trọng.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình chỉ nhắc chặng cuối: công cụ lao động được “tin học hoá, tự động hoá”. Cả dãy thì lấy từ lịch sử các cuộc cách mạng công nghiệp: làm tay, rồi máy hơi nước (cơ giới), rồi điện, rồi máy tự động và tin học.",
+  "sai": {
+   "A": "Đảo điện khí hóa lên trước cơ giới hóa; máy hơi nước có trước điện.",
+   "C": "Đặt tự động hóa trước thủ công là ngược hoàn toàn.",
+   "D": "Đặt thủ công sau cơ giới và điện khí là sai thứ tự."
+  },
+  "meo": "Tay → Máy → Điện → Tự động.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "211a-01": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Quan hệ sản xuất từ chỗ là “hình thức phù hợp”, “tạo địa bàn” phát triển của lực lượng sản xuất trở thành “xiềng xích” kìm hãm sự phát triển của lực lượng sản xuất.",
+  "giai_thich": "Lúc đầu quan hệ sản xuất là chỗ dựa, sau đó thành “xiềng xích” vì không còn hợp. Giáo trình nói rõ: “đi sau” hay “vượt trước” trình độ lực lượng sản xuất “đều là không phù hợp” (tr. 148). Giống đôi giày: chật quá hay rộng quá đều khó đi.",
+  "sai": {
+   "A": "Phù hợp thì thúc đẩy, không phải cản trở.",
+   "C": "Tư tưởng bảo thủ thuộc lĩnh vực tinh thần, không phải nguyên nhân từ chính quan hệ sản xuất.",
+   "D": "Giai cấp thống trị mục ruỗng là biểu hiện đi kèm, không phải nguyên nhân gốc."
+  },
+  "meo": "Chật quá hay rộng quá đều là giày DỞ."
+ },
+ "211a-03": {
+  "chuong": 3,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "151",
+  "bai": "c3-b3",
+  "trich": "Bộ phận có quyền lực mạnh nhất trong kiến trúc thượng tầng của xã hội có đối kháng giai cấp là nhà nước",
+  "giai_thich": "Đề chép nguyên câu, chỉ bỏ hai chữ cuối: “nhà nước”. Nhà nước có quân đội, tòa án, luật pháp nên mạnh hơn mọi tổ chức khác.",
+  "sai": {
+   "A": "Đảng phái muốn thực hiện đường lối của mình cũng phải thông qua nhà nước.",
+   "B": "Giáo hội có ảnh hưởng về tinh thần, không có bộ máy cưỡng chế như nhà nước.",
+   "D": "Tổ chức chính trị nói chung không mạnh bằng nhà nước."
+  },
+  "meo": "Có LUẬT và có LÍNH → nhà nước mạnh nhất."
+ },
+ "211a-04": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "145",
+  "bai": "c3-b1",
+  "trich": "trình độ phát triển của công cụ lao động là một nhân tố quyết định năng suất lao động xã hội",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không có câu nói năng suất là chỉ tiêu quan trọng nhất, nhưng coi năng suất lao động xã hội là kết quả của trình độ công cụ lao động. Cách hiểu phổ biến: nền sản xuất tiến bộ hơn thì trong cùng một giờ làm ra nhiều hơn.",
+  "sai": {
+   "A": "Thu nhập bình quân cho biết mức sống, có thể cao nhờ bán tài nguyên.",
+   "B": "HDI đo sự phát triển con người (sức khỏe, học vấn, thu nhập), không đo riêng sản xuất.",
+   "D": "GDP đo quy mô: nước đông dân có thể có GDP lớn mà trình độ sản xuất chưa cao."
+  },
+  "meo": "Hỏi TRÌNH ĐỘ sản xuất → NĂNG SUẤT."
+ },
+ "211a-08": {
+  "chuong": 3,
+  "muc": "II.2.b",
+  "ten_muc": "Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "trang": "184",
+  "bai": "c3-b5",
+  "trich": "Tuy nhiên, khi dân tộc quốc gia hình thành thì kinh tế được hiểu là một nền kinh tế thống nhất của một quốc gia có tính độc lập, tự chủ.",
+  "giai_thich": "Đề chép gần nguyên câu và giấu hai chữ cuối: “độc lập, tự chủ”. Một nước có nền kinh tế của mình thì phải tự quyết, không lệ thuộc nước khác.",
+  "sai": {
+   "A": "“Đặc thù” không có trong câu của giáo trình, còn thống nhất thì đề đã nêu sẵn.",
+   "B": "Chữ thống nhất đã có trong câu hỏi, nhắc lại là thừa; thiếu chữ tự chủ.",
+   "C": "“Hệ thống” không phải tính chất được nêu."
+  },
+  "meo": "ĐỘC LẬP đi liền với TỰ CHỦ."
+ },
+ "211a-11": {
+  "chuong": 1,
+  "muc": "II.3",
+  "ten_muc": "Vai trò của triết học Mác - Lênin trong đời sống xã hội và trong sự nghiệp đổi mới ở Việt Nam hiện nay",
+  "trang": "57",
+  "bai": "c3-b1",
+  "trich": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng sản xuất trên cơ sở tri thức khoa học ngày càng trở thành lực lượng sản xuất trực tiếp.",
+  "giai_thich": "Giáo trình có đủ hai vế: “cải biến về chất các lực lượng sản xuất” và khoa học “trở thành lực lượng sản xuất trực tiếp”. Hỏi bản chất thì tìm phương án nói khoa học đi thẳng vào sản xuất.",
+  "sai": {
+   "A": "Bước nhảy về chất đúng một nửa, vì thiếu vai trò của khoa học.",
+   "B": "Kinh tế tri thức là kết quả của cuộc cách mạng này.",
+   "D": "Năng suất cao cũng là kết quả."
+  },
+  "meo": "KHOA HỌC thành lực lượng sản xuất TRỰC TIẾP."
+ },
+ "211a-12": {
+  "chuong": 3,
+  "muc": "II.2.b",
+  "ten_muc": "Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "trang": "183",
+  "bai": "c3-b5",
+  "trich": "Như vậy, các nhà kinh điển nói về dân tộc với nghĩa là quốc gia dân tộc và nhấn mạnh những yếu tố thống nhất, ổn định trong các cộng đồng dân tộc.",
+  "giai_thich": "Giáo trình viết nguyên cụm: “nhấn mạnh những yếu tố thống nhất, ổn định”. Cứ nhớ đúng hai chữ theo đúng thứ tự là chọn được.",
+  "sai": {
+   "A": "Thiếu chữ thống nhất; chữ bền vững không có trong câu.",
+   "B": "Đúng một chữ, sai chữ bền vững.",
+   "C": "Đúng một chữ, sai chữ đoàn kết."
+  },
+  "meo": "Dân tộc – quốc gia: THỐNG NHẤT, ỔN ĐỊNH."
+ },
+ "211a-16": {
+  "chuong": 3,
+  "muc": "I.4.c",
+  "ten_muc": "Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "trang": "160",
+  "bai": "c3-b2",
+  "trich": "tiếp thu, kế thừa những thành tựu của nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt là về khoa học công nghệ, để phát triển nhanh lực lượng sản xuất",
+  "truc_tiep": false,
+  "giai_thich": "Câu trong giáo trình viết “đặc biệt là về khoa học công nghệ”, không nhắc trình độ tổ chức quản lý. Đáp án của đề chọn trình độ tổ chức quản lý, hiểu là kinh nghiệm quản lý sản xuất của chủ nghĩa tư bản cũng cần học. Hai cách nói khác nhau, nên bạn hãy hỏi lại giảng viên khi ôn câu này.",
+  "sai": {
+   "A": "“Sự phát triển xã hội” quá chung, không chỉ ra được cái gì cần kế thừa.",
+   "C": "Đây lại là cụm giáo trình bản 2019 nêu đích danh, nhưng đáp án theo đề không chọn.",
+   "D": "Thành tựu kinh tế cũng quá rộng, không phải điều được nhấn mạnh."
+  },
+  "meo": "Theo đề: QUẢN LÝ. Theo giáo trình: KHOA HỌC CÔNG NGHỆ.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "211a-29": {
+  "chuong": 3,
+  "muc": "II.2.a",
+  "ten_muc": "Các hình thức cộng đồng người trước khi hình thành dân tộc",
+  "trang": "181",
+  "bai": "c3-b5",
+  "trich": "Cũng như thị tộc, mỗi bộ lạc có tên gọi riêng; các thành viên nói chung một thứ tiếng; có những tập quan và tín ngưỡng chung. Song lãnh thổ của bộ lạc có sự ổn định hơn so với thị tộc.",
+  "giai_thich": "Câu thứ nhất mở đầu bằng “Cũng như thị tộc”, tức là các điểm giống nhau. Câu thứ hai mở đầu bằng chữ “Song”, tức là điểm khác: lãnh thổ “ổn định hơn so với thị tộc”.",
+  "sai": {
+   "A": "Tập quán, tín ngưỡng chung là điểm giống nhau.",
+   "B": "Có tên gọi riêng cũng là điểm giống nhau.",
+   "C": "Nói chung một thứ tiếng cũng là điểm giống nhau."
+  },
+  "meo": "Sau chữ SONG là điểm KHÁC: lãnh thổ."
+ },
+ "211a-33": {
+  "chuong": 3,
+  "muc": "II.3.a",
+  "ten_muc": "Quan hệ giai cấp - dân tộc",
+  "trang": "187",
+  "bai": "c3-b5",
+  "trich": "Phương thức sản xuất tư bản chủ nghĩa là động lực mạnh mẽ nhất của quá trình thay thế hình thức cộng đồng bộ tộc bằng hình thức cộng đồng dân tộc.",
+  "giai_thich": "Giáo trình nói chính “Phương thức sản xuất tư bản chủ nghĩa” đã thúc đẩy bộ tộc chuyển thành dân tộc. Ở phương Tây, thị trường chung của chủ nghĩa tư bản nối các vùng bị chia cắt lại thành một quốc gia. Cụm cần điền là thuật ngữ chuẩn phương thức sản xuất.",
+  "sai": {
+   "B": "Cách thức sản xuất là chữ dùng hằng ngày, không phải thuật ngữ.",
+   "C": "Giáo trình gọi là hình thái kinh tế - xã hội, không viết tắt như vậy.",
+   "D": "Hình thức sản xuất cũng không phải thuật ngữ của giáo trình ở đây."
+  },
+  "meo": "Thuật ngữ chuẩn: PHƯƠNG THỨC sản xuất."
  },
  "211a-37": {
   "chuong": 1,
@@ -61,6 +580,833 @@
   },
   "meo": "Đối kháng là chuyện GIAI CẤP → chỉ trong xã hội."
  },
+ "211b-05": {
+  "chuong": 3,
+  "muc": "II.2.a",
+  "ten_muc": "Các hình thức cộng đồng người trước khi hình thành dân tộc",
+  "trang": "181",
+  "bai": "c3-b5",
+  "trich": "vai trò của các thành viên phụ thuộc vào vị trí của họ trong nền sản xuất nguyên thuỷ",
+  "giai_thich": "Câu trích trùng với đáp án: “vị trí của họ trong nền sản xuất nguyên thuỷ”. Thị tộc là thời nguyên thủy, ai làm việc gì thì giữ vai trò ấy.",
+  "sai": {
+   "A": "Sai ở “quyền lực”: thời đó chưa có giai cấp nên chưa có quyền lực kiểu thống trị.",
+   "C": "Sai thời đại: thị tộc không thuộc nền sản xuất hiện đại.",
+   "D": "Cũng sai thời đại."
+  },
+  "meo": "Thị tộc → NGUYÊN THỦY → VỊ TRÍ."
+ },
+ "211b-08": {
+  "chuong": 3,
+  "muc": "II.2.b",
+  "ten_muc": "Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "trang": "183",
+  "bai": "c3-b5",
+  "trich": "Chủ quyền lãnh thổ quốc gia bao giờ cũng là vấn đề thiêng liêng của mỗi dân tộc.",
+  "giai_thich": "Câu trích trả lời nguyên văn: “Chủ quyền lãnh thổ quốc gia bao giờ cũng là vấn đề thiêng liêng”. Đất của tổ tiên là thứ phải giữ bằng mọi giá.",
+  "sai": {
+   "A": "Kinh tế quan trọng nhưng không được gọi là thiêng liêng.",
+   "C": "Nhà nước và pháp luật là một đặc trưng của dân tộc, không phải điều được nêu ở đây.",
+   "D": "Văn hóa đặc thù cũng là một đặc trưng khác."
+  },
+  "meo": "THIÊNG LIÊNG → CHỦ QUYỀN LÃNH THỔ."
+ },
+ "211b-11": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "153",
+  "bai": "c3-b3",
+  "trich": "có những bộ phận của kiến trúc thượng tầng thay đổi nhanh chóng cùng với sự thay đổi của cơ sở hạ tầng như chính trị, luật pháp",
+  "giai_thich": "Câu trích nêu ví dụ thay đổi nhanh: “chính trị, luật pháp”. Câu liền sau nêu ví dụ thay đổi chậm: “tôn giáo, nghệ thuật”. Chế độ đổi là luật đổi ngay, còn tín ngưỡng thì giữ rất lâu.",
+  "sai": {
+   "A": "Lẫn tôn giáo, là yếu tố thay đổi chậm.",
+   "C": "Cả hai đều thay đổi chậm.",
+   "D": "Lẫn nghệ thuật, là yếu tố thay đổi chậm."
+  },
+  "meo": "NHANH: chính trị, pháp luật. CHẬM: tôn giáo, nghệ thuật."
+ },
+ "211b-14": {
+  "chuong": 3,
+  "muc": "V.2",
+  "ten_muc": "Hiện tượng tha hóa con người và vấn đề giải phóng con người",
+  "trang": "230",
+  "bai": "c3-b8",
+  "trich": "Tha hóa con người là thuộc tính vốn có của các nền sản xuất dựa trên chế độ tư hữu tư liệu sản xuất, nhưng nó được đẩy lên ở mức cao nhất trong nền sản xuất tư bản chủ nghĩa.",
+  "truc_tiep": false,
+  "giai_thich": "Lưu ý kỹ câu này: giáo trình bản 2019 viết “Tha hóa con người là thuộc tính vốn có”, trong khi đáp án của đề là tha hóa lao động. Hai ý gắn với nhau, vì giáo trình cũng viết “Lao động bị tha hóa là nội dung chính yếu, là nguyên nhân, là thực chất của sự tha hóa của con người” (tr. 229). Bạn hãy hỏi lại giảng viên khi ôn câu này.",
+  "sai": {
+   "A": "Giáo trình không dùng cụm tha hóa sản xuất ở đoạn này.",
+   "C": "Giáo trình cũng không dùng cụm tha hóa nhân cách ở đoạn này.",
+   "D": "Đây lại chính là chữ mở đầu câu trích của giáo trình. Đề chọn tha hóa lao động, có thể hiểu là lấy cái gốc của nó."
+  },
+  "meo": "Lao động bị tha hóa là GỐC, con người bị tha hóa là HỆ QUẢ."
+ },
+ "211b-15": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "150",
+  "bai": "c3-b2",
+  "trich": "thiết lập một quan hệ sản xuất mới phải căn cứ từ trình độ phát triển của lực lượng sản xuất, không phải là kết quả của mệnh lệnh hành chính, của mọi sắc lệnh từ trên ban xuống",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không có nguyên câu này, nhưng quy luật cho thấy hai mặt phải đi cùng nhau: quan hệ sản xuất “đi sau” hay “vượt trước” đều không phù hợp (tr. 148). Vì vậy phải làm song song: vừa nâng sản xuất, vừa từng bước chỉnh quan hệ cho khớp.",
+  "sai": {
+   "A": "Chờ sản xuất thật hiện đại rồi mới xây quan hệ mới là để quan hệ sản xuất đi sau.",
+   "B": "Nói ngược: kiến trúc thượng tầng phải phù hợp với cơ sở hạ tầng.",
+   "C": "Xây quan hệ mới trước rồi kéo sản xuất theo là vượt trước, dễ thành duy ý chí."
+  },
+  "meo": "Đi bằng HAI CHÂN: lực lượng + quan hệ, cùng lúc."
+ },
+ "211b-16": {
+  "chuong": 3,
+  "muc": "II.2.b",
+  "ten_muc": "Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "trang": "182",
+  "bai": "c3-b5",
+  "trich": "đã nêu ra những đặc trưng cơ bản của dân tộc, phân tích một cách khoa học quy luật hình thành, phát triển của dân tộc và chỉ rõ lập trường của giai cấp vô sản đối với vấn đề dân tộc",
+  "giai_thich": "Câu trích ghi rõ: “lập trường của giai cấp vô sản đối với vấn đề dân tộc”. Chủ nghĩa Mác là lý luận của giai cấp công nhân nên nhìn vấn đề nào cũng từ lập trường ấy.",
+  "sai": {
+   "A": "Giai cấp tư sản là đối tượng mà các ông phê phán.",
+   "B": "Nông dân là lực lượng cách mạng nhưng không phải lập trường của chủ nghĩa Mác.",
+   "D": "Địa chủ là giai cấp bóc lột của xã hội phong kiến."
+  },
+  "meo": "Mác – Ăngghen – Lênin → VÔ SẢN."
+ },
+ "211b-20": {
+  "chuong": 3,
+  "muc": "II.2.b",
+  "ten_muc": "Dân tộc - hình thức cộng đồng người phổ biến hiện nay",
+  "trang": "186–187",
+  "bai": "c3-b5",
+  "trich": "Thực tiễn lịch sử cho thấy, ở Trung Quốc, Ấn Độ, Việt Nam... dân tộc được hình thành rất sớm, không gắn với sự ra đời của chủ nghĩa tư bản.",
+  "giai_thich": "Đề hỏi câu SAI. Giáo trình lấy ví dụ Trung Quốc, Ấn Độ, Việt Nam: dân tộc “hình thành rất sớm, không gắn với sự ra đời của chủ nghĩa tư bản”. Phương án sai nói ngược lại.",
+  "sai": {
+   "A": "Câu đúng, gần nguyên văn giáo trình trang 186.",
+   "B": "Câu đúng: “Sự hình thành các quốc gia, dân tộc ở phương Đông có tính đặc thù riêng” (tr. 186).",
+   "C": "Câu đúng: “dân tộc hình thành từ nhiều bộ tộc khác nhau trong một quốc gia” (tr. 186)."
+  },
+  "meo": "TÂY gắn với tư bản. ĐÔNG thì không, có sớm hơn."
+ },
+ "211b-22": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Khoa học kịp thời giải quyết những mâu thuẫn, những yêu cầu do sản xuất đặt ra; có khả năng phát triển “vượt trước” và thâm nhập vào tất cả các yếu tố của sản xuất",
+  "giai_thich": "Đề chép gần nguyên câu và giấu chữ đầu tiên: “Khoa học”. Nó thâm nhập vào cả người lao động (kiến thức), công cụ (máy móc) lẫn đối tượng lao động (vật liệu mới).",
+  "sai": {
+   "B": "Công cụ lao động là yếu tố động nhất, nhưng không “vượt trước” khoa học.",
+   "C": "Công nghệ là khoa học đã được đem ứng dụng, nên đi sau.",
+   "D": "Trình độ người lao động tăng lên nhờ khoa học."
+  },
+  "meo": "VƯỢT TRƯỚC + THÂM NHẬP = KHOA HỌC."
+ },
+ "211b-30": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "159",
+  "bai": "c3-b4",
+  "trich": "Do sự giao lưu, hợp tác quốc tế mà giữa các trung tâm, các khu vực, các quốc gia xuất hiện khả năng một số nước đi sau có thể rút ngắn tiến trình lịch sử.",
+  "giai_thich": "Giáo trình nêu hai lý do ở hai câu liền nhau: “Do quy luật phát triển không đều” nên có nơi đi trước, nơi đi sau; rồi “Do sự giao lưu, hợp tác quốc tế” nên nơi đi sau học được của nơi đi trước. Phương án đúng gộp đủ hai lý do.",
+  "sai": {
+   "A": "Mong muốn thì nước nào cũng có, nhưng mong muốn không tự tạo ra khả năng.",
+   "B": "Nhân tố chủ quan giúp biến khả năng thành hiện thực, không phải nguồn sinh ra khả năng đó.",
+   "D": "Điều chỉnh chiến lược cũng là nhân tố chủ quan."
+  },
+  "meo": "Không đều → có nơi đi trước. Giao lưu → HỌC ĐƯỢC của nhau."
+ },
+ "211b-36": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "142",
+  "bai": "c3-b1",
+  "trich": "Sự sản xuất xã hội, tức là sản xuất và tái sản xuất ra đời sống hiện thực, bao gồm ba phương diện không tách rời nhau là sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người.",
+  "giai_thich": "Giáo trình kể ba phương diện: sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người. Phương án đúng có được hai trong ba phương diện, nhiều hơn các phương án còn lại.",
+  "sai": {
+   "A": "Tư liệu tiêu dùng chỉ là một phần nhỏ của sản xuất vật chất.",
+   "B": "Tư liệu sinh hoạt cũng chỉ là một phần của sản xuất vật chất.",
+   "D": "Cụm này có trong giáo trình, nhưng giáo trình viết đủ là “sản xuất và tái sản xuất ra đời sống hiện thực”. Phương án cắt mất phần sau nên không nói rõ sản xuất ra cái gì."
+  },
+  "meo": "Ba thứ: của cải – tinh thần – con người.",
+  "ghi_chu": "Nên đối chiếu: không phương án nào nêu đủ ba phương diện của giáo trình; đáp án chọn phương án gần đủ nhất."
+ },
+ "211c-05": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "150",
+  "bai": "c3-b2",
+  "trich": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát, là sự vận dụng quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất trong phát triển kinh tế ở Việt Nam hiện nay.",
+  "giai_thich": "Giáo trình nói kinh tế thị trường định hướng xã hội chủ nghĩa là “sự vận dụng quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”. Nước ta có chỗ làm tay, có chỗ làm máy hiện đại, nhiều trình độ khác nhau nên cần nhiều thành phần kinh tế.",
+  "sai": {
+   "A": "Quan hệ tồn tại xã hội – ý thức xã hội giải thích đời sống tinh thần, không phải cơ cấu kinh tế.",
+   "C": "Đấu tranh giai cấp không phải cơ sở của chủ trương nhiều thành phần.",
+   "D": "Quy luật mâu thuẫn quá chung."
+  },
+  "meo": "Nhiều TRÌNH ĐỘ sản xuất → nhiều THÀNH PHẦN kinh tế."
+ },
+ "211c-06": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "225",
+  "bai": "c3-b8",
+  "trich": "“Người là giống vật duy nhất có thể bằng lao động mà thoát khỏi trạng thái thuần túy là loài vật”.",
+  "giai_thich": "Câu của Ăngghen có sẵn chữ cần điền: “bằng lao động”. Con vật dùng cái có sẵn, còn con người làm ra cái mình cần.",
+  "sai": {
+   "A": "Giao tiếp phát triển từ nhu cầu phối hợp khi lao động.",
+   "B": "Nhận thức cũng phát triển nhờ lao động.",
+   "D": "Suy nghĩ cũng là kết quả của quá trình lao động."
+  },
+  "meo": "Thoát khỏi loài vật nhờ LAO ĐỘNG."
+ },
+ "211c-08": {
+  "chuong": 3,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "151",
+  "bai": "c3-b3",
+  "trich": "Quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình nêu ba loại quan hệ sản xuất nhưng không lấy ví dụ xã hội phong kiến ở đây. Mầm mống là cái sẽ lớn lên thành xã hội kế tiếp. Sau phong kiến là tư bản, nên mầm mống là quan hệ sản xuất tư bản chủ nghĩa.",
+  "sai": {
+   "A": "Xã hội chủ nghĩa còn cách một bậc, chưa nảy mầm trong lòng phong kiến.",
+   "C": "Cộng sản chủ nghĩa càng xa hơn.",
+   "D": "Chiếm hữu nô lệ là cái đã qua, tức là tàn dư."
+  },
+  "meo": "Tàn dư = xã hội TRƯỚC. Mầm mống = xã hội SAU."
+ },
+ "211c-11": {
+  "chuong": 3,
+  "muc": "III.1.c",
+  "ten_muc": "Đặc trưng cơ bản của nhà nước",
+  "trang": "195",
+  "bai": "c3-b5",
+  "trich": "Hình thành biên giới quốc gia giữa các nhà nước với tư cách là một quốc gia – dân tộc.",
+  "truc_tiep": false,
+  "giai_thich": "Trang 183 liệt kê các phần của lãnh thổ: đất liền, vùng biển, vùng trời, hải đảo, thềm lục địa. Còn cái để xác định thì là đường ranh: “biên giới quốc gia”. Giáo trình không nối hai ý thành một câu như đề, nên phải ghép lại.",
+  "sai": {
+   "A": "Đất liền và hải đảo là bộ phận của lãnh thổ, không phải cái để xác định nó.",
+   "B": "Thềm lục địa cũng là một bộ phận.",
+   "C": "Vùng biển, vùng trời cũng là bộ phận."
+  },
+  "meo": "Ba phương án là BỘ PHẬN, một phương án là ĐƯỜNG RANH."
+ },
+ "203-13": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "224",
+  "bai": "c3-b8",
+  "trich": "Không phải đặc tính sinh học, bản năng sinh học, sự sinh tồn thể xác là cái duy nhất tạo nên bản chất của con người, mà con người còn là một thực thể xã hội.",
+  "giai_thich": "Đề hỏi câu SAI. Giáo trình mở đầu bằng “Không phải”, rồi mới kể bản năng sinh học là “cái duy nhất”. Phương án sai bỏ mất chữ Không phải nên thành ngược nghĩa.",
+  "sai": {
+   "A": "Câu đúng: “không thể tách rời hai phương diện sinh học và xã hội của con người” (tr. 225).",
+   "B": "Câu đúng: con người là “một bộ phận của giới tự nhiên” (tr. 225).",
+   "C": "Câu đúng: con người vừa là thực thể sinh học, vừa là thực thể xã hội."
+  },
+  "meo": "Thấy “DUY NHẤT” trong câu hỏi về con người → nghi ngay."
+ },
+ "203-17": {
+  "chuong": 3,
+  "muc": "II.1.a",
+  "ten_muc": "Giai cấp",
+  "trang": "166",
+  "bai": "c3-b1",
+  "trich": "Trong những quan hệ trên, quan hệ đối với tư liệu sản xuất là quan hệ cơ bản và chủ yếu nhất quyết định trực tiếp đến địa vị kinh tế - xã hội của các giai cấp.",
+  "giai_thich": "Câu trích trả lời thẳng: “quan hệ đối với tư liệu sản xuất”. Ai có ruộng, có nhà máy thì người đó ở thế làm chủ, còn người tay không phải đi làm thuê.",
+  "sai": {
+   "A": "Phân phối của cải phụ thuộc vào việc ai sở hữu tư liệu sản xuất.",
+   "B": "Quá chung; sản xuất vật chất gồm nhiều quan hệ khác nhau.",
+   "D": "Quyền quản lý cũng do quyền sở hữu quyết định."
+  },
+  "meo": "Ai CÓ tư liệu sản xuất, người đó CÓ địa vị."
+ },
+ "203-18": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "150",
+  "bai": "c3-b7",
+  "trich": "Sự liên hệ và tác động lẫn nhau giữa những quan hệ vật chất với các quan hệ tinh thần của xã hội được phản ánh trong quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội.",
+  "giai_thich": "Đề chép nguyên câu, chỉ giấu tên quy luật ở cuối. Quan hệ vật chất là cơ sở hạ tầng, quan hệ tinh thần là kiến trúc thượng tầng.",
+  "sai": {
+   "B": "Quy luật mâu thuẫn là quy luật chung, không nói riêng hai loại quan hệ này.",
+   "C": "Cả hai vế của quy luật này đều thuộc lĩnh vực vật chất, không có quan hệ tinh thần.",
+   "D": "Đấu tranh giai cấp nói về quan hệ giữa các giai cấp."
+  },
+  "meo": "VẬT CHẤT = hạ tầng. TINH THẦN = thượng tầng."
+ },
+ "203-19": {
+  "chuong": 3,
+  "muc": "II.1.a",
+  "ten_muc": "Giai cấp",
+  "trang": "169",
+  "bai": "c3-b5",
+  "trich": "Trong quá trình phát triển của lịch sử, các giai cấp cơ bản và không cơ bản có thể có sự chuyển hoá do sự phát triển và thay thế nhau của các phương thức sản xuất.",
+  "giai_thich": "Đề hỏi câu SAI. Giáo trình nói giai cấp cơ bản và không cơ bản “có thể có sự chuyển hoá”. Câu nói không thể chuyển hóa là sai. Mẹo làm bài: phương án A và D trái ngược nhau nên một trong hai phải sai.",
+  "sai": {
+   "B": "Câu này diễn đạt cũng chưa chuẩn, vì chỉ giai cấp không cơ bản mới “gắn với phương thức sản xuất tàn dư, hoặc mầm mống” (tr. 169). Nhưng câu nói không thể chuyển hóa sai rõ hơn.",
+   "C": "Câu đúng: “gắn với phương thức sản xuất thống trị” (tr. 169).",
+   "D": "Câu đúng, trùng với câu trích."
+  },
+  "meo": "Hai câu TRÁI NHAU → câu sai nằm ở đó.",
+  "ghi_chu": "Giáo trình trang 169 ghi trực tiếp ý chuyển hóa. Phương án B cũng diễn đạt chưa chuẩn (giai cấp không cơ bản mới gắn với phương thức sản xuất tàn dư hoặc mầm mống), nhưng A là câu sai rõ nhất."
+ },
+ "203-20": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "149",
+  "bai": "c3-b6",
+  "trich": "Từ chỗ là các hình thức phát triển của lực lượng sản xuất, những quan hệ ấy trở thành những xiềng xích của các lực lượng sản xuất. Khi đó bắt đầu thời đại một cuộc cách mạng xã hội\".",
+  "giai_thich": "Câu của Mác kết thúc bằng “một cuộc cách mạng xã hội”. Nghĩ theo ý cũng ra: khi bị trói bằng xiềng xích thì phải bẻ xiềng, tức là làm cách mạng.",
+  "sai": {
+   "B": "Chế độ xã hội mới là kết quả sau cách mạng.",
+   "C": "Hình thái mới cũng là kết quả sau cách mạng.",
+   "D": "Tổ chức kinh tế mới không phải chữ của Mác ở câu này."
+  },
+  "meo": "Xiềng xích → CÁCH MẠNG."
+ },
+ "203-22": {
+  "chuong": 3,
+  "muc": "II.1.a",
+  "ten_muc": "Giai cấp",
+  "trang": "164",
+  "bai": "c3-b5",
+  "trich": "giai cấp là tập hợp những người có cùng một chức năng xã hội, cùng một lối sống hoặc mức sống, cùng một địa vị và uy tín xã hội",
+  "giai_thich": "“Theo họ” trong giáo trình là các “nhà triết học và xã hội học tư sản” (tr. 164). Cách chia này dựa vào lối sống, uy tín, tức là bề ngoài, và bỏ qua chuyện ai sở hữu tư liệu sản xuất.",
+  "sai": {
+   "B": "Triết học Mác chia giai cấp theo quan hệ với tư liệu sản xuất.",
+   "C": "Giáo trình không gán quan điểm này cho duy vật siêu hình.",
+   "D": "Giáo trình cũng không gán cho duy tâm khách quan."
+  },
+  "meo": "Nói lối sống, uy tín mà không nói SỞ HỮU → học giả TƯ SẢN."
+ },
+ "203-28": {
+  "chuong": 3,
+  "muc": "I.4.c",
+  "ten_muc": "Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "trang": "160",
+  "bai": "c3-b4",
+  "trich": "Học thuyết hình thái kinh tế - xã hội là cơ sở lí luận, phương pháp luận khoa học trong quán triệt quan điểm đường lối của Đảng Cộng sản Việt Nam.",
+  "giai_thich": "Giáo trình gọi học thuyết hình thái kinh tế - xã hội là “cơ sở lí luận, phương pháp luận khoa học” cho đường lối. Đề hỏi cơ sở để xây dựng cả một xã hội, nên cần học thuyết nói về toàn bộ xã hội.",
+  "sai": {
+   "A": "Giá trị thặng dư giải thích sự bóc lột trong chủ nghĩa tư bản, thuộc kinh tế chính trị.",
+   "C": "Hình thái ý thức xã hội chỉ nói về đời sống tinh thần.",
+   "D": "Giá trị cũng thuộc kinh tế chính trị, nói về hàng hóa."
+  },
+  "meo": "Xây cả XÃ HỘI → học thuyết hình thái kinh tế - XÃ HỘI."
+ },
+ "203-29": {
+  "chuong": 3,
+  "muc": "I.4.a",
+  "ten_muc": "Phạm trù hình thái kinh tế - xã hội",
+  "trang": "157",
+  "bai": "c3-b4",
+  "trich": "Lực lượng sản xuất là nền tảng vật chất của xã hội, tiêu chuẩn khách quan để phân biệt các thời đại kinh tế khác nhau",
+  "giai_thich": "Đề hỏi câu SAI. Giáo trình viết “nền tảng vật chất”, đề đổi thành “nền tảng tinh thần”. Giáo trình viết “thời đại kinh tế”, đề đổi thành thời đại xã hội. Một câu bị sửa hai chỗ.",
+  "sai": {
+   "A": "Câu đúng: hình thái kinh tế - xã hội là “một phạm trù cơ bản của chủ nghĩa duy vật lịch sử” (tr. 156).",
+   "C": "Câu đúng: kiến trúc thượng tầng “tiêu biểu cho bộ mặt tinh thần của đời sống xã hội” (tr. 157).",
+   "D": "Câu đúng: quan hệ sản xuất “chi phối và quyết định mọi quan hệ xã hội” (tr. 157)."
+  },
+  "meo": "Lực lượng sản xuất = VẬT CHẤT. Thượng tầng = TINH THẦN."
+ },
+ "203-32": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "155",
+  "bai": "c3-b3",
+  "trich": "Để xác lập cơ sở hạ tầng xã hội chủ nghĩa, đòi hỏi tất yếu phải xoá bỏ cơ sở hạ tầng cũ thông qua cuộc cách mạng xã hội chủ nghĩa.",
+  "giai_thich": "Câu trích ghi đủ tên: “cuộc cách mạng xã hội chủ nghĩa”. Bốn phương án rất giống nhau, chỉ khác thứ tự chữ, nên phải đọc chậm.",
+  "sai": {
+   "A": "Đảo chữ, không có tên gọi này.",
+   "B": "Quá chung: cách mạng xã hội có nhiều loại, cách mạng tư sản cũng là một loại.",
+   "D": "Giải phóng dân tộc là giành độc lập, chưa phải xác lập cơ sở hạ tầng xã hội chủ nghĩa."
+  },
+  "meo": "Muốn có hạ tầng XHCN → cách mạng XHCN."
+ },
+ "203-35": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "155",
+  "bai": "c3-b3",
+  "trich": "Để xây dựng cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa, cần phải tránh khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp các quy luật khách quan.",
+  "giai_thich": "Câu trích có hai ý: “chủ quan duy ý chí” và “bất chấp các quy luật khách quan”. Phương án đúng có đủ cả hai. Các phương án khác thay một chữ để gài bẫy.",
+  "sai": {
+   "B": "Chỉ nói quy luật xã hội, hẹp hơn quy luật khách quan.",
+   "C": "Sai ở “quy luật chủ quan”: quy luật nào cũng khách quan.",
+   "D": "Chỉ nói quy luật kinh tế, cũng hẹp hơn."
+  },
+  "meo": "Phải có chữ quy luật KHÁCH QUAN."
+ },
+ "203-41": {
+  "chuong": 1,
+  "muc": "II.3",
+  "ten_muc": "Vai trò của triết học Mác - Lênin trong đời sống xã hội và trong sự nghiệp đổi mới ở Việt Nam hiện nay",
+  "trang": "57",
+  "bai": "c3-b1",
+  "trich": "Bản chất của cuộc cách mạng khoa học và công nghệ hiện đại là sự cải biến về chất các lực lượng sản xuất trên cơ sở tri thức khoa học ngày càng trở thành lực lượng sản xuất trực tiếp.",
+  "giai_thich": "Giáo trình có đủ hai vế: “cải biến về chất các lực lượng sản xuất” và khoa học “trở thành lực lượng sản xuất trực tiếp”. Phương án đúng giữ cả hai.",
+  "sai": {
+   "B": "Năng suất lao động cao là kết quả, không phải bản chất.",
+   "C": "Kinh tế tri thức cũng là kết quả kéo theo.",
+   "D": "Câu dài, kể nhiều lợi ích, nhưng không nhắc tới khoa học nên chưa chạm bản chất."
+  },
+  "meo": "Đừng chọn câu dài nhất; hãy tìm chữ KHOA HỌC."
+ },
+ "203-48": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "156",
+  "bai": "c3-b3",
+  "trich": "Tuyệt đối hoá kinh tế, hạ thấp hoặc phủ nhận yếu tố chính trị là rơi vào quan điểm duy vật tầm thường, duy vật kinh tế",
+  "giai_thich": "Nói kinh tế quyết định “duy nhất” chính là tuyệt đối hóa kinh tế, và giáo trình gọi đó là “quan điểm duy vật tầm thường, duy vật kinh tế”. Ăngghen cũng phản đối chữ duy nhất: ông chỉ nói kinh tế quyết định “xét đến cùng” (tr. 141).",
+  "sai": {
+   "B": "Duy tâm khách quan coi tinh thần quyết định, không phải kinh tế.",
+   "C": "Duy vật biện chứng thừa nhận cả sự tác động trở lại của chính trị, tư tưởng.",
+   "D": "Duy vật siêu hình không phải tên gọi giáo trình dùng cho lỗi này."
+  },
+  "meo": "“Xét đến cùng” = đúng. “DUY NHẤT” = tầm thường.",
+  "ghi_chu": "Đã sửa đáp án: file Studocu tô phương án C (duy vật biện chứng) là sai."
+ },
+ "203-49": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "158",
+  "bai": "c3-b4",
+  "trich": "Xu hướng cơ bản, xu hướng chung của sự vận động, phát triển lịch sử loài người là do sự chi phối của quy luật khách quan",
+  "giai_thich": "Chữ “tự nhiên” trong câu của Mác không có nghĩa là xã hội chạy theo luật của núi sông. Nó có nghĩa là xã hội cũng có quy luật riêng, không theo ý muốn của ai. Giáo trình nói đó là “do sự chi phối của quy luật khách quan”.",
+  "sai": {
+   "A": "Bẫy ở chữ tự nhiên: xã hội có quy luật của xã hội, không phải của giới tự nhiên.",
+   "C": "Ý niệm tuyệt đối là của Hêghen, thuộc duy tâm.",
+   "D": "Quy luật nào cũng khách quan, không có quy luật chủ quan."
+  },
+  "meo": "“Lịch sử - tự nhiên” = theo QUY LUẬT KHÁCH QUAN của xã hội."
+ },
+ "img-09": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Công cụ lao động là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất, là nguyên nhân sâu xa của mọi biến đổi kinh tế xã hội trong lịch sử; là thước đo trình độ tác động, cải biến tự nhiên của con người",
+  "giai_thich": "Ba dấu hiệu của đề đều gắn với công cụ lao động: “động nhất”, “cách mạng nhất”, “thước đo”. Dễ nhầm với người lao động, vốn là yếu tố quyết định chứ không phải động nhất.",
+  "sai": {
+   "A": "Người lao động là “nhân tố hàng đầu giữ vai trò quyết định” (tr. 145), là dấu hiệu khác.",
+   "B": "Đối tượng lao động là thứ bị tác động, không chủ động thay đổi.",
+   "C": "Khoa học có khả năng vượt trước, cũng là dấu hiệu khác."
+  },
+  "meo": "ĐỘNG NHẤT → công cụ. QUYẾT ĐỊNH → con người."
+ },
+ "img-10": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "149",
+  "bai": "c3-b2",
+  "trich": "Từ chỗ là các hình thức phát triển của lực lượng sản xuất, những quan hệ ấy trở thành những xiềng xích của các lực lượng sản xuất. Khi đó bắt đầu thời đại một cuộc cách mạng xã hội\".",
+  "giai_thich": "Mác nói rõ thứ tự: quan hệ sản xuất thành xiềng xích, rồi “bắt đầu thời đại một cuộc cách mạng xã hội”. Cách mạng là để bỏ quan hệ sản xuất cũ, mở đường cho sản xuất.",
+  "sai": {
+   "A": "Khủng hoảng kiến trúc thượng tầng có thể xảy ra nhưng chỉ là biểu hiện.",
+   "C": "Suy thoái đạo đức không phải kết quả tất yếu mà giáo trình nêu.",
+   "D": "Đình trệ khoa học cũng chỉ là một biểu hiện."
+  },
+  "meo": "Xiềng xích chặt quá → phải BẺ → cách mạng."
+ },
+ "img-11": {
+  "chuong": 3,
+  "muc": "I.3.b",
+  "ten_muc": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "152",
+  "bai": "c3-b3",
+  "trich": "Chủ nghĩa duy vật lịch sử khẳng định cơ sở hạ tầng quyết định kiến trúc thượng tầng",
+  "giai_thich": "Câu trích ngắn gọn: “cơ sở hạ tầng quyết định kiến trúc thượng tầng”. Cơ sở hạ tầng ở đây là các quan hệ kinh tế, không phải cầu đường.",
+  "sai": {
+   "B": "Ý thức xã hội, hệ tư tưởng nằm ngay trong kiến trúc thượng tầng.",
+   "C": "Điều kiện tự nhiên có ảnh hưởng nhưng không quyết định.",
+   "D": "Vĩ nhân chỉ góp phần thúc đẩy hoặc kìm hãm."
+  },
+  "meo": "KINH TẾ ở dưới quyết định CHÍNH TRỊ, TƯ TƯỞNG ở trên."
+ },
+ "img-12": {
+  "chuong": 3,
+  "muc": "IV.1.b",
+  "ten_muc": "Các yếu tố cơ bản của tồn tại xã hội",
+  "trang": "209",
+  "bai": "c3-b7",
+  "trich": "“Phương thức sản xuất đời sống vật chất quyết định các quá trình sinh hoạt xã hội, chính trị và tinh thần nói chung. Không phải ý thức của con người quyết định tồn tại của họ; trái lại, tồn tại xã hội của họ quyết định ý thức của họ”.",
+  "giai_thich": "Vế sau của câu nói rõ: “tồn tại xã hội của họ quyết định ý thức của họ”. Tồn tại xã hội chính là điều kiện sinh hoạt vật chất, nên trùng với đáp án. Người sống bằng ruộng nghĩ khác người sống bằng nghề biển.",
+  "sai": {
+   "A": "Sai ở “hoàn toàn thụ động”: ý thức xã hội có tác động ngược trở lại.",
+   "B": "Không song song: một bên quyết định bên kia.",
+   "D": "Câu của Mác không phủ nhận khả năng nhận thức và cải tạo của con người."
+  },
+  "meo": "SỐNG thế nào thì NGHĨ thế ấy."
+ },
+ "img-13": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "157",
+  "bai": "c3-b4",
+  "trich": "Ba yếu tố cơ bản: lực lượng sản xuất, quan hệ sản xuất (cơ sở hạ tầng) và kiến trúc thượng tầng tác động biện chứng",
+  "giai_thich": "Giáo trình liệt kê đủ “Ba yếu tố cơ bản: lực lượng sản xuất, quan hệ sản xuất (cơ sở hạ tầng) và kiến trúc thượng tầng”. Phương án đúng trùng cả ba.",
+  "sai": {
+   "A": "Nhà nước, đảng phái chỉ là một phần của kiến trúc thượng tầng.",
+   "B": "Dân số, lãnh thổ không phải ba yếu tố cấu trúc được nêu.",
+   "C": "Đây là các giai cấp, tầng lớp, không phải cấu trúc của hình thái."
+  },
+  "meo": "Nhà ba tầng: LỰC LƯỢNG – QUAN HỆ – THƯỢNG TẦNG."
+ },
+ "img-15": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "228",
+  "bai": "c3-b8",
+  "trich": "“Trong tính hiện thực của nó, bản chất của con người là tổng hòa các quan hệ xã hội”.",
+  "giai_thich": "Câu của Mác: “bản chất của con người là tổng hòa các quan hệ xã hội”. Bạn là con, là bạn bè, là sinh viên, là công dân; gộp những quan hệ đó lại mới ra con người bạn.",
+  "sai": {
+   "A": "Có lý trí, biết chế tạo công cụ là đặc điểm của con người, chưa phải bản chất theo Mác.",
+   "C": "Sai ở “bất biến”: quan hệ xã hội đổi thì bản chất con người cũng đổi theo.",
+   "D": "Đây là quan điểm duy tâm, tôn giáo."
+  },
+  "meo": "Bản chất con người = TỔNG HÒA QUAN HỆ XÃ HỘI."
+ },
+ "img-17": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "158",
+  "bai": "c3-b4",
+  "trich": "Tôi coi sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên",
+  "giai_thich": "Chỉ cần nhớ cụm của Mác: “quá trình lịch sử - tự nhiên”. Phương án đúng có nguyên cụm này và thêm ý theo quy luật khách quan.",
+  "sai": {
+   "A": "Không ngẫu nhiên, và cá nhân kiệt xuất không đổi được quy luật.",
+   "C": "Sai ở “tất cả”: có những nước “phát triển bỏ qua một hay vài hình thái kinh tế - xã hội” (tr. 158).",
+   "D": "Không khép kín: các hình thái kế tiếp nhau “từ thấp đến cao” (tr. 158)."
+  },
+  "meo": "Nhớ đúng bốn chữ: LỊCH SỬ - TỰ NHIÊN."
+ },
+ "img-19": {
+  "chuong": 3,
+  "muc": "II.1.b",
+  "ten_muc": "Đấu tranh giai cấp",
+  "trang": "173",
+  "bai": "c3-b5",
+  "trich": "Đấu tranh giai cấp là động lực phát triển của xã hội có giai cấp.",
+  "giai_thich": "Giáo trình ghi có điều kiện: là động lực “của xã hội có giai cấp”. Không có giai cấp thì lấy đâu ra đấu tranh giai cấp.",
+  "sai": {
+   "A": "Sai ở “mọi xã hội”: xã hội nguyên thủy chưa có giai cấp.",
+   "B": "Sai ở “Chỉ”: xã hội nô lệ, phong kiến cũng có đấu tranh giai cấp.",
+   "D": "Hai xã hội này là xã hội không có giai cấp."
+  },
+  "meo": "CÓ GIAI CẤP mới có ĐẤU TRANH giai cấp."
+ },
+ "img-24": {
+  "chuong": 3,
+  "muc": "V.3.b",
+  "ten_muc": "Vai trò của quần chúng nhân dân và lãnh tụ trong lịch sử",
+  "trang": "238",
+  "bai": "c3-b8",
+  "trich": "Hoạt động của lãnh tụ có thể thúc đẩy hoặc kìm hãm sự phát triển của phong trào quần chúng nhân dân, từ đó có thể thúc đẩy hoặc kìm hãm sự phát triển xã hội.",
+  "giai_thich": "Câu trích nói vế sau: lãnh tụ “có thể thúc đẩy hoặc kìm hãm”. Vế trước ở trang 237: “Quần chúng nhân dân là chủ thể sáng tạo chân chính, là động lực phát triển của lịch sử”. Ghép hai vế được đáp án.",
+  "sai": {
+   "A": "Sai ở “duy nhất”: lịch sử do quần chúng sáng tạo.",
+   "B": "Nửa đầu đúng, nửa sau sai: lãnh tụ có vai trò quan trọng.",
+   "D": "Lịch sử có quy luật khách quan, không hoàn toàn ngẫu nhiên."
+  },
+  "meo": "Quần chúng LÀM NÊN, vĩ nhân ĐẨY hoặc KÌM."
+ },
+ "img-28": {
+  "chuong": 3,
+  "muc": "I.1",
+  "ten_muc": "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội",
+  "trang": "142",
+  "bai": "c3-b1",
+  "trich": "sản xuất vật chất giữ vai trò là cơ sở của sự tồn tại và phát triển của xã hội loài người, và xét đến cùng quyết định toàn bộ sự vận động, phát triển của đời sống xã hội",
+  "giai_thich": "Giáo trình nói hai ý: là “cơ sở của sự tồn tại và phát triển” và “xét đến cùng quyết định” đời sống xã hội. Ghép lại thành cơ sở quyết định, đúng phương án.",
+  "sai": {
+   "A": "Không ngang hàng với văn hóa, chính trị; nó là nền cho những thứ đó.",
+   "B": "Quá hẹp: không chỉ quyết định khoa học, kỹ thuật mà cả đời sống xã hội.",
+   "D": "Sai: sản xuất vật chất là cơ sở ở mọi thời, kể cả hôm nay."
+  },
+  "meo": "Nền móng của cả ngôi nhà xã hội."
+ },
+ "sd-016": {
+  "chuong": 3,
+  "muc": "V.2",
+  "ten_muc": "Hiện tượng tha hóa con người và vấn đề giải phóng con người",
+  "trang": "229",
+  "bai": "c3-b2",
+  "trich": "sự phân hóa xã hội về việc chiếm hữu tư nhân tư liệu sản xuất khiến đại đa số người lao động trở thành vô sản, một số ít trở thành tư sản, chiếm hữu toàn bộ các tư liệu sản xuất của xã hội",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình bản này không viết gọn mâu thuẫn ấy thành một câu. Hai vế của nó thì có: tính xã hội hóa của lực lượng sản xuất (tr. 159) và việc “chiếm hữu tư nhân tư liệu sản xuất” (câu trích). Hàng nghìn người cùng làm ra sản phẩm, nhưng sản phẩm thuộc về một số ít người.",
+  "sai": {
+   "A": "Quan hệ sản xuất tư bản là tư nhân, không phải xã hội.",
+   "B": "Sai cả hai vế: lực lượng sản xuất đã xã hội hóa, còn quan hệ là tư nhân.",
+   "D": "Sai vế đầu: trong nhà máy tư bản, lực lượng sản xuất không còn mang tính cá nhân."
+  },
+  "meo": "Làm CHUNG mà của RIÊNG."
+ },
+ "sd-048": {
+  "chuong": 3,
+  "muc": "II.1.b",
+  "ten_muc": "Đấu tranh giai cấp",
+  "trang": "173",
+  "bai": "c3-b5",
+  "trich": "Đấu tranh giai cấp là động lực phát triển của xã hội có giai cấp.",
+  "giai_thich": "Đáp án đúng nhất phải đủ hai giới hạn. Một là chỉ “của xã hội có giai cấp”. Hai là chỉ là một trong nhiều động lực, vì giáo trình viết “không phải là động lực duy nhất” (tr. 173).",
+  "sai": {
+   "A": "Thiếu cả hai giới hạn.",
+   "B": "Có ý một trong những động lực, nhưng thiếu điều kiện xã hội có giai cấp."
+  },
+  "meo": "Chọn câu CHẶT nhất: “một trong những” + “có giai cấp”."
+ },
+ "sd-050": {
+  "chuong": 3,
+  "muc": "I.4.b",
+  "ten_muc": "Tiến trình lịch sử - tự nhiên của xã hội loài người",
+  "trang": "158",
+  "bai": "c3-b4",
+  "trich": "Tôi coi sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên",
+  "giai_thich": "Đây là lời của Mác được giáo trình trích: “một quá trình lịch sử - tự nhiên”. Tự nhiên nghĩa là theo quy luật khách quan, không theo ý chí ai.",
+  "sai": {
+   "B": "Giai cấp cầm quyền có tác động, nhưng không quyết định hướng đi chung của lịch sử.",
+   "C": "Đảng cầm quyền cũng phải làm theo quy luật khách quan."
+  },
+  "meo": "Không theo Ý CHÍ ai cả."
+ },
+ "sd-051": {
+  "chuong": 3,
+  "muc": "II.1.a",
+  "ten_muc": "Giai cấp",
+  "trang": "168",
+  "bai": "c3-b5",
+  "trich": "Sự ra đời và mất đi của một hệ thống giai cấp này hay hệ thống giai cấp khác không phải là nguyên nhân chính trị hay tư tưởng mà là nguyên nhân kinh tế.",
+  "giai_thich": "Giáo trình loại trừ luôn: “không phải là nguyên nhân chính trị hay tư tưởng mà là nguyên nhân kinh tế”. Khi làm ra của dư thì có người chiếm của dư, giai cấp sinh ra từ đó.",
+  "sai": {
+   "A": "Quyền lực chính trị là kết quả, đến sau khi đã có giai cấp.",
+   "C": "Tôn giáo thuộc lĩnh vực tinh thần, không sinh ra giai cấp."
+  },
+  "meo": "Của DƯ → chiếm của dư → GIAI CẤP."
+ },
+ "sd-052": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "145",
+  "bai": "c3-b1",
+  "trich": "Trong lực lượng sản xuất, người lao động là nhân tố hàng đầu giữ vai trò quyết định.",
+  "giai_thich": "Câu trích trả lời thẳng: người lao động “giữ vai trò quyết định”. Máy tốt đến đâu cũng do người làm ra và điều khiển.",
+  "sai": {
+   "A": "Công cụ là yếu tố “động nhất, cách mạng nhất”, không phải quyết định.",
+   "C": "Khoa học đi vào sản xuất qua con người và công cụ."
+  },
+  "meo": "QUYẾT ĐỊNH → NGƯỜI. ĐỘNG NHẤT → công cụ."
+ },
+ "sd-053": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "147",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sản xuất hình thành một cách khách quan, là quan hệ đầu tiên, cơ bản chủ yếu, quyết định mọi quan hệ xã hội",
+  "giai_thich": "Từ khóa là “hình thành một cách khách quan”. Một nước không thể muốn có kiểu quan hệ sản xuất nào là ra lệnh có ngay, vì nó phụ thuộc vào trình độ sản xuất.",
+  "sai": {
+   "A": "Không do lãnh đạo từng cơ sở sản xuất đặt ra.",
+   "B": "Không do chế độ chính trị quy định; ngược lại, chính trị dựa trên kinh tế."
+  },
+  "meo": "Quan hệ sản xuất: KHÁCH QUAN, không theo ý ai."
+ },
+ "sd-054": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sở hữu về tư liệu sản xuất là quan hệ xuất phát, cơ bản, trung tâm của quan hệ sản xuất, luôn có vai trò quyết định các quan hệ khác.",
+  "giai_thich": "Câu trích có ba chữ mạnh cho quan hệ sở hữu: “xuất phát, cơ bản, trung tâm”, và “luôn có vai trò quyết định các quan hệ khác”. Ai làm chủ thì người đó quyết cách quản lý và cách chia.",
+  "sai": {
+   "A": "Phân phối là chất xúc tác, phụ thuộc vào sở hữu.",
+   "C": "Quản lý cũng phụ thuộc vào sở hữu."
+  },
+  "meo": "SỞ HỮU quyết định quản lý và phân phối."
+ },
+ "sd-055": {
+  "chuong": 3,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "150",
+  "bai": "c3-b3",
+  "trich": "Cơ sở hạ tầng là toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực của chúng hợp thành cơ cấu kinh tế của xã hội đó",
+  "giai_thich": "Phương án đúng là định nghĩa rút gọn: “toàn bộ những quan hệ sản xuất” hợp thành “cơ cấu kinh tế”. Trong đời thường, hạ tầng là điện, đường, trường, trạm; trong triết học thì không phải.",
+  "sai": {
+   "B": "Đây là nghĩa đời thường, tức cơ sở vật chất – kỹ thuật.",
+   "C": "Cũng là nghĩa vật chất, kỹ thuật, lại thêm con người."
+  },
+  "meo": "Hạ tầng (triết học) = các QUAN HỆ SẢN XUẤT."
+ },
+ "sd-092": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.",
+  "giai_thich": "Công thức nằm ngay đầu định nghĩa: “sự kết hợp giữa người lao động với tư liệu sản xuất”. Thiếu người hoặc thiếu đồ nghề thì đều không sản xuất được.",
+  "sai": {
+   "A": "Công cụ lao động chỉ là một phần của tư liệu sản xuất.",
+   "B": "Chỉ có con người, thiếu tư liệu sản xuất.",
+   "C": "Chỉ có vật, thiếu con người."
+  },
+  "meo": "Lực lượng sản xuất = NGƯỜI + TƯ LIỆU SẢN XUẤT."
+ },
+ "sd-093": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Công cụ lao động là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất, là nguyên nhân sâu xa của mọi biến đổi kinh tế xã hội trong lịch sử; là thước đo trình độ tác động, cải biến tự nhiên của con người và tiêu chuẩn để phân biệt các thời đại kinh tế khác nhau.",
+  "giai_thich": "Đề yêu cầu chọn các phương án SAI. Giáo trình nói công cụ lao động, chứ không phải tri thức, mới là “tiêu chuẩn để phân biệt các thời đại kinh tế”. Và khi nói khoa học thành lực lượng sản xuất trực tiếp, giáo trình nói khoa học nói chung, không loại khoa học xã hội.",
+  "dung": {
+   "C": "Sai ở “khoa học xã hội thì không”: giáo trình viết “khoa học đã trở thành lực lượng sản xuất trực tiếp” (tr. 145), không trừ ngành nào.",
+   "D": "Sai vì tiêu chuẩn phân biệt thời đại kinh tế là công cụ lao động, không phải tri thức của người lao động."
+  },
+  "sai": {
+   "A": "Đây là ý đúng: mỗi thời kỳ lịch sử có lực lượng sản xuất của mình.",
+   "B": "Đây là ý đúng, gần nguyên văn câu trích."
+  },
+  "meo": "Phân biệt thời đại kinh tế → nhìn CÔNG CỤ."
+ },
+ "sd-094": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "145",
+  "bai": "c3-b1",
+  "trich": "Cùng với người lao động, công cụ lao động là yếu tố cơ bản, quan trọng không thể thiếu được",
+  "giai_thich": "Câu trích nhắc cả hai: “Cùng với người lao động, công cụ lao động là yếu tố cơ bản”. Vì vậy đáp án theo nguồn chọn cả hai.",
+  "dung": {
+   "A": "Là “nhân tố hàng đầu giữ vai trò quyết định” (tr. 145).",
+   "B": "Là “yếu tố động nhất, cách mạng nhất” (tr. 144)."
+  },
+  "sai": {
+   "C": "Đối tượng lao động cần có nhưng chỉ là cái bị tác động.",
+   "D": "Tư liệu lao động gồm cả phương tiện phụ; phần cốt lõi của nó là công cụ, đã được chọn riêng."
+  },
+  "meo": "Cơ bản nhất: NGƯỜI + CÔNG CỤ.",
+  "ghi_chu": "Nên đối chiếu: nếu đề chỉ cho chọn một thì người lao động là yếu tố giữ vai trò quyết định."
+ },
+ "sd-095": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Lực lượng sản xuất là nội dung của quá trình sản xuất có tính năng động, cách mạng, thường xuyên vận động và phát triển; quan hệ sản xuất là hình thức xã hội của quá trình sản xuất có tính ổn định tương đối.",
+  "giai_thich": "Câu trích so sánh thẳng hai mặt: lực lượng sản xuất “thường xuyên vận động và phát triển”, quan hệ sản xuất “ổn định tương đối”.",
+  "sai": {
+   "A": "Gán nhầm cho quan hệ sản xuất.",
+   "C": "Quan hệ sản xuất không thay đổi thường xuyên.",
+   "D": "Ngược với giáo trình."
+  },
+  "meo": "Máy đổi hằng năm, luật lệ lâu mới đổi."
+ },
+ "sd-096": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Phương thức sản xuất là sự thống nhất giữa lực lượng sản xuất với một trình độ nhất định và quan hệ sản xuất tương ứng.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình nói phương thức sản xuất gồm lực lượng sản xuất và quan hệ sản xuất. Đề gọi hai mặt ấy bằng tên khác: mặt kỹ thuật (làm bằng gì) và mặt kinh tế (quan hệ giữa người với người ra sao). Cách gọi này có trong tài liệu ôn tập, giáo trình không viết thẳng.",
+  "sai": {
+   "B": "Tổ chức chỉ là một phần của quan hệ sản xuất.",
+   "C": "Lao động đã nằm trong lực lượng sản xuất, tức là trùng với mặt kỹ thuật.",
+   "D": "Công nghiệp là một ngành, chỉ có ở thời hiện đại."
+  },
+  "meo": "Kỹ thuật = lực lượng sản xuất; kinh tế = quan hệ sản xuất."
+ },
+ "sd-097": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Lực lượng sản xuất và quan hệ sản xuất là hai mặt của một phương thức sản xuất có tác động biện chứng, trong đó lực lượng sản xuất quyết định quan hệ sản xuất, còn quan hệ sản xuất tác động trở lại to lớn đối với lực lượng sản xuất.",
+  "giai_thich": "Đề yêu cầu chọn các phát biểu SAI. Câu trích đủ để xét cả bốn: hai thứ này là hai mặt của “phương thức sản xuất”, và “lực lượng sản xuất quyết định quan hệ sản xuất”.",
+  "dung": {
+   "A": "Sai: chúng là hai mặt của phương thức sản xuất. Tồn tại xã hội còn gồm điều kiện tự nhiên và dân số.",
+   "D": "Sai vì ngược chiều; quan hệ sản xuất chỉ “tác động trở lại”."
+  },
+  "sai": {
+   "B": "Phát biểu đúng, trùng với câu trích.",
+   "C": "Phát biểu đúng, trùng với câu trích."
+  },
+  "meo": "LỰC LƯỢNG quyết định, QUAN HỆ tác động lại."
+ },
+ "sd-098": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "148",
+  "bai": "c3-b2",
+  "trich": "Lực lượng sản xuất quyết định sự ra đời của một kiểu quan hệ sản xuất mới trong lịch sử, quyết định đến nội dung và tính chất của quan hệ sản xuất.",
+  "giai_thich": "Cái bị quyết định thì phụ thuộc. Lực lượng sản xuất “quyết định đến nội dung và tính chất của quan hệ sản xuất”, vậy quan hệ sản xuất phụ thuộc vào trình độ của lực lượng sản xuất.",
+  "sai": {
+   "A": "Ngược chiều.",
+   "C": "Không độc lập: chúng là hai mặt của cùng một phương thức sản xuất.",
+   "D": "Quyền lực nhà nước không thể tùy ý tạo ra quan hệ sản xuất."
+  },
+  "meo": "Quan hệ ĐI THEO lực lượng."
+ },
+ "sd-099": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "149",
+  "bai": "c3-b2",
+  "trich": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất là quy luật phổ biến tác động trong toàn bộ tiến trình lịch sử nhân loại.",
+  "giai_thich": "Đề yêu cầu chọn quan điểm SAI. Câu trích bác bỏ một ý: quy luật này tác động “trong toàn bộ tiến trình lịch sử nhân loại”, chứ không chỉ ở xã hội có giai cấp. Còn về độ ổn định thì trang 147 nói quan hệ sản xuất mới “có tính ổn định tương đối”.",
+  "dung": {
+   "B": "Sai vì thu hẹp quy luật vào xã hội có đối kháng giai cấp.",
+   "C": "Sai vì nói ngược: lực lượng sản xuất mới là cái thường xuyên thay đổi."
+  },
+  "sai": {
+   "A": "Ý đúng: “hai mặt của một phương thức sản xuất” (tr. 147)."
+  },
+  "meo": "Quy luật này có ở MỌI xã hội.",
+  "ghi_chu": "Nguồn đề bị mất một phương án khi chụp."
+ },
+ "sd-100": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Nếu quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất thì thúc đẩy lực lượng sản xuất phát triển, ngược lại, nếu không phù hợp sẽ kìm hãm sự phát triển của lực lượng sản xuất.",
+  "giai_thich": "Câu trích nói đủ hai chiều: phù hợp thì “thúc đẩy”, không phù hợp thì “kìm hãm”. Chọn cả hai.",
+  "dung": {
+   "A": "Khớp với vế đầu câu trích.",
+   "B": "Khớp với vế sau câu trích."
+  },
+  "sai": {
+   "C": "Giáo trình khẳng định đây là “quy luật phổ biến tác động trong toàn bộ tiến trình lịch sử nhân loại” (tr. 149)."
+  },
+  "meo": "Hợp → ĐẨY. Không hợp → KÌM."
+ },
  "sd-101": {
   "chuong": 3,
   "muc": "I.2.a",
@@ -79,6 +1425,290 @@
   },
   "meo": "Người lao động: quyết định nhất. Công cụ lao động: động nhất."
  },
+ "sd-102": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Phương thức sản xuất là cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người.",
+  "giai_thich": "Đề cho chọn nhiều phương án. Câu trích là định nghĩa phương thức sản xuất, gần trùng với phương án cuối.",
+  "dung": {
+   "B": "Đúng: giáo trình gọi đó là “quan hệ giữa người với người trong quá trình sản xuất vật chất” (tr. 143).",
+   "C": "Đúng, là định nghĩa trong câu trích."
+  },
+  "sai": {
+   "A": "Gán nhầm: người với người là quan hệ sản xuất. Lực lượng sản xuất là quan hệ giữa con người với tự nhiên."
+  },
+  "meo": "Đừng lẫn LỰC LƯỢNG (với tự nhiên) và QUAN HỆ (với người)."
+ },
+ "sd-103": {
+  "chuong": 3,
+  "muc": "I",
+  "ten_muc": "HỌC THUYẾT HÌNH THÁI KINH TẾ - XÃ HỘI",
+  "trang": "141",
+  "bai": "c3-b1",
+  "trich": "Sản xuất vật chất là cơ sở, nền tảng của sự vận động, phát triển xã hội",
+  "giai_thich": "Sản xuất vật chất là “cơ sở, nền tảng” của xã hội. Nó làm ra của cải nên là nền tảng vật chất, không phải nền tảng tinh thần.",
+  "sai": {
+   "B": "Nền tảng tinh thần là tư tưởng, văn hóa, thuộc về ý thức xã hội.",
+   "C": "Kỹ thuật và công nghệ chỉ là một phần của sản xuất."
+  },
+  "meo": "Làm ra CỦA CẢI → nền tảng VẬT CHẤT."
+ },
+ "sd-104": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "148",
+  "bai": "c3-b1",
+  "trich": "“Những quan hệ xã hội đều gắn liền mật thiết với những lực lượng sản xuất.",
+  "giai_thich": "Đề hỏi phát biểu SAI. Mác viết quan hệ xã hội “đều gắn liền mật thiết với những lực lượng sản xuất”, nên nói chúng “tồn tại độc lập” là ngược hẳn.",
+  "sai": {
+   "A": "Phát biểu đúng, là câu của Mác được trích ở trang 148.",
+   "B": "Không phải phát biểu sai theo đề: thế hệ sau dùng tiếp tư liệu lao động của thế hệ trước nên lịch sử nối tiếp nhau.",
+   "D": "Phát biểu đúng: công cụ lao động “là thước đo trình độ tác động, cải biến tự nhiên” (tr. 144)."
+  },
+  "meo": "Thấy chữ ĐỘC LẬP giữa hai thứ gắn nhau → sai."
+ },
+ "sd-105": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "148",
+  "bai": "c3-b2",
+  "trich": "Nếu quan hệ sản xuất “đi sau” hay “vượt trước” trình độ phát triển của lực lượng sản xuất đều là không phù hợp.",
+  "giai_thich": "Đề yêu cầu chọn quan điểm SAI. Câu trích cho thấy “vượt trước” cũng là không phù hợp, mà không phù hợp thì kìm hãm. Và quan hệ sản xuất hình thành khách quan, không ai tự ý đặt ra được.",
+  "dung": {
+   "B": "Sai: tiến bộ giả tạo là vượt trước, nên kìm hãm chứ không thúc đẩy.",
+   "C": "Sai: thay quan hệ sản xuất “không phải là kết quả của mệnh lệnh hành chính” (tr. 150), cũng không theo ý chuyên gia."
+  },
+  "sai": {
+   "A": "Ý đúng: lực lượng sản xuất quyết định quan hệ sản xuất.",
+   "D": "Ý đúng: quan hệ sản xuất là tiêu chuẩn “để phân biệt bản chất các chế độ xã hội khác nhau” (tr. 157)."
+  },
+  "meo": "Vượt trước giả tạo cũng là LỆCH."
+ },
+ "sd-106": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Phương thức sản xuất là cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người. Phương thức sản xuất là sự thống nhất giữa lực lượng sản xuất với một trình độ nhất định và quan hệ sản xuất tương ứng.",
+  "giai_thich": "Giáo trình cho hai cách nói: cách thức sản xuất “ở những giai đoạn lịch sử nhất định” và “sự thống nhất giữa lực lượng sản xuất” với “quan hệ sản xuất tương ứng”. Chọn hai phương án khớp với hai câu này.",
+  "dung": {
+   "B": "Khớp với câu thứ hai trong khung trích.",
+   "D": "Khớp nguyên văn câu thứ nhất."
+  },
+  "sai": {
+   "A": "Thiếu vế giai đoạn lịch sử, nên chưa phân biệt được các phương thức sản xuất.",
+   "C": "Thiếu ý quá trình sản xuất vật chất và ý xã hội loài người, diễn đạt chưa đủ định nghĩa."
+  },
+  "meo": "Phải có: CÁCH THỨC + VẬT CHẤT + GIAI ĐOẠN LỊCH SỬ."
+ },
+ "sd-107": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Đối tượng lao động là những yếu tố vật chất của sản xuất mà lao động con người dùng tư liệu lao động tác động lên, nhằm biến đổi chúng cho phù hợp với mục đích sử dụng của con người.",
+  "giai_thich": "Đề hỏi câu SAI. Câu trích cho thấy cái mà con người “dùng tư liệu lao động tác động lên” là đối tượng lao động. Phương án cuối lấy định nghĩa đó gán cho công cụ. Cái cuốc là công cụ, mảnh đất là đối tượng.",
+  "sai": {
+   "A": "Câu đúng: công cụ “giữ vai trò quyết định đến năng suất lao động” (tr. 144).",
+   "B": "Câu đúng: công cụ là “thước đo trình độ tác động, cải biến tự nhiên của con người” (tr. 144).",
+   "C": "Câu đúng: “yếu tố động nhất, cách mạng nhất” (tr. 144)."
+  },
+  "meo": "CẦM để tác động → công cụ. BỊ tác động → đối tượng."
+ },
+ "sd-108": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "147",
+  "bai": "c3-b1",
+  "trich": "Trong đó quan hệ về sở hữu tư liệu sản xuất giữ vai trò quyết định bản chất và tính chất của quan hệ sản xuất.",
+  "giai_thich": "Câu trích xác nhận sở hữu giữ vai trò quyết định. Còn danh sách ba quan hệ thì ở trang 146: sở hữu, tổ chức quản lý, phân phối.",
+  "dung": {
+   "A": "Đúng: “quan hệ về sở hữu đối với tư liệu sản xuất, quan hệ trong tổ chức quản lý và trao đổi hoạt động với nhau, quan hệ về phân phối sản phẩm lao động” (tr. 146).",
+   "B": "Đúng, trùng với câu trích."
+  },
+  "sai": {
+   "C": "Phân phối có kích thích lợi ích thật, nhưng không giữ vai trò quyết định bản chất."
+  },
+  "meo": "Ba quan hệ: SỞ HỮU (quyết định) – quản lý – phân phối."
+ },
+ "sd-109": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Như vậy, lực lượng sản xuất là một hệ thống gồm các yếu tố (người lao động và tư liệu sản xuất) cùng mối quan hệ (phương thức kết hợp), tạo ra thuộc tính đặc biệt (sức sản xuất) để cải biến giới tự nhiên, sáng tạo ra của cải vật chất theo mục đích của con người.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không liệt kê bộ năm tính chất này. Ghép các ý rải rác thì hợp: lực lượng sản xuất “có tính khách quan” (tr. 145), sản xuất “theo mục đích của con người”, diễn ra trong xã hội, theo từng thời kỳ lịch sử và không ngừng sáng tạo.",
+  "sai": {
+   "A": "Thiếu tính lịch sử và tính sáng tạo, lại thêm tính văn hóa.",
+   "B": "“Tính tư duy” là của nhận thức, không phải tính chất của sản xuất vật chất.",
+   "D": "Thiếu tính khách quan, tính chất nền tảng nhất."
+  },
+  "meo": "Khách quan – mục đích – xã hội – lịch sử – SÁNG TẠO."
+ },
+ "sd-110": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "147",
+  "bai": "c3-b2",
+  "trich": "Sự vận động và phát triển của phương thức sản xuất bắt đầu từ sự biến đổi của lực lượng sản xuất",
+  "giai_thich": "Câu trích trả lời đúng chữ “bắt đầu”: từ “sự biến đổi của lực lượng sản xuất”. Có máy mới, tay nghề mới thì cả nền sản xuất đổi theo.",
+  "sai": {
+   "A": "Cách thức sản xuất là cái thay đổi theo sau.",
+   "C": "Kỹ thuật chỉ là một phần của lực lượng sản xuất.",
+   "D": "Khoa học kỹ thuật tác động qua lực lượng sản xuất, cũng chỉ là một phần."
+  },
+  "meo": "Bắt đầu từ LỰC LƯỢNG sản xuất."
+ },
+ "sd-111": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "149",
+  "bai": "c3-b2",
+  "trich": "Trạng thái vận động của mâu thuẫn biện chứng giữa lực lượng sản xuất và quan hệ sản xuất diễn ra là từ phù hợp đến không phù hợp, rồi đến sự phù hợp mới ở trình độ cao hơn.",
+  "giai_thich": "Câu trích tả trọn vòng: phù hợp → không phù hợp → “phù hợp mới ở trình độ cao hơn”. Ba phương án đúng nói về ba chặng của vòng này.",
+  "dung": {
+   "A": "Phương thức sản xuất mới ra đời là lúc có sự phù hợp mới.",
+   "C": "Lực lượng sản xuất phát triển làm sự phù hợp cũ mất đi.",
+   "D": "Phải thay quan hệ sản xuất cũ để lập lại sự phù hợp."
+  },
+  "sai": {
+   "B": "Sai ở “tuyệt đối”: “Sự phù hợp không có nghĩa là đồng nhất tuyệt đối mà chỉ là tương đối” (tr. 148)."
+  },
+  "meo": "Phù hợp luôn TƯƠNG ĐỐI, thấy “tuyệt đối” là loại."
+ },
+ "sd-112": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "148",
+  "bai": "c3-b2",
+  "trich": "Do có những lực lượng sản xuất mới, loài người thay đổi phương thức sản xuất của mình, và do thay đổi phương thức sản xuất, cách kiếm sống của mình, loài người thay đổi tất cả những quan hệ xã hội của mình. Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa",
+  "giai_thich": "Cối xay là công cụ, tức là lực lượng sản xuất. Lãnh chúa hay nhà tư bản là kiểu quan hệ xã hội. Công cụ đổi thì xã hội đổi, nên đây là vai trò quyết định của lực lượng sản xuất.",
+  "sai": {
+   "A": "Nói ngược chiều quyết định.",
+   "C": "Câu của Mác cho thấy chúng gắn chặt với nhau, không độc lập."
+  },
+  "meo": "CỐI XAY (lực lượng) → LÃNH CHÚA, TƯ BẢN (quan hệ)."
+ },
+ "sd-113": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sản xuất là tổng hợp các quan hệ kinh tế - vật chất giữa người với người trong quá trình sản xuất vật chất",
+  "giai_thich": "So từng chữ: giáo trình viết “trong quá trình sản xuất vật chất”. Phương án C và D chỉ khác nhau ở chỗ này, D có chữ quá trình nên đúng.",
+  "sai": {
+   "A": "Đây là kể ba mặt của quan hệ sản xuất, không phải định nghĩa theo câu chữ của giáo trình.",
+   "B": "Thiếu ý “tổng hợp” các quan hệ “kinh tế - vật chất”.",
+   "C": "Dùng chữ quan hệ sản xuất để định nghĩa chính quan hệ sản xuất là luẩn quẩn."
+  },
+  "meo": "Người với người trong QUÁ TRÌNH sản xuất.",
+  "ghi_chu": "Đã sửa đáp án: tài liệu gốc chọn C (“trong quan hệ sản xuất”) là sai; định nghĩa như vậy lặp lại chính khái niệm cần định nghĩa."
+ },
+ "sd-114": {
+  "chuong": 3,
+  "muc": "I.4.a",
+  "ten_muc": "Phạm trù hình thái kinh tế - xã hội",
+  "trang": "157",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sản xuất là quan hệ khách quan, cơ bản, chi phối và quyết định mọi quan hệ xã hội, đồng thời là tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau",
+  "giai_thich": "Đề hỏi phân biệt “chế độ xã hội”, và giáo trình giao việc đó cho quan hệ sản xuất. Cẩn thận: phân biệt thời đại KINH TẾ thì lại là lực lượng sản xuất.",
+  "sai": {
+   "B": "Chính trị tư tưởng thuộc kiến trúc thượng tầng, do kinh tế quyết định.",
+   "C": "Lực lượng sản xuất là “tiêu chuẩn khách quan để phân biệt các thời đại kinh tế khác nhau” (tr. 157).",
+   "D": "Phương thức sản xuất gồm cả hai mặt; tiêu chuẩn giáo trình nêu cho chế độ xã hội là riêng quan hệ sản xuất."
+  },
+  "meo": "Chế độ XÃ HỘI → quan hệ. Thời đại KINH TẾ → lực lượng."
+ },
+ "sd-115": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "143",
+  "bai": "c3-b1",
+  "trich": "Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.",
+  "truc_tiep": false,
+  "giai_thich": "Ghép câu trích vào chỗ trống sẽ thấy đây là lực lượng sản xuất: người lao động và tư liệu sản xuất kết hợp, tạo ra sức cải biến tự nhiên. Nhưng bốn phương án không có cụm đó, nên nguồn đề chọn phương án gần chữ nhất là lực lượng lao động.",
+  "sai": {
+   "A": "Công cụ lao động chỉ là một yếu tố vật chất, không có yếu tố tinh thần.",
+   "C": "Người lao động chỉ là một yếu tố, thiếu công cụ và đối tượng.",
+   "D": "Tư liệu sản xuất chỉ có yếu tố vật chất."
+  },
+  "meo": "Nếu đề có phương án lực lượng SẢN XUẤT thì đó mới là chữ của giáo trình.",
+  "ghi_chu": "Nên đối chiếu: giáo trình gọi khái niệm này là lực lượng sản xuất, không phải lực lượng lao động; đây là đáp án theo nguồn đề."
+ },
+ "sd-116": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "144",
+  "bai": "c3-b1",
+  "trich": "Tư liệu sản xuất là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm tư liệu lao động và đối tượng lao động.",
+  "giai_thich": "Giáo trình chia tư liệu sản xuất thành hai phần: “tư liệu lao động và đối tượng lao động”. Phương án đúng có đủ hai phần này. Cụm tư liệu phụ trợ là phần đề thêm vào, gần với phương tiện lao động trong giáo trình.",
+  "sai": {
+   "B": "Thiếu đối tượng lao động; công cụ lại nằm sẵn trong tư liệu lao động.",
+   "C": "Con người không phải tư liệu sản xuất.",
+   "D": "Cũng lẫn người lao động vào, thành ra gần với lực lượng sản xuất."
+  },
+  "meo": "Tư liệu sản xuất chỉ có VẬT, không có NGƯỜI."
+ },
+ "sd-117": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sản xuất là tổng hợp các quan hệ kinh tế - vật chất giữa người với người trong quá trình sản xuất vật chất",
+  "giai_thich": "Chỉ cần nhớ cụm “giữa người với người”. Ba phương án kia đều là người với đồ vật.",
+  "sai": {
+   "A": "Người với đối tượng lao động thuộc lực lượng sản xuất.",
+   "B": "Người với công cụ lao động cũng thuộc lực lượng sản xuất.",
+   "C": "Người với tư liệu sản xuất cũng là người với vật."
+  },
+  "meo": "QUAN HỆ sản xuất = NGƯỜI với NGƯỜI."
+ },
+ "sd-118": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "146",
+  "bai": "c3-b1",
+  "trich": "Quan hệ sở hữu về tư liệu sản xuất là quan hệ xuất phát, cơ bản, trung tâm của quan hệ sản xuất, luôn có vai trò quyết định các quan hệ khác.",
+  "giai_thich": "Câu trích: quan hệ sở hữu là quan hệ “cơ bản, trung tâm” và “luôn có vai trò quyết định các quan hệ khác”. Đề hỏi đúng hai chữ cơ bản và quyết định.",
+  "sai": {
+   "A": "Tổ chức sản xuất phụ thuộc vào người sở hữu.",
+   "B": "Quản lý cũng vậy.",
+   "C": "Phân phối là chất xúc tác, không quyết định."
+  },
+  "meo": "SỞ HỮU là gốc."
+ },
+ "sd-119": {
+  "chuong": 3,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "151",
+  "bai": "c3-b3",
+  "trich": "Kiến trúc thượng tầng là toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng cùng những quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định.",
+  "giai_thich": "Kiến trúc thượng tầng có hai phần: quan điểm, tư tưởng và “thiết chế xã hội tương ứng”, lại phải “hình thành trên một cơ sở hạ tầng nhất định”. Chỉ phương án cuối có đủ cả ba ý.",
+  "sai": {
+   "A": "Đây là định nghĩa cơ sở hạ tầng.",
+   "B": "Thiếu ý hình thành trên cơ sở hạ tầng nhất định."
+  },
+  "meo": "Thượng tầng = TƯ TƯỞNG + BỘ MÁY, đứng trên hạ tầng."
+ },
  "sd-126": {
   "chuong": 2,
   "muc": "II.2.c",
@@ -91,5 +1721,145 @@
    "A": "Không phải ngẫu nhiên, và luôn cần điều kiện."
   },
   "meo": "Tự nhiên: tự diễn ra. Xã hội: phải có NGƯỜI LÀM."
+ },
+ "sd-130": {
+  "chuong": 3,
+  "muc": "I.2.b",
+  "ten_muc": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+  "trang": "150",
+  "bai": "c3-b2",
+  "trich": "Muốn xoá bỏ một quan hệ sản xuất cũ, thiết lập một quan hệ sản xuất mới phải căn cứ từ trình độ phát triển của lực lượng sản xuất, không phải là kết quả của mệnh lệnh hành chính",
+  "giai_thich": "Hình thức sở hữu là một mặt của quan hệ sản xuất. Muốn thay nó thì “phải căn cứ từ trình độ phát triển của lực lượng sản xuất”. Phương án đúng dùng đúng cụm này.",
+  "sai": {
+   "A": "Kỹ thuật chỉ là một phần của lực lượng sản xuất.",
+   "B": "Công cụ cũng chỉ là một phần.",
+   "C": "Phân công lao động cũng chỉ là một biểu hiện của trình độ lực lượng sản xuất."
+  },
+  "meo": "Ba phương án là PHẦN, một phương án là TOÀN BỘ → chọn toàn bộ."
+ },
+ "sd-131": {
+  "chuong": 3,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm cơ sở hạ tầng và kiến trúc thượng tầng của xã hội",
+  "trang": "151",
+  "bai": "c3-b3",
+  "trich": "Tính đối kháng của kiến trúc thượng tầng phản ánh tính đối kháng của cơ sở hạ tầng",
+  "giai_thich": "Câu trích trả lời thẳng: nó “phản ánh tính đối kháng của cơ sở hạ tầng”. Ở dưới có bóc lột về kinh tế thì ở trên mới có đấu tranh về chính trị, tư tưởng.",
+  "sai": {
+   "A": "Khác nhau về tư tưởng là biểu hiện, không phải nguyên nhân.",
+   "B": "Tranh giành quyền lực cũng là biểu hiện.",
+   "C": "Gộp hai biểu hiện lại vẫn không thành nguyên nhân."
+  },
+  "meo": "Gốc xung đột nằm ở DƯỚI (kinh tế)."
+ },
+ "sd-132": {
+  "chuong": 3,
+  "muc": "I.4.c",
+  "ten_muc": "Giá trị khoa học bền vững và ý nghĩa cách mạng",
+  "trang": "160",
+  "bai": "c3-b4",
+  "trich": "Con đường đi lên của nước ta là sự phát triển quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình nêu vế “bỏ qua chế độ tư bản chủ nghĩa” trong câu trích, và nhắc “nền kinh tế sản xuất nhỏ là phổ biến” ở trang 177, nhưng không xếp đó là đặc điểm lớn nhất. Cách nói đầy đủ này quen thuộc trong tài liệu về thời kỳ quá độ ở nước ta. Phương án đúng bao trùm được cả ba phương án kia.",
+  "sai": {
+   "A": "Lực lượng sản xuất chưa phát triển chỉ là một mặt của nền sản xuất nhỏ.",
+   "B": "Nhiều giai cấp, tầng lớp cũng là hệ quả, không phải đặc điểm lớn nhất.",
+   "C": "Năng suất thấp cũng chỉ là hệ quả của sản xuất nhỏ."
+  },
+  "meo": "Từ sản xuất NHỎ đi thẳng lên, BỎ QUA tư bản.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "sd-133": {
+  "chuong": 2,
+  "muc": "I.2.c",
+  "ten_muc": "Kết cấu của ý thức",
+  "trang": "88",
+  "bai": "c3-b1",
+  "trich": "Xây dựng nhân tố con người thực sự là nguồn lực phát triển đất nước bền vững.",
+  "giai_thich": "Giáo trình coi con người “thực sự là nguồn lực phát triển đất nước bền vững”; trang 144 cũng gọi người lao động là “nguồn lực cơ bản, vô tận và đặc biệt của sản xuất”. Cả hai chữ cơ bản và bền vững của đề đều gắn với con người.",
+  "sai": {
+   "A": "Khoa học – công nghệ rất quan trọng nhưng do con người tạo ra.",
+   "B": "Tài nguyên dùng mãi sẽ cạn.",
+   "C": "Giúp đỡ quốc tế là yếu tố bên ngoài, không phải cơ bản nhất."
+  },
+  "meo": "Tài nguyên thì cạn, CON NGƯỜI thì vô tận."
+ },
+ "sd-134": {
+  "chuong": 2,
+  "muc": "I.3.b",
+  "ten_muc": "Quan điểm của chủ nghĩa duy vật biện chứng",
+  "trang": "91",
+  "bai": "c3-b1",
+  "trich": "Trong nền sản xuất tưbản, tính chất xã hội hoá của sản xuất phát triển là cơ sở để ý thức xã hội chủ nghĩa ra đời",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nói thẳng bắt đầu từ đâu, nhưng gắn “tính chất xã hội hoá của sản xuất” với nền sản xuất tư bản. Trước đó một nông dân với cái cuốc tự làm được; tới nhà máy thì cả trăm người cùng vận hành một hệ thống máy.",
+  "sai": {
+   "A": "Chủ nghĩa xã hội thừa hưởng tính xã hội hóa đã có từ trước.",
+   "B": "Phong kiến chủ yếu sản xuất nhỏ, từng hộ gia đình.",
+   "D": "Chiếm hữu nô lệ dùng công cụ thủ công, đơn lẻ."
+  },
+  "meo": "Nhà máy = nhiều người chung một dây chuyền = XÃ HỘI HÓA.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "sd-135": {
+  "chuong": 3,
+  "muc": "I.2.a",
+  "ten_muc": "Phương thức sản xuất",
+  "trang": "145",
+  "bai": "c3-b1",
+  "trich": "Tính chất của lực lượng sản xuất nói lên tính chất cá nhân hoặc tính chất xã hội hoá trong việc sử dụng tư liệu sản xuất.",
+  "giai_thich": "Câu trích nêu đúng cặp: “tính chất cá nhân hoặc tính chất xã hội hoá”. Công cụ thủ công một người dùng là cá nhân, dây chuyền máy nhiều người cùng dùng là xã hội hóa.",
+  "sai": {
+   "A": "“Hiện đại” nói về trình độ, không phải tính chất.",
+   "C": "Cũng lẫn chữ hiện đại, thiếu tính cá nhân.",
+   "D": "Cũng lẫn chữ hiện đại, thiếu tính xã hội hóa."
+  },
+  "meo": "Tính chất: MỘT người dùng hay NHIỀU người dùng."
+ },
+ "sd-136": {
+  "chuong": 3,
+  "muc": "II.1.c",
+  "ten_muc": "Đấu tranh giai cấp của giai cấp vô sản",
+  "trang": "174",
+  "bai": "c3-b5",
+  "trich": "Đấu tranh kinh tế có nhiệm vụ trước mắt là bảo vệ những lợi ích hàng ngày của công nhân như tăng lương, rút ngắn thời gian lao động, cải thiện điều kiện sống",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không ghi đâu là hình thức đầu tiên, nhưng kể đấu tranh kinh tế trước hết và nói nó lo việc “trước mắt”. Cách hiểu phổ biến: công nhân đòi tăng lương, giảm giờ làm trước, sau đó mới nghĩ tới giành chính quyền.",
+  "sai": {
+   "A": "Đấu tranh tư tưởng cần có lý luận, đến muộn hơn.",
+   "C": "Đấu tranh vũ trang không nằm trong ba hình thức cơ bản giáo trình nêu.",
+   "D": "Đấu tranh chính trị là hình thức cao nhất, không phải đầu tiên."
+  },
+  "meo": "Đầu tiên: KINH TẾ. Cao nhất: CHÍNH TRỊ."
+ },
+ "sd-137": {
+  "chuong": 3,
+  "muc": "II.1.c",
+  "ten_muc": "Đấu tranh giai cấp của giai cấp vô sản",
+  "trang": "174",
+  "bai": "c3-b5",
+  "trich": "Đấu tranh chính trị là hình thức đấu tranh cao nhất của giai cấp vô sản.",
+  "giai_thich": "Câu trích trả lời thẳng: “Đấu tranh chính trị là hình thức đấu tranh cao nhất”. Cao nhất vì nó nhằm giành chính quyền, thay đổi cả chế độ.",
+  "sai": {
+   "A": "Đấu tranh tư tưởng là một trong ba hình thức, nhưng không phải cao nhất.",
+   "B": "Quân sự không nằm trong ba hình thức cơ bản; nó chỉ là một cách để giành chính quyền.",
+   "C": "Đấu tranh kinh tế chỉ hạn chế được sự bóc lột, không xóa bỏ được."
+  },
+  "meo": "Cao nhất = giành CHÍNH QUYỀN = chính trị."
+ },
+ "sd-138": {
+  "chuong": 3,
+  "muc": "IV.1.b",
+  "ten_muc": "Các yếu tố cơ bản của tồn tại xã hội",
+  "trang": "209",
+  "bai": "c3-b7",
+  "trich": "Tồn tại xã hội bao gồm các yếu tố cơ bản là phương thức sản xuất vật chất, điều kiện tự nhiên, hoàn cảnh địa lý, dân số và mật độ dân số, v.v., trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất",
+  "giai_thich": "Trong danh sách các yếu tố, giáo trình nêu riêng “phương thức sản xuất vật chất là yếu tố cơ bản nhất”. Các yếu tố khác phải thông qua sản xuất mới phát huy tác dụng.",
+  "sai": {
+   "A": "Lực lượng sản xuất chỉ là một mặt của phương thức sản xuất.",
+   "B": "Môi trường tự nhiên là yếu tố của tồn tại xã hội, nhưng không quyết định.",
+   "C": "Dân số cũng là yếu tố, nhưng không quyết định."
+  },
+  "meo": "Tồn tại xã hội: tự nhiên – dân số – PHƯƠNG THỨC SẢN XUẤT (quyết định)."
  }
 }
