@@ -209,8 +209,7 @@ html:has(dialog[open]){overflow:hidden}
   <div class="ht"><h1>Học chắc lý thuyết, vững tay vào phòng thi</h1>
    <p class="ld">Ôn thi cuối kỳ Triết học Mác – Lênin: học từng bài theo giáo trình bằng vở ghi và sơ đồ tư duy, rồi làm đề trắc nghiệm có tính giờ như trong phòng thi.</p>
    <div class="cta"><a class="btn" href="#ly-thuyet-1">Học lý thuyết</a><a class="btn o" href="#luyen-de">Làm đề ngay</a></div></div>
-  <div class="dev hb"><figure class="lap"><img src="assets/so-do.webp" alt="Sơ đồ tư duy bài Hai nguyên lý của phép biện chứng duy vật" width="1120" height="700"></figure><figure class="pho"><img src="assets/cau-hoi.webp" alt="Câu hỏi trong phòng thi trên điện thoại" width="390" height="800"></figure>
-   <a class="hbk" href="#ly-thuyet-1"><span class="hb3"><i class="hb-b"></i><i class="hb-p"></i><i class="hb-s"></i><img src="assets/bia-giao-trinh-2021.webp" alt="Bìa Giáo trình Triết học Mác – Lênin, Bộ GD&amp;ĐT" width="800" height="1131" fetchpriority="high"></span></a></div>
+  <div class="hb"><a class="hbk" href="#ly-thuyet-1"><span class="hb3"><i class="hb-b"></i><i class="hb-p"></i><i class="hb-s"></i><img src="assets/bia-giao-trinh-2021.webp" alt="Bìa Giáo trình Triết học Mác – Lênin, Bộ GD&amp;ĐT" width="800" height="1131" fetchpriority="high"></span></a></div>
  </div></div>
  <div class="wrap"><div class="stats" id="stats"></div></div>
  <div class="wrap">
@@ -833,21 +832,27 @@ a.card:hover,.xc:hover,.lcard:hover{box-shadow:0 0 0 2px #0b2d8c}
 .sr{border-radius:12px}.sr:hover,.sr:focus{background:#fff;border-color:#0b2d8c}
 @media(max-width:860px){.stats{padding-inline:4px}.stats>div{padding-inline:16px}}
 @media(max-width:700px){.lyh{grid-template-columns:minmax(0,1fr);padding-bottom:26px}.lyh .bkf{--w:104px;width:auto;display:flex;align-items:center;gap:40px}.ebar .clock{padding:8px 12px}.lyh .bk{--d:22px}}
-/* ===== quyển giáo trình ở đầu trang chủ ===== */
-.hb{display:grid;justify-items:center;padding-block:6px 18px}
-.hb::before{inset:5% 2% 3% 6%}
-.hb .lap{position:absolute;left:0;top:27%;width:74%;margin:0;z-index:0}
-.hb .pho{position:absolute;right:0;bottom:3%;width:18%;border-width:5px;border-radius:18px;z-index:1}
-.hbk{--w:clamp(290px,27vw,350px);--d:64px;--ry:-17deg;--sh:.5;position:relative;z-index:2;display:block;width:var(--w);margin-left:20px;perspective:2400px;border-radius:6px}
-.hb3{display:block;aspect-ratio:800/1131;position:relative;transform-style:preserve-3d;transform:rotateZ(-1.5deg) rotateY(var(--ry));transition:transform .25s ease-out}
+/* ===== đầu trang chủ: cột chữ và quyển giáo trình ===== */
+.wrap{max-width:1296px} /* nội dung tối đa 1200px + lề 48px mỗi bên */
+.hero{padding-block:56px 118px} /* 118 = phần bóng sách (khoảng 50) + khoảng trống tới khung số liệu */
+@media(min-width:861px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(48px,5vw,72px)}}
+.hb{--w:clamp(270px,24.3vw,312px);--d:56px;--sp:22px;--ry:-14deg;--sh:.42;position:relative;isolation:isolate;display:grid;place-items:center}
+.hb::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(100%,calc(var(--w)*1.56));height:calc(var(--w)*1.1);transform:translate(-50%,-46%);background:#1488db;clip-path:polygon(22% 0,100% 0,78% 100%,0 100%)}
+.hbk{display:block;width:var(--w);perspective:2400px;transform:translateX(calc(var(--sp)*.2 + 5px));border-radius:6px;scroll-margin-block:80px}
+.hb3{display:block;position:relative;aspect-ratio:800/1131;transform-style:preserve-3d;transform:rotateY(var(--ry));transition:transform .25s ease-out}
 /* bìa dựng ở cỡ gấp đôi rồi thu lại một nửa để chữ nét trong lớp 3D */
 .hb3 img{position:absolute;left:0;top:0;width:200%;height:200%;max-width:none;transform-origin:0 0;transform:translateZ(calc(var(--d)/2)) scale(.5);border-radius:0 8px 8px 0}
-.hb-s{position:absolute;top:0;bottom:0;right:calc(100% - 1px);width:24px;transform:translateZ(calc(var(--d)/2));border-radius:7px 0 0 7px;background:linear-gradient(90deg,#2c1640 0,#4f2f69 38%,#6d4785 60%,#4a2b63 84%,#2c1640 100%)}
+.hb-s{position:absolute;top:0;bottom:0;right:calc(100% - 1px);width:var(--sp);transform:translateZ(calc(var(--d)/2));border-radius:7px 0 0 7px;background:linear-gradient(90deg,#2c1640 0,#4f2f69 38%,#6d4785 60%,#4a2b63 84%,#2c1640 100%)}
 .hb-p{position:absolute;top:6px;bottom:6px;right:calc(var(--d)/-2 + 4px);width:var(--d);transform:rotateY(90deg);background:linear-gradient(90deg,#fff 0 14%,#6b6455 18%,#fff 22% 36%,#6b6455 40%,#fff 44% 58%,#6b6455 62%,#fff 66% 80%,#6b6455 84%,#fff 88%)}
-.hb-b{position:absolute;inset:0 0 0 -20px;transform:translateZ(calc(var(--d)/-2));background:#4a2b63;border-radius:7px 4px 4px 7px;box-shadow:20px 26px 40px rgb(0 0 0/var(--sh)),6px 8px 14px rgb(0 0 0/var(--sh));transition:box-shadow .25s ease-out}
-@media(hover:hover){.hbk:hover{--ry:-24deg;--sh:.72}}
-@media(max-width:860px){.hb .lap{width:70%;left:2%}.hbk{--w:min(64vw,320px)}}
-@media(max-width:620px){.hb .lap,.hb .pho{display:none}.hbk{--d:46px;margin-left:14px}.hb-s{width:18px}.hb-b{left:-14px}.hb::before{inset:7% 3% 5%}}
+.hb-b{position:absolute;inset:0 0 0 calc(var(--sp)*-.8);transform:translateZ(calc(var(--d)/-2));background:#4a2b63;border-radius:7px 4px 4px 7px;box-shadow:0 22px 34px -6px rgb(0 0 0/var(--sh)),0 4px 10px -2px rgb(0 0 0/var(--sh));transition:box-shadow .25s ease-out}
+@media(hover:hover){.hbk:hover{--ry:-19deg;--sh:.6}}
+@media(max-width:860px){
+ .hero{padding-block:28px 116px}.hero .wrap{gap:40px}
+ .hb{--w:min(60vw,312px);--ry:-6deg;--d:48px;--sp:18px}.hb::before{width:min(100%,calc(var(--w)*1.42))}
+ .hbk:hover{--ry:-6deg}
+}
+@media(max-width:560px){.hero{padding-top:20px}.hero .wrap{gap:26px}.hero p.ld{font-size:17px;line-height:1.5;margin-top:14px}.hero .cta{margin-top:18px}.hero .btn{min-height:48px}.hero .ht h1{font-size:clamp(32px,9.2vw,38px)}}
+@media(max-width:375px){.hero{padding-top:12px}.hero .wrap{gap:18px}.hero p.ld{font-size:16px;line-height:1.45;margin-top:10px}.hero .cta{margin-top:14px}.hero .btn{min-height:46px}.hero .ht h1{font-size:30px}}
 </style>
 <dialog id="palDlg" aria-label="Bảng câu hỏi">
  <div class="drh"><b>Bảng câu hỏi <span id="palN"></span></b><button class="ibtn" id="palX" aria-label="Đóng bảng câu hỏi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
