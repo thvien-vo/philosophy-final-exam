@@ -845,7 +845,7 @@ function renderLesson(l,tab){
   $('#pCh').innerHTML=qTab(l);
   const i=D.lessons.indexOf(l),pv=D.lessons[i-1],nx=D.lessons[i+1];
   $('#lesPN').innerHTML=(pv?'<a href="#bai-'+pv.id+'"><b>‹ Bài trước</b><span>Chương '+pv.ch+' · Bài '+pv.b+': '+esc(pv.ten)+'</span></a>':'')+(nx?'<a class="nx" href="#bai-'+nx.id+'"><b>Bài sau ›</b><span>Chương '+nx.ch+' · Bài '+nx.b+': '+esc(nx.ten)+'</span></a>':'');
-  if(sdRO)sdRO.disconnect();sdRO=new ResizeObserver(es=>{for(const e of es){const sd=e.target.closest('.sd');sd&&drawSd(sd)}});
+  if(sdRO)sdRO.disconnect();sdRO=new ResizeObserver(es=>{for(const e of es){const sd=e.target.closest('.sd');if(!sd)continue;if(e.target.matches('.sdf')&&e.target.clientWidth!==+sd.dataset.fw)fitSd(sd);drawSd(sd)}});
   for(const x of $('#pSd').querySelectorAll('.sdf,.sdi'))sdRO.observe(x);
  }
  drawLearn();setTab(tab);
@@ -857,7 +857,7 @@ function setTab(t){
  const h='#bai-'+curL.id+TABH[t];if(location.hash!==h)history.replaceState(null,'',h);
  if(t==='sd')requestAnimationFrame(drawAll);
 }
-function drawAll(){if(curL&&curTab==='sd')for(const sd of document.querySelectorAll('#pSd .sd'))drawSd(sd)}
+function drawAll(){if(curL&&curTab==='sd')for(const sd of document.querySelectorAll('#pSd .sd')){fitSd(sd);drawSd(sd)}}
 window.addEventListener('resize',drawAll);
 
 /* ---------- tab sơ đồ ---------- */
@@ -925,14 +925,26 @@ function drawSd(sd){
   for(let i=0;i<n;i++){const a=bs[i],b=bs[(i+1)%n],mx=(a.x+b.x)/2,my=(a.y+b.y)/2,qx=mx+(mx-cx)*.35,qy=my+(my-cy)*.35,s=clip(a,qx,qy,3),e=clip(b,qx,qy,5);
    P.push({d:'M'+f(s[0])+' '+f(s[1])+'Q'+f(qx)+' '+f(qy)+' '+f(e[0])+' '+f(e[1]),c:SC[(i+1)%5]})}
  }
+ svg.innerHTML='';svg.setAttribute('width',0);svg.setAttribute('height',0);
  svg.setAttribute('width',inr.scrollWidth);svg.setAttribute('height',inr.scrollHeight);
  const cols=[...new Set(P.map(p=>p.c))],id=sd.dataset.id;
  svg.innerHTML='<defs>'+cols.map((c,i)=>'<marker id="'+id+'m'+i+'" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="'+c+'"/></marker>').join('')+'</defs>'+
   P.map(p=>'<path d="'+p.d+'" fill="none" stroke="'+p.c+'" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"'+(p.m!==false?' marker-end="url(#'+id+'m'+cols.indexOf(p.c)+')"':'')+'/>').join('');
 }
+function setZ(sd,z){sd.dataset.z=z;sd.querySelector('.sdi').style.fontSize=(16*z/100)+'px';sd.querySelector('.zv').textContent=z+'%'}
+// Sơ đồ rộng hơn khung: tự thu nhỏ cho vừa, thấp nhất 75%. Bấm +/− rồi thì giữ mức người dùng chọn.
+// Bảng so-sanh có bề rộng tối thiểu cố định nên thu chữ không giúp vừa khung: bỏ qua.
+function fitSd(sd){
+ const fr=sd.querySelector('.sdf'),inr=sd.querySelector('.sdi'),svg=sd.querySelector('.sdl');
+ if(!fr.clientWidth||sd.dataset.tay||sd.dataset.k==='so-sanh')return;
+ sd.dataset.fw=fr.clientWidth;
+ svg.innerHTML='';svg.setAttribute('width',0);svg.setAttribute('height',0);
+ let z=100;setZ(sd,z);
+ while(z>75&&inr.scrollWidth>inr.clientWidth+1)setZ(sd,--z);
+}
 function zoomSd(sd,dz){
- const z=Math.max(80,Math.min(130,+sd.dataset.z+dz*10));sd.dataset.z=z;
- sd.querySelector('.sdi').style.fontSize=(16*z/100)+'px';sd.querySelector('.zv').textContent=z+'%';drawSd(sd);
+ const z=+sd.dataset.z;sd.dataset.tay=1;
+ setZ(sd,Math.max(75,Math.min(130,dz>0?Math.floor(z/10)*10+10:Math.ceil(z/10)*10-10)));drawSd(sd);
 }
 
 /* ---------- tab câu hỏi thi ---------- */
