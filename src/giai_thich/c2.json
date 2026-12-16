@@ -1,4 +1,384 @@
 {
+ "243-09": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "Để phân loại các mối liên hệ như trên, phải tuỳ thuộc vào tính chất và vai trò của từng mối liên hệ.",
+  "giai_thich": "Câu trả lời nằm nguyên trong câu trích: “tính chất và vai trò của từng mối liên hệ”. Ví dụ mối liên hệ chủ yếu hay thứ yếu là xét vai trò; tất nhiên hay ngẫu nhiên là xét tính chất.",
+  "sai": {
+   "A": "Sự biến đổi của các mối liên hệ là điều cần nghiên cứu, không phải căn cứ chia loại.",
+   "B": "Quy định, phụ thuộc lẫn nhau là nội dung của mọi mối liên hệ nên không giúp phân loại.",
+   "C": "Tính thống nhất vật chất là cơ sở để có liên hệ, không phải cơ sở để phân loại chúng."
+  },
+  "meo": "Phân loại theo TÍNH CHẤT và VAI TRÒ."
+ },
+ "243-11": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "102",
+  "bai": "c2-b4",
+  "trich": "muốn nắm được bản chất, nắm được khuynh hướng phát triển của sự vật, hiện tượng thì phải tự giác tuân thủ nguyên tắc phát triển, tránh tư tưởng bảo thủ, trì trệ",
+  "giai_thich": "Đề chép gần nguyên văn và chỉ bỏ phần cuối: “nguyên tắc phát triển, tránh tư tưởng bảo thủ, trì trệ”. Nguyên lý nào thì nguyên tắc ấy: học về phát triển thì rút ra nguyên tắc phát triển.",
+  "sai": {
+   "A": "Nguyên tắc khách quan rút ra từ quan hệ vật chất – ý thức, không phải từ nguyên lý này.",
+   "B": "Giáo trình không có nguyên tắc nào tên là nguyên tắc vận động.",
+   "C": "Nguyên tắc thực tiễn rút ra từ lý luận nhận thức."
+  },
+  "meo": "Phát triển ↔ chống bảo thủ, trì trệ."
+ },
+ "243-12": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Tiến bộ là một quá trình biến đổi hướng tới cải thiện thực trạng xã hội từ chỗ chưa hoàn thiện đến hoàn thiện hơn so với thời điểm ban đầu.",
+  "giai_thich": "Đây là định nghĩa, câu trích mở đầu bằng chính chữ cần điền: “Tiến bộ”. Dấu hiệu nhận ra là chữ “cải thiện”: có đánh giá tốt lên, chứ không chỉ là thay đổi.",
+  "sai": {
+   "A": "Tiến lên là lời nói thông thường, không phải khái niệm được định nghĩa.",
+   "C": "Tiến trình chỉ là quá trình diễn ra, không nói tốt lên hay xấu đi.",
+   "D": "Tiến hóa theo giáo trình là thay đổi từ từ về hình thức “từ đơn giản đến phức tạp” (tr. 100)."
+  },
+  "meo": "Tiến BỘ = tốt hơn. Tiến HÓA = phức tạp hơn, từ từ."
+ },
+ "243-19": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Khả năng và hiện thực",
+  "trang": "112",
+  "bai": "c2-b5",
+  "trich": "Trong xã hội, sự hiện thực hóa một khả năng nào đó không tách rời hoạt động thực tiễn",
+  "giai_thich": "Câu trích ghi thẳng “không tách rời hoạt động thực tiễn”. Trong tự nhiên, hạt gặp đất ẩm thì tự nảy mầm. Trong xã hội thì khác: có khả năng đậu đại học nhưng phải học thật thì mới thành hiện thực.",
+  "sai": {
+   "A": "Văn hóa chỉ là một lĩnh vực của đời sống.",
+   "B": "Kinh tế cũng chỉ là một lĩnh vực, hẹp hơn thực tiễn.",
+   "C": "Chính trị cũng vậy, là một phần của thực tiễn xã hội."
+  },
+  "meo": "Khả năng + HÀNH ĐỘNG = hiện thực."
+ },
+ "243-20": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Bản chất và hiện tượng",
+  "trang": "110",
+  "bai": "c2-b5",
+  "trich": "Hiện tượng là phạm trù chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài; là mặt dễ biến đổi hơn và là hình thức thể hiện của bản chất đối tượng",
+  "giai_thich": "Từ khóa là “ở bên ngoài”. Định nghĩa của bản chất và hiện tượng rất giống nhau, chỉ khác chỗ này: bản chất là “bên trong”, hiện tượng là “bên ngoài”.",
+  "sai": {
+   "A": "Nội dung là toàn bộ các mặt, yếu tố tạo nên sự vật.",
+   "B": "Hình thức là cách tồn tại, cách sắp xếp các yếu tố của sự vật.",
+   "D": "Bản chất là các mối liên hệ tương đối ổn định ở “bên trong”."
+  },
+  "meo": "TRONG là bản chất, NGOÀI là hiện tượng."
+ },
+ "243-22": {
+  "chuong": 2,
+  "muc": "I.2.b",
+  "ten_muc": "Bản chất của ý thức",
+  "trang": "84",
+  "bai": "c2-b3",
+  "trich": "Sức sáng tạo của ý thức trong tinh thần và sức sáng tạo của con người trong thực tiễn khác nhau về bản chất nhưng chỉ là những biểu hiện khác nhau của năng lực sáng tạo",
+  "giai_thich": "Đề rất dài nhưng chỉ xoay quanh chữ “sức sáng tạo”. Giáo trình nói có hai mặt: sáng tạo “của ý thức trong tinh thần” và sáng tạo “của con người trong thực tiễn”. Đáp án lấy đúng hai cụm này. Áp vào lịch sử: ta có ý chí và đường lối đúng (tinh thần), và có hàng triệu người hành động (thực tiễn).",
+  "sai": {
+   "B": "Quân sự, ngoại giao, chính trị là các mặt trận cụ thể, không phải cách nói của triết học về sức sáng tạo.",
+   "C": "Truyền thống là một nguồn sức mạnh, nhưng chỉ là một mặt.",
+   "D": "Liên minh công – nông là lực lượng cách mạng, cũng chỉ là một yếu tố."
+  },
+  "meo": "Sáng tạo: Ý THỨC trong tinh thần + CON NGƯỜI trong thực tiễn.",
+  "ghi_chu": "Nên đối chiếu: các phương án còn lại đều là nguyên nhân có thật của thắng lợi; đáp án chọn theo câu chữ của giáo trình về sức sáng tạo của ý thức."
+ },
+ "243-23": {
+  "chuong": 2,
+  "muc": "I.2.a",
+  "ten_muc": "Nguồn gốc của ý thức",
+  "trang": "78",
+  "bai": "c2-b2",
+  "trich": "sự tái tạo những đặc điểm của một hệ thống vật chất này ở một hệ thống vật chất khác trong quá trình tác động qua lại của chúng",
+  "giai_thich": "Đây là định nghĩa của “Phản ánh”, được nói ở câu ngay trước: thuộc tính phổ biến của mọi dạng vật chất (tr. 78). Ví dụ đơn giản: bạn giẫm lên cát, dấu chân in lại. Cát đã tái tạo lại đặc điểm bàn chân của bạn, tức là phản ánh.",
+  "sai": {
+   "B": "Phát triển là vận động đi lên, từ thấp đến cao.",
+   "C": "Vận động là mọi sự thay đổi nói chung, không nhất thiết có việc tái tạo đặc điểm.",
+   "D": "Liên hệ là sự tác động, ràng buộc lẫn nhau. Phản ánh xảy ra trong liên hệ, nhưng dấu hiệu “tái tạo” mới là phản ánh."
+  },
+  "meo": "Dấu chân trên cát = phản ánh. Từ khóa: TÁI TẠO."
+ },
+ "243-24": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Như vậy, phát triển là vận động nhưng không phải mọi vận động đều là phát triển, mà chỉ vận động nào theo khuynh hướng đi lên thì thì mới là phát triển.",
+  "giai_thich": "Giáo trình nói rõ: chỉ vận động “theo khuynh hướng đi lên” mới là phát triển. Mọi phát triển đều là vận động, nhưng không phải vận động nào cũng là phát triển. Ví dụ cái cây mục dần cũng là vận động, nhưng không phải phát triển.",
+  "sai": {
+   "A": "Ngược: vận động bao hàm phát triển, không phải phát triển bao hàm vận động.",
+   "B": "Sai vì vận động mới là khái niệm rộng hơn.",
+   "C": "Không đồng nhất: vận động có thể đi lên, đi xuống hoặc đi ngang."
+  },
+  "meo": "Vận động là vòng tròn lớn, phát triển là phần ĐI LÊN ở bên trong."
+ },
+ "243-25": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "cần phải nhìn bao quát và nghiên cứu tất cả các mặt, tất cả các mối liên hệ và “quan hệ gián tiếp” của sự vật đó",
+  "giai_thich": "Đây là lời Lênin được giáo trình trích. Chữ “bao quát” và “tất cả” đi cùng nhau: nhìn rộng thì phải xét hết mọi mặt, mọi mối liên hệ. Đây là nguyên tắc toàn diện.",
+  "sai": {
+   "A": "Nhân – quả chỉ là một trong nhiều mối liên hệ.",
+   "B": "“Tách rời” là cách của siêu hình, ngược với “bao quát”.",
+   "C": "“Thế giới ý niệm” là khái niệm của triết học duy tâm."
+  },
+  "meo": "Nhìn bao quát → nghiên cứu TẤT CẢ."
+ },
+ "243-29": {
+  "chuong": 2,
+  "muc": "I.2.a",
+  "ten_muc": "Nguồn gốc của ý thức",
+  "trang": "78",
+  "bai": "c2-b2",
+  "trich": "Các nhà duy vật tầm thường thế kỷ XVIII (Phôgtơ, Môlétsốt, Buykhơne...) lại cho rằng: \"Óc tiết ra ý thức như gan tiết ra mật\".",
+  "giai_thich": "Giáo trình ghi rõ người nói câu này: “Các nhà duy vật tầm thường thế kỷ XVIII”. Họ coi ý thức cũng là một thứ chất do óc tiết ra, như mật do gan tiết ra. Sai ở chỗ biến ý thức thành một dạng vật chất, trong khi ý thức chỉ là sự phản ánh.",
+  "sai": {
+   "B": "Duy tâm chủ quan coi cảm giác có trước, không cho rằng óc sinh ra ý thức.",
+   "C": "Duy vật biện chứng cũng nói bộ óc là nguồn gốc tự nhiên, nhưng coi ý thức là thuộc tính phản ánh, không phải chất tiết ra.",
+   "D": "Duy tâm vật lý học là trào lưu lợi dụng khủng hoảng vật lý cuối thế kỷ XIX, không bàn về gan và mật."
+  },
+  "meo": "Gan – mật – óc → duy vật TẦM THƯỜNG."
+ },
+ "243-30": {
+  "chuong": 2,
+  "muc": "I.2.a",
+  "ten_muc": "Nguồn gốc của ý thức",
+  "trang": "79",
+  "bai": "c2-b2",
+  "trich": "Đó là trình độ phản ánh sinh học trong các cơ thể sống có tính định hướng, lựa chọn, giúp cho các cơ thể sống thích nghi với môi trường để tồn tại.",
+  "giai_thich": "Hai từ khóa trong đề đều có trong câu trích: “tính định hướng” và “thích nghi với môi trường”. Cây hướng về phía ánh sáng, đó là phản ánh sinh học: có định hướng, giúp sinh vật sống được.",
+  "sai": {
+   "A": "Phản ánh hóa học là của giới vô sinh, thụ động, chưa có định hướng.",
+   "B": "Phản ánh tâm lý chỉ có ở động vật cấp cao có bộ óc, hẹp hơn “cơ thể sống” nói chung.",
+   "C": "Phản ánh vật lý cũng của giới vô sinh, như gương phản chiếu."
+  },
+  "meo": "Vô sinh: lý, hóa (thụ động). Có sự sống: sinh học (định hướng, thích nghi)."
+ },
+ "243-32": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Khả năng và hiện thực",
+  "trang": "112",
+  "bai": "c2-b5",
+  "trich": "hiện thực khách quan và hiện thực chủ quan được dùng để phân biệt các hiện tượng vật chất với các hiện tượng tinh thần",
+  "giai_thich": "Ghép theo thứ tự: hiện thực khách quan đi với hiện tượng vật chất, hiện thực chủ quan đi với hiện tượng tinh thần. Cái cây ngoài sân là hiện thực khách quan; ý nghĩ của bạn về cái cây là hiện thực chủ quan.",
+  "sai": {
+   "B": "Cụ thể – trừu tượng là cặp khái niệm về nhận thức, không có trong câu này.",
+   "C": "Đúng hai chữ nhưng đảo thứ tự.",
+   "D": "Sai cặp, lại đảo thứ tự."
+  },
+  "meo": "Khách quan – VẬT CHẤT trước, chủ quan – TINH THẦN sau."
+ },
+ "243-33": {
+  "chuong": 2,
+  "muc": "II.1.b",
+  "ten_muc": "Khái niệm phép biện chứng duy vật",
+  "trang": "96",
+  "bai": "c2-b5",
+  "trich": "phép biện chứng duy vật đã đưa ra nội dung gồm hai nguyên lý, sáu cặp phạm trù và ba quy luật cơ bản",
+  "truc_tiep": false,
+  "giai_thich": "Cứ đếm: giáo trình nói có “ba quy luật cơ bản” (lượng – chất, mâu thuẫn, phủ định của phủ định). Khả năng và hiện thực không nằm trong ba quy luật ấy mà thuộc “sáu cặp phạm trù”. Nhiều tài liệu gọi các cặp phạm trù là quy luật không cơ bản.",
+  "sai": {
+   "A": "Chỉ có ba quy luật cơ bản, không có khả năng – hiện thực.",
+   "B": "Cặp phạm trù này có ở mọi lĩnh vực, không riêng xã hội.",
+   "C": "Cũng không riêng tự nhiên."
+  },
+  "meo": "3 quy luật = cơ bản. 6 cặp phạm trù = không cơ bản.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "243-34": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Khả năng và hiện thực",
+  "trang": "113",
+  "bai": "c2-b5",
+  "trich": "những khả năng bị quy định bởi các thuộc tính và mối liên hệ ngẫu nhiên, - là khả năng hình thức",
+  "giai_thich": "Từ khóa là “ngẫu nhiên”. Giáo trình chia hai loại: tất nhiên quy định thì là “khả năng thực”, ngẫu nhiên quy định thì là “khả năng hình thức”. Trúng số là khả năng hình thức: có thể xảy ra, nhưng do may rủi.",
+  "sai": {
+   "A": "Hiện thực là cái đang có rồi, không còn là khả năng. Loại kia giáo trình gọi là khả năng thực.",
+   "B": "Giáo trình không chia loại khả năng cụ thể ở chỗ này.",
+   "D": "Nội dung là cặp với hình thức trong phạm trù khác, dùng ở đây để gài bẫy."
+  },
+  "meo": "Tất nhiên → THỰC. Ngẫu nhiên → HÌNH THỨC."
+ },
+ "243-35": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Bản chất và hiện tượng",
+  "trang": "111",
+  "bai": "c2-b5",
+  "trich": "không thể chỉ nhận biết sự biểu hiện bên ngoài (hiện tượng), mà cần đi sâu vào bên trong để tìm hiểu và làm sáng tỏ bản chất thường giấu mình sau hiện tượng",
+  "giai_thich": "Muốn cải tạo một sự vật tận gốc thì phải “đi sâu vào bên trong” để tìm bản chất. Chữa bệnh cũng thế: uống thuốc hạ sốt mới xử lý hiện tượng, phải diệt vi khuẩn mới xử lý bản chất.",
+  "sai": {
+   "B": "“Lượng chất” ghép từ một quy luật khác, không thuộc cặp phạm trù này.",
+   "C": "“Chất lượng” là chữ dùng hằng ngày, không phải phạm trù đang hỏi.",
+   "D": "Hiện tượng chỉ là mặt ngoài, dễ thay đổi, có khi còn làm sai lệch bản chất."
+  },
+  "meo": "Chữa GỐC, không chữa NGỌN."
+ },
+ "243-37": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "thuật nguỵ biện (đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại",
+  "giai_thich": "Giáo trình giải thích ngụy biện ngay trong ngoặc: “đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại”. Ví dụ đi học muộn mà cãi là do đèn đỏ, trong khi lý do chính là ngủ dậy trễ.",
+  "sai": {
+   "B": "Duy tâm khách quan và bất khả tri là các học thuyết, không phải cơ chế của ngụy biện.",
+   "C": "Đây là nội dung của lý luận nhận thức, đúng đắn, không phải ngụy biện.",
+   "D": "Các quan điểm này là cách xem xét đúng, đối lập với ngụy biện."
+  },
+  "meo": "Ngụy biện = ĐÁNH TRÁO. Chiết trung = LẮP GHÉP."
+ },
+ "233-01": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "101",
+  "bai": "c2-b4",
+  "trich": "Các sự vật, hiện tượng của thế giới tồn tại trong sự vận động, phát triển và chuyển hóa không ngừng.",
+  "giai_thich": "Câu trích: mọi sự vật “tồn tại trong sự vận động, phát triển và chuyển hóa không ngừng”. Phương án đúng nói vừa đủ, không thêm chữ nào quá đà. Các phương án sai đều có chữ tuyệt đối như “thẳng tắp”, “không bao giờ”.",
+  "sai": {
+   "A": "Sai ở “thẳng tắp”: phát triển đi quanh co, theo đường xoáy ốc.",
+   "C": "Sai ở “không bao giờ bị thụt lùi”: giáo trình nói “có thể có những bước thụt lùi tương đối” (tr. 101).",
+   "D": "Ngược lại: phát triển là khuynh hướng chung, không sự vật nào nằm ngoài."
+  },
+  "meo": "Gặp chữ “thẳng tắp”, “không bao giờ” → nghi ngay."
+ },
+ "233-02": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "sự thống nhất và đấu tranh giữa các mặt đối lập này là nguyên nhân, động lực bên trong của sự vận động và phát triển, làm cho cái cũ mất đi và cái mới ra đời",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không liệt kê các giai đoạn, chỉ nói đấu tranh làm “cái cũ mất đi và cái mới ra đời”. Cách hiểu phổ biến: mâu thuẫn lớn dần như một cuộc cãi nhau, lúc đầu chỉ khác ý, rồi va chạm, rồi đấu tranh gay gắt, cuối cùng phải có kết cục là chuyển hóa.",
+  "sai": {
+   "A": "Sai ở kết thúc: sau chuyển hóa là sự vật mới, không quay về thống nhất cũ.",
+   "C": "Nghe hợp lý vì bắt đầu bằng thống nhất, nhưng thiếu bước xung đột theo đáp án của đề.",
+   "D": "Sai thứ tự: xung đột không thể là bước đầu, và thống nhất không nằm sau đấu tranh."
+  },
+  "meo": "Khác ý → va chạm → đấu tranh → CHUYỂN HÓA.",
+  "ghi_chu": "Nên đối chiếu: giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "233-03": {
+  "chuong": 2,
+  "muc": "I.3.a",
+  "ten_muc": "Quan điểm của chủ nghĩa duy tâm và chủ nghĩa duy vật siêu hình",
+  "trang": "89",
+  "bai": "c2-b3",
+  "trich": "phủ nhận tính khách quan, cường điệu vai trò nhân tố chủ quan, duy ý chí, hành động bất chấp điều kiện, quy luật khách quan",
+  "giai_thich": "Đề chép gần nguyên văn, và hai chữ cuối câu trích là đáp án: “duy ý chí, hành động bất chấp điều kiện, quy luật khách quan”. Duy ý chí là tin rằng chỉ cần muốn là được, không cần xem điều kiện có cho phép hay không.",
+  "sai": {
+   "B": "Hành động theo quy luật vật chất là làm đúng, trái với điều đề mô tả.",
+   "C": "Duy cảm là dựa vào cảm giác, không phải cường điệu ý chí.",
+   "D": "Nửa đầu nghe hợp lý vì người duy tâm hay mắc lỗi này, nhưng “quy luật tâm linh” thì giáo trình không nói."
+  },
+  "meo": "Muốn là được, kệ thực tế = DUY Ý CHÍ."
+ },
+ "233-04": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "quan điểm toàn diện đối lập với quan điểm phiến diện, một chiều, chỉ thấy mặt này mà không thấy mặt khác",
+  "giai_thich": "Nguyên lý về mối liên hệ phổ biến cho ta quan điểm toàn diện. Cái đối lập với nó là “quan điểm phiến diện, một chiều”. Siêu hình cũng bị chống vì nhìn sự vật tách rời khỏi các mối liên hệ.",
+  "sai": {
+   "A": "Lịch sử - cụ thể là quan điểm đúng, cần vận dụng.",
+   "B": "Gắn lý luận với thực tiễn cũng là điều nên làm.",
+   "D": "Biện chứng, khách quan là điều triết học Mác - Lênin bảo vệ."
+  },
+  "meo": "Toàn diện ↔ chống PHIẾN DIỆN."
+ },
+ "233-05": {
+  "chuong": 2,
+  "muc": "I.2.b",
+  "ten_muc": "Bản chất của ý thức",
+  "trang": "83",
+  "bai": "c2-b2",
+  "trich": "Ý thức có đặc tính tích cực, sáng tạo gắn bó chặt chẽ với thực tiễn xã hội. Đây là một đặc tính căn bản để phân biệt trình độ phản ánh ý thức người với trình độ phản ánh tâm lý động vật.",
+  "giai_thich": "Câu thứ hai trong khung trích trùng với câu hỏi, câu thứ nhất là đáp án: “tích cực, sáng tạo gắn bó chặt chẽ với thực tiễn xã hội”. Con ong xây tổ rất khéo nhưng mãi một kiểu, còn con người vẽ trước trong đầu rồi xây được đủ kiểu nhà.",
+  "sai": {
+   "A": "Sao chép, lặp lại thì máy móc, không phải ưu điểm riêng của ý thức người.",
+   "B": "Bản năng, di truyền là đặc điểm của tâm lý động vật, đúng thứ cần phân biệt.",
+   "D": "Kế thừa từ gia đình, nhà trường là có thật, nhưng không phải đặc tính căn bản giáo trình nêu."
+  },
+  "meo": "Động vật: bản năng. Con người: SÁNG TẠO gắn với thực tiễn."
+ },
+ "233-06": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "Mối liên hệ phổ biến có tính đa dạng, phong phú.",
+  "giai_thich": "Đề hỏi bộ ba tính chất. Giáo trình trình bày lần lượt: “tính khách quan của các mối liên hệ” (tr. 98), “Tính phổ biến của các mối liên hệ” (tr. 99), rồi đến câu trích về tính đa dạng. Cứ phương án nào lẫn chữ “chủ quan”, “trừu tượng”, “hệ thống” thì loại.",
+  "sai": {
+   "A": "Sai ở “chủ quan”: liên hệ có sẵn trong sự vật, không do ta nghĩ ra.",
+   "C": "Sai ở “trừu tượng”; tính chất thứ ba phải là đa dạng.",
+   "D": "Thiếu tính khách quan, thay bằng “tính cụ thể”."
+  },
+  "meo": "Khách – Phổ – Đa: khách quan, phổ biến, đa dạng."
+ },
+ "233-07": {
+  "chuong": 2,
+  "muc": "I.2.c",
+  "ten_muc": "Kết cấu của ý thức",
+  "trang": "84",
+  "bai": "c2-b2",
+  "trich": "Do đó, nội dung và phương thức tồn tại cơ bản của ý thức phải là tri thức.",
+  "giai_thich": "Giáo trình trả lời thẳng: “phải là tri thức”. Trong các yếu tố tri thức, tình cảm, niềm tin, ý chí, tri thức là “nhân tố cơ bản, cốt lõi nhất” (tr. 84). Phải biết cái gì đó thì mới yêu, tin hay quyết tâm về nó.",
+  "sai": {
+   "B": "Niềm tin hình thành khi tri thức được trải nghiệm, nên dựa vào tri thức.",
+   "C": "Tình cảm là thái độ, sự rung động, không quyết định nội dung của ý thức.",
+   "D": "Ý chí là sức mạnh để vượt khó, cần có tri thức soi đường."
+  },
+  "meo": "Không biết thì không có ý thức về nó → TRI THỨC là cốt lõi."
+ },
+ "233-08": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "98",
+  "bai": "c2-b4",
+  "trich": "Như vậy, chính tính thống nhất vật chất của thế giới là cơ sở cho mọi liên hệ.",
+  "giai_thich": "Câu trích trả lời thẳng: “tính thống nhất vật chất của thế giới là cơ sở cho mọi liên hệ”. Vì mọi thứ đều cùng là vật chất, cùng một gốc, nên chúng mới tác động được lên nhau.",
+  "sai": {
+   "A": "Sự vật tồn tại khách quan, không phải chủ quan.",
+   "C": "Biệt lập, tách rời thì không thể có liên hệ.",
+   "D": "Nghe gần đúng nhưng chưa đủ: tồn tại khách quan chưa giải thích được vì sao các sự vật gắn với nhau."
+  },
+  "meo": "Cùng gốc vật chất → có liên hệ."
+ },
+ "233-11": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "So với đấu tranh giữa các mặt đối lập thì thống nhất giữa chúng có tính tạm thời, tương đối, có điều kiện",
+  "giai_thich": "Giáo trình ghi rõ thống nhất “có tính tạm thời, tương đối, có điều kiện”. Hai đội kéo co giằng nhau đứng yên một lúc, đó là thống nhất tạm thời; rồi sẽ có bên thắng.",
+  "sai": {
+   "A": "Không phải cặp tính chất giáo trình nêu cho sự thống nhất.",
+   "B": "Đa dạng, phong phú là tính chất của mối liên hệ và của phát triển.",
+   "C": "Tuyệt đối là tính chất của đấu tranh, đặt ở đây là lộn."
+  },
+  "meo": "Thống nhất: TẠM. Đấu tranh: TUYỆT ĐỐI."
+ },
  "233-12": {
   "chuong": 2,
   "muc": "II.2.c",
@@ -15,6 +395,236 @@
   "meo": "“Trong cái này có cái kia” = thống nhất; “họa thành phúc” = chuyển hóa.",
   "ghi_chu": "Nên đối chiếu: ở trang 120, giáo trình coi đồng nhất là một biểu hiện của thống nhất, nên phương án D cũng có cơ sở. Đáp án A theo cách hiểu nhấn vào ý chuyển hóa."
  },
+ "233-13": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng làm cho sự vật, hiện tượng mới ra đời thay thế sự vật, hiện tượng cũ và là yếu tố liên hệ giữa sự vật, hiện tượng cũ với sự vật, hiện tượng mới.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ này; đây là câu vận dụng. Xã hội chiếm hữu nô lệ ra đời từ trong lòng công xã nguyên thủy và thay thế nó, tức là “sự vật, hiện tượng mới ra đời thay thế sự vật, hiện tượng cũ”. Đề chỉ nêu MỘT lần thay thế nên là phủ định biện chứng.",
+  "sai": {
+   "B": "Cần ít nhất hai lần phủ định mới đủ một chu kỳ.",
+   "C": "Phủ định siêu hình là xóa sạch, trong khi xã hội sau vẫn kế thừa công cụ, kinh nghiệm của xã hội trước.",
+   "D": "Đã sang chế độ xã hội khác thì không còn nằm trong độ cũ."
+  },
+  "meo": "Đếm số lần: MỘT lần → phủ định biện chứng."
+ },
+ "233-14": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Phát triển ở đây chỉ là sự tăng lên hoặc giảm đi về mặt lượng, chỉ là sự tuần hoàn, lặp đi, lặp lại mà không có sự thay đổi về chất",
+  "giai_thich": "“Ở đây” là trong quan điểm siêu hình (câu ngay trước ở tr. 100). Người theo siêu hình nghĩ phát triển chỉ là nhiều lên hay ít đi, giống như cây con chỉ là cây lớn thu nhỏ. Họ không thấy bước nhảy sang chất mới.",
+  "sai": {
+   "A": "Khách quan là thái độ tôn trọng sự thật, không phải phương pháp chỉ thấy lượng.",
+   "B": "Duy tâm nói về việc ý thức có trước, không phải chuyện tăng giảm về lượng.",
+   "C": "Biện chứng coi phát triển có thay đổi về chất, có cái mới ra đời."
+  },
+  "meo": "Chỉ thấy LƯỢNG, không thấy CHẤT = siêu hình."
+ },
+ "233-15": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "119",
+  "bai": "c2-b6",
+  "trich": "muốn tạo ra bước nhảy thì phải thực hiện quá trình tích luỹ về lượng",
+  "truc_tiep": false,
+  "giai_thich": "Câu tục ngữ không có trong giáo trình; đây là câu vận dụng. Mỗi ngày mài một ít là tích lũy lượng, đến lúc thanh sắt thành cây kim là chất mới. Đúng như giáo trình: muốn có bước nhảy “phải thực hiện quá trình tích luỹ về lượng”.",
+  "sai": {
+   "B": "Quy luật mâu thuẫn nói về hai mặt đối lập, câu này không có.",
+   "C": "Phép biện chứng duy vật không có quy luật nào tên là quy luật đồng nhất.",
+   "D": "Phủ định nói về cái mới thay cái cũ có kế thừa, còn câu này nhấn vào sự kiên trì tích lũy."
+  },
+  "meo": "“Có công mài” = LƯỢNG, “thành kim” = CHẤT."
+ },
+ "233-16": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng là tự phủ định, tự phát triển của sự vật, hiện tượng; là “mắt xích” trong “sợi dây chuyền” dẫn đến sự ra đời của sự vật, hiện tượng mới, tiến bộ hơn so với sự vật, hiện tượng cũ.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ hạt lúa này; đây là câu vận dụng. Đề dài nhưng chỉ cần chú ý kết quả: hạt lúa nhú mầm. Mầm mọc ra từ chính hạt lúa, đúng ý “tự phủ định, tự phát triển của sự vật”. Mới từ hạt sang mầm, tức là một lần phủ định.",
+  "sai": {
+   "B": "Phủ định nói chung thì quá rộng, gồm cả việc đem xay hạt lúa.",
+   "C": "Phủ định siêu hình là nghiền nát hạt, không sinh ra cái gì tiếp theo.",
+   "D": "Phải đi đủ hạt → cây → nhiều hạt mới hết chu kỳ phủ định của phủ định."
+  },
+  "meo": "Hạt → mầm: phủ định biện chứng. Hạt → cây → HẠT MỚI: phủ định của phủ định."
+ },
+ "233-18": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b4",
+  "trich": "Phủ định biện chứng có tính khách quan (sự vật, hiện tượng tự phủ định mình do mâu thuẫn bên trong nó gây ra), tính kế thừa (loại bỏ các yếu tố không phù hợp và cải tạo các yếu tố của sự vật, hiện tượng cũ còn phù hợp để đưa vào sự vật, hiện tượng mới).",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ đổi mới kinh tế này; đây là câu vận dụng. Chuyển sang kinh tế thị trường định hướng xã hội chủ nghĩa là bỏ cái không còn phù hợp (bao cấp) nhưng giữ cái tốt (định hướng xã hội chủ nghĩa). Vừa bỏ vừa giữ chính là “tính kế thừa” của phủ định biện chứng.",
+  "sai": {
+   "A": "Phủ định siêu hình là xóa sạch, không giữ lại gì.",
+   "B": "Phủ định của phủ định cần ít nhất hai lần phủ định để hết một chu kỳ, ở đây mới xét một lần thay thế.",
+   "C": "Khách quan chỉ là một tính chất của phủ định biện chứng, không phải tên một loại phủ định."
+  },
+  "meo": "Bỏ cái dở, GIỮ cái hay = phủ định biện chứng."
+ },
+ "233-19": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "102",
+  "bai": "c2-b4",
+  "trich": "Sự vận dụng nội dung của hai nguyên lý biện chứng duy vật nêu trên vào hoạt động nhận thức và thực tiễn cần tuân theo nguyên tắc lịch sử cụ thể xuất phát đồng thời từ chúng.",
+  "giai_thich": "Hai nguyên lý là liên hệ phổ biến và phát triển. Khi vận dụng chúng đều phải theo “nguyên tắc lịch sử cụ thể”. Muốn nói một nơi có phát triển hay không thì phải xem nơi đó ở đâu, vào thời kỳ nào.",
+  "sai": {
+   "A": "Đa dạng là một tính chất của phát triển, không phải một quan điểm đi kèm.",
+   "B": "Vận động và đa dạng đều không phải tên quan điểm phương pháp luận.",
+   "C": "Quan điểm toàn diện có thật, nhưng cụm đúng là lịch sử - cụ thể chứ không phải toàn diện - cụ thể."
+  },
+  "meo": "Phát triển hay toàn diện đều đi kèm LỊCH SỬ - CỤ THỂ."
+ },
+ "233-20": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115",
+  "bai": "c2-b6",
+  "trich": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển",
+  "giai_thich": "Mỗi quy luật trả lời một câu hỏi. Lượng – chất trả lời câu hỏi phát triển BẰNG CÁCH NÀO: tích lũy dần rồi nhảy vọt. Giáo trình ghi rõ “chỉ ra cách thức chung nhất”.",
+  "sai": {
+   "A": "Khuynh hướng là phần của quy luật phủ định của phủ định.",
+   "C": "Nguyên nhân là phần của quy luật mâu thuẫn.",
+   "D": "Nguồn gốc cũng là phần của quy luật mâu thuẫn."
+  },
+  "meo": "Lượng chất – CÁCH THỨC; Mâu thuẫn – NGUỒN GỐC; Phủ định – KHUYNH HƯỚNG."
+ },
+ "233-30": {
+  "chuong": 2,
+  "muc": "I.2.a",
+  "ten_muc": "Nguồn gốc của ý thức",
+  "trang": "78",
+  "bai": "c2-b2",
+  "trich": "ý thức chỉ là thuộc tính của vật chất; nhưng không phải của mọi dạng vật chất, mà là thuộc tính của một dạng vật chất sống có tổ chức cao nhất là bộ óc người",
+  "giai_thich": "Câu trích loại trừ luôn phương án sai: “không phải của mọi dạng vật chất”. Ý thức chỉ thuộc về “một dạng vật chất sống có tổ chức cao nhất là bộ óc người”.",
+  "sai": {
+   "B": "Sai ở “mọi dạng”: thuộc tính của mọi dạng vật chất là phản ánh, không phải ý thức.",
+   "C": "Thực vật, động vật có phản ánh sinh học, chưa có ý thức.",
+   "D": "Động vật có hệ thần kinh trung ương chỉ có tâm lý, mang tính bản năng."
+  },
+  "meo": "Phản ánh: mọi vật chất. Ý thức: CHỈ óc người."
+ },
+ "211a-05": {
+  "chuong": 2,
+  "muc": "I.1.b",
+  "ten_muc": "Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX và sự phá sản của các quan điểm duy vật siêu hình về vật chất",
+  "trang": "63",
+  "bai": "c2-b1",
+  "trich": "Những phát hiện vĩ đại đó chứng tỏ rằng, nguyên tử không phải là phần tử nhỏ nhất mà nó có thể bị phân chia, chuyển hoá.",
+  "giai_thich": "“Những phát hiện vĩ đại đó” gồm tia X (1895), hiện tượng phóng xạ, điện tử. Trước đó người ta tin nguyên tử là viên gạch nhỏ nhất, không bẻ được. Tia X và các phát hiện tiếp theo cho thấy nguyên tử còn có cấu trúc bên trong, “có thể bị phân chia, chuyển hoá”.",
+  "sai": {
+   "B": "Ngược lại: phát hiện này làm quan điểm duy vật siêu hình về vật chất phá sản.",
+   "C": "Một số nhà duy tâm có lợi dụng để nói vật chất biến mất, nhưng khoa học không hề chứng minh điều đó.",
+   "D": "Đây chính là quan niệm cũ bị bác bỏ: nguyên tử không bất biến, cũng không phải hạt nhỏ nhất."
+  },
+  "meo": "Tia X soi vào nguyên tử → nguyên tử chia được."
+ },
+ "211a-06": {
+  "chuong": 3,
+  "muc": "V.1",
+  "ten_muc": "Khái niệm con người và bản chất con người",
+  "trang": "225",
+  "bai": "c2-b2",
+  "trich": "Lao động là điều kiện kiên quyết, cần thiết và chủ yếu quyết định sự hình thành và phát triển của con người cả về phương diện sinh học lẫn phương diện xã hội.",
+  "giai_thich": "Đề gần như chép câu này, chỉ giấu chữ “Lao động”. Nhờ lao động mà tay khéo hơn, não phát triển, rồi cần nói chuyện với nhau nên có ngôn ngữ. Con người thành người là nhờ lao động.",
+  "sai": {
+   "A": "Suy nghĩ là kết quả hình thành trong quá trình lao động.",
+   "B": "Giao tiếp nảy sinh từ nhu cầu phối hợp khi lao động.",
+   "C": "Nhận thức cũng phát triển nhờ lao động, không phải điều kiện đầu tiên."
+  },
+  "meo": "Lao động tạo ra con người."
+ },
+ "211a-07": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "66",
+  "bai": "c2-b1",
+  "trich": "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác",
+  "giai_thich": "Ngay cuối định nghĩa có câu trả lời: “tồn tại không lệ thuộc vào cảm giác”. Bạn nhắm mắt lại thì cái bàn vẫn ở đó. Khách quan nghĩa là như vậy: có ta hay không, sự vật vẫn tồn tại.",
+  "sai": {
+   "A": "Ngược với định nghĩa, và là quan điểm của duy tâm chủ quan.",
+   "C": "Nếu chỉ ở trong tư duy thì không còn là khách quan nữa.",
+   "D": "Vấn đề cơ bản là một câu hỏi của triết học, không phải nơi vật chất tồn tại."
+  },
+  "meo": "Thực tại khách quan = có sẵn, không cần ta cảm thấy."
+ },
+ "211a-09": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "72",
+  "bai": "c2-b1",
+  "trich": "Hơn nữa, đứng im chỉ là sự biểu hiện của một trạng thái vận động - vận động trong thăng bằng, trong sự ổn định tương đối.",
+  "giai_thich": "Giáo trình nói đứng im chỉ là “một trạng thái vận động - vận động trong thăng bằng”. Ngôi nhà đứng yên so với mặt đất nhưng vẫn quay cùng Trái Đất. Vì vậy đứng im là trường hợp đặc biệt của vận động, không phải cái đối lập hẳn với nó.",
+  "sai": {
+   "B": "Không thể “tách rời hoàn toàn”: vật chất luôn vận động.",
+   "C": "Sai ở “không thay đổi”: trong đứng im vẫn có biến đổi, chỉ là chưa đổi về chất.",
+   "D": "Đứng im có ở mọi lĩnh vực, không riêng thế giới vô cơ."
+  },
+  "meo": "Vận động tuyệt đối, đứng im tương đối."
+ },
+ "211a-10": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "73",
+  "bai": "c2-b1",
+  "trich": "không gian là hình thức tồn tại của vật chất xét về mặt quảng tính, sự cùng tồn tại, trật tự, kết cấu và sự tác động lẫn nhau",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình gắn “quảng tính” với không gian, tức sự chiếm chỗ của sự vật, nhưng không viết rõ ra ba chiều. Cách hiểu phổ biến: một vật chiếm bao nhiêu chỗ thì đo bằng chiều dài, chiều rộng, chiều cao. Quảng là rộng.",
+  "sai": {
+   "A": "Biến đổi liên tục là nói về vận động.",
+   "C": "Khối lượng và lực hút là các đại lượng vật lý, không phải sự chiếm chỗ.",
+   "D": "Lẫn “thời gian” vào; thời gian được xét về mặt độ dài diễn biến, không phải quảng tính."
+  },
+  "meo": "Quảng tính = quãng chỗ vật chiếm = dài × rộng × cao."
+ },
+ "211a-14": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Điểm giới hạn mà tại đó, sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút.",
+  "giai_thich": "Chú ý chữ “tại đó”: nó chỉ một điểm. Giáo trình gọi “Điểm giới hạn” ấy là “điểm nút”. Nước ở 100 độ là điểm nút: thêm chút nữa là thành hơi.",
+  "sai": {
+   "A": "Bước nhảy là cả quá trình chuyển sang chất mới, bắt đầu từ điểm nút.",
+   "B": "Vận động là mọi sự thay đổi, quá rộng.",
+   "D": "Độ là cả một khoảng, trong đó chất CHƯA đổi."
+  },
+  "meo": "Độ = KHOẢNG; nút = ĐIỂM; nhảy = QUÁ TRÌNH."
+ },
+ "211a-15": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "69",
+  "bai": "c2-b1",
+  "trich": "Vận động, hiểu theo nghĩa chung nhất, - tức được hiểu là một phương thức tồn tại của vật chất, là một thuộc tính cố hữu của vật chất, - thì bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ",
+  "giai_thich": "Phần trả lời cho câu hỏi nằm ở cụm “bao gồm tất cả mọi sự thay đổi”. Hòn đá lăn là vận động, nước sôi là vận động, suy nghĩ của bạn đang đổi cũng là vận động.",
+  "sai": {
+   "A": "Trong định nghĩa, Ăngghen gọi vận động là “phương thức tồn tại của vật chất”. Cụm hình thức tồn tại thường dùng cho không gian, thời gian và không cho biết vận động là gì.",
+   "C": "Di chuyển vị trí chỉ là một dạng đơn giản nhất (vận động cơ học).",
+   "D": "Tác động qua lại gần với khái niệm liên hệ hơn."
+  },
+  "meo": "Vận động = MỌI sự thay đổi, từ đổi chỗ đến suy nghĩ."
+ },
  "211a-18": {
   "chuong": 2,
   "muc": "II.2.c",
@@ -29,6 +639,508 @@
    "D": "Đây chỉ là tên gọi khác của quy luật thống nhất và đấu tranh của các mặt đối lập. Hai phương án cùng nghĩa thì không thể cùng là đáp án duy nhất."
   },
   "meo": "Nôn nóng = thiếu lượng mà đòi nhảy; bảo thủ = đủ lượng mà không dám nhảy."
+ },
+ "211a-19": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "118",
+  "bai": "c2-b6",
+  "trich": "Bước nhảy toàn bộ làm cho tất cả các mặt, các bộ phận, các yếu tố... của sự vật, hiện tượng thay đổi. Bước nhảy cục bộ chỉ làm thay đổi một số mặt, một số yếu tố, một số bộ phận... của chúng.",
+  "giai_thich": "Nhìn chữ là hiểu: toàn bộ thì “tất cả các mặt, các bộ phận, các yếu tố” đều đổi. Câu thứ hai trong khung trích là bước nhảy cục bộ, chính là phương án bẫy.",
+  "sai": {
+   "A": "Đổi bản chất thì hiện tượng cũng đổi theo; giáo trình không chia kiểu này.",
+   "B": "Chỉ một số mặt thay đổi là bước nhảy cục bộ.",
+   "D": "Nội dung đổi mà hình thức không đổi không phải là toàn bộ."
+  },
+  "meo": "Toàn bộ = TẤT CẢ. Cục bộ = MỘT SỐ."
+ },
+ "211a-20": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "còn đấu tranh có tính tuyệt đối, nghĩa là đấu tranh phá vỡ sự ổn định tương đối của chúng dẫn đến sự chuyển hóa về chất của chúng",
+  "giai_thich": "Câu trích ghi thẳng: “đấu tranh có tính tuyệt đối”. Nó là tuyệt đối vì chính đấu tranh phá vỡ sự ổn định và làm sự vật biến đổi không ngừng. Chữ vĩnh viễn là cách nói thêm cho cùng ý.",
+  "sai": {
+   "A": "Tính tương đối là của sự thống nhất, không gộp vào đây được.",
+   "C": "Đấu tranh phá vỡ ổn định chứ không tạo ra ổn định.",
+   "D": "Đây là tính chất của sự thống nhất."
+  },
+  "meo": "Đấu tranh = tuyệt đối."
+ },
+ "211a-24": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "Mối liên hệ phổ biến có tính đa dạng, phong phú.",
+  "giai_thich": "Câu trích nêu tính chất thứ ba: “đa dạng, phong phú”. Hai tính chất kia giáo trình nói ngay trước đó: “tính khách quan của các mối liên hệ” (tr. 98) và “Tính phổ biến của các mối liên hệ” (tr. 99).",
+  "sai": {
+   "A": "Sai ở “trừu tượng”, lại thiếu tính đa dạng.",
+   "B": "Sai ở “chủ quan”: mối liên hệ có sẵn, không phụ thuộc ý muốn của ta.",
+   "D": "Thiếu tính khách quan, thay bằng “tính cụ thể”."
+  },
+  "meo": "Khách – Phổ – Đa."
+ },
+ "211a-28": {
+  "chuong": 2,
+  "muc": "II.1.b",
+  "ten_muc": "Khái niệm phép biện chứng duy vật",
+  "trang": "95",
+  "bai": "c2-b4",
+  "trich": "phép biện chứng chẳng qua chỉ là môn khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy",
+  "giai_thich": "Đáp án là hai chữ trong định nghĩa của Ăngghen: “quy luật phổ biến”. Phổ biến nghĩa là có ở cả ba lĩnh vực tự nhiên, xã hội và tư duy, rộng nhất trong các loại quy luật.",
+  "sai": {
+   "A": "Tư duy chỉ là một trong ba lĩnh vực được nêu.",
+   "C": "Quy luật chung chỉ tác động trong một số lĩnh vực, hẹp hơn quy luật phổ biến. Đây là bẫy vì hai chữ nghe giống nhau.",
+   "D": "Quy luật riêng là đối tượng của từng khoa học cụ thể như vật lý, sinh học."
+  },
+  "meo": "Riêng < chung < PHỔ BIẾN. Triết học lấy cái rộng nhất.",
+  "ghi_chu": "Đã sửa đáp án: bản chụp đề tích phương án C (quy luật chung) là sai."
+ },
+ "211a-34": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "102",
+  "bai": "c2-b4",
+  "trich": "Thứ ba, phải sớm phát hiện và ủng hộ đối tượng mới hợp quy luật, tạo điều kiện cho nó phát triển; chống lại quan điểm bảo thủ, trì trệ, định kiến.",
+  "truc_tiep": false,
+  "giai_thich": "Câu tục ngữ không có trong giáo trình; đây là câu vận dụng. Ý của nó: gốc còn thì lông lại mọc, cây lại nảy chồi, cái mới sẽ ra đời từ nền cũ. Đó là cách nhìn sự vật đang lớn lên, tức quan điểm phát triển.",
+  "sai": {
+   "B": "Toàn diện là xem xét nhiều mặt, câu tục ngữ chỉ nói về sự nảy nở.",
+   "C": "Thực tiễn là nói về hành động và kiểm nghiệm, không có trong câu này.",
+   "D": "Lịch sử - cụ thể là tùy nơi, tùy lúc; ví dụ hợp hơn là “Nhập gia tùy tục”."
+  },
+  "meo": "Mọc, nảy, lớn → PHÁT TRIỂN."
+ },
+ "211a-39": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Phát triển ở đây chỉ là sự tăng lên hoặc giảm đi về mặt lượng, chỉ là sự tuần hoàn, lặp đi, lặp lại mà không có sự thay đổi về chất",
+  "giai_thich": "“Ở đây” là theo quan điểm siêu hình, được nói ở câu liền trước (tr. 100). Cụm “tăng lên hoặc giảm đi về mặt lượng” khớp với đề. Người nghĩ siêu hình thấy quả trứng to dần lên, chứ không thấy trứng nở thành gà.",
+  "sai": {
+   "A": "Duy tâm khách quan nói về việc tinh thần có trước, không phải cách hiểu sự phát triển này.",
+   "B": "Duy tâm chủ quan nói về cảm giác có trước, cũng là chuyện khác.",
+   "C": "Biện chứng thì ngược lại: tích lũy về lượng sẽ dẫn đến thay đổi về chất."
+  },
+  "meo": "Chỉ tăng giảm về lượng = siêu hình."
+ },
+ "211a-40": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "66",
+  "bai": "c2-b1",
+  "trich": "dù tồn tại trong tự nhiên hay trong xã hội cũng đều là những đối tượng tồn tại khách quan, độc lập với ý thức con người, nghĩa là đều thuộc phạm trù vật chất, đều là các dạng cụ thể của vật chất",
+  "giai_thich": "Phản hạt nghe rất lạ, nhưng giáo trình nói ngay cả những hiện tượng “kỳ lạ” cũng thuộc phạm trù vật chất, miễn là “tồn tại khách quan, độc lập với ý thức con người”. Phản hạt đo được, có thật, nên là một dạng cụ thể của vật chất.",
+  "sai": {
+   "B": "Ngược với câu trích. Chữ “phản” chỉ nói về tính chất trái dấu, không có nghĩa là không phải vật chất.",
+   "C": "Phản hạt đã được quan sát bằng thí nghiệm, không phải tưởng tượng.",
+   "D": "Coi có hạt nhỏ nhất tạo ra mọi thứ là quay lại lối nghĩ của duy vật siêu hình."
+  },
+  "meo": "Có thật và độc lập với ý thức → là vật chất, dù lạ đến đâu."
+ },
+ "211b-02": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tồn tại của sự vật, hiện tượng mà trong đó, sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất",
+  "giai_thich": "Từ khóa là “khoảng giới hạn” và “chưa làm thay đổi”. Nước từ 0 đến 100 độ nóng lên dần nhưng vẫn là nước lỏng. Cả khoảng đó là độ.",
+  "sai": {
+   "A": "Điểm nút là một điểm ở hai đầu của khoảng, tại đó chất bắt đầu đổi.",
+   "C": "Chất là cái làm cho sự vật là nó, không phải một khoảng.",
+   "D": "Bước nhảy là lúc chất đã chuyển sang chất mới."
+  },
+  "meo": "CHƯA đổi chất → Độ. BẮT ĐẦU đổi → điểm nút."
+ },
+ "211b-04": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "Từ nội dung của nguyên lý về mối liên hệ phổ biến, phép biện chứng khái quát thành nguyên tắc toàn diện",
+  "giai_thich": "Mọi thứ đều liên hệ với nhau nên muốn hiểu một thứ phải xem xét nhiều mặt, đó là toàn diện. Giáo trình viết thẳng: từ nguyên lý này “khái quát thành nguyên tắc toàn diện”.",
+  "sai": {
+   "B": "Quan điểm thực tiễn rút ra từ lý luận nhận thức.",
+   "C": "Quan điểm phát triển rút ra từ nguyên lý về sự phát triển.",
+   "D": "Giáo trình cho nguyên tắc này dựa trên đồng thời cả hai nguyên lý; nếu chỉ chọn một thì toàn diện sát nhất."
+  },
+  "meo": "Liên hệ → toàn diện. Phát triển → phát triển."
+ },
+ "211b-06": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "70",
+  "bai": "c2-b1",
+  "trich": "Ăngghen đã chia vận động của vật chất thành năm hình thức cơ bản: cơ học, vật lý, hoá học, sinh học và xã hội.",
+  "giai_thich": "Thứ tự này đi từ đơn giản đến phức tạp: “cơ học, vật lý, hoá học, sinh học và xã hội”. Hình thức sau nảy sinh từ hình thức trước: có phản ứng hóa học mới có sự sống, có sự sống mới có xã hội.",
+  "sai": {
+   "A": "Đảo vị trí: cơ học phải đứng trước vật lý.",
+   "C": "Sai hai chỗ: vật lý trước cơ học, sinh học trước hóa học.",
+   "D": "Đảo sinh học lên trước hóa học; phải có hóa học rồi mới có sự sống."
+  },
+  "meo": "Cơ – Lý – Hóa – Sinh – Xã."
+ },
+ "211b-07": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "97",
+  "bai": "c2-b4",
+  "trich": "Mối liên hệ” là một phạm trù triết học dùng để chỉ các mối ràng buộc tương hỗ, quy định và ảnh hưởng lẫn nhau giữa các yếu tố, bộ phận trong một đối tượng hoặc giữa các đối tượng với nhau",
+  "giai_thich": "Đề chép định nghĩa, và giáo trình mở đầu bằng chính chữ “Mối liên hệ”. Câu này chỉ cần đọc kỹ để phân biệt các tên gần giống nhau.",
+  "sai": {
+   "A": "“Phổ biến nhất” không phải tên khái niệm được định nghĩa bằng câu này.",
+   "B": "Liên hệ là khái niệm khác: giáo trình phân biệt “Khái niệm liên hệ” (tr. 97) với mối liên hệ.",
+   "D": "Mối liên hệ phổ biến là mối liên hệ có ở mọi sự vật, rộng hơn định nghĩa này."
+  },
+  "meo": "Nghe “các mối ràng buộc tương hỗ” → MỐI liên hệ."
+ },
+ "211b-10": {
+  "chuong": 2,
+  "muc": "I.1.e",
+  "ten_muc": "Tính thống nhất vật chất của thế giới",
+  "trang": "75",
+  "bai": "c2-b1",
+  "trich": "Mọi bộ phận của thế giới có mối quan hệ vật chất thống nhất với nhau, biểu hiện ở chỗ chúng đều là những dạng cụ thể của vật chất, là sản phẩm của vật chất",
+  "giai_thich": "Đề hỏi mệnh đề SAI. Giáo trình nói mọi bộ phận của thế giới “đều là những dạng cụ thể của vật chất”. Cái bàn là vật thể, vậy nó là một dạng cụ thể của vật chất. Nói vật thể không phải là vật chất là cắt đứt quan hệ chung – riêng ấy.",
+  "sai": {
+   "B": "Mệnh đề đúng, trùng với câu trích.",
+   "C": "Mệnh đề đúng: ngoài vật thể còn có trường, ánh sáng, quan hệ sản xuất... cũng là vật chất.",
+   "D": "Mệnh đề đúng: vật chất nói chung chỉ tồn tại qua các dạng cụ thể."
+  },
+  "meo": "Vật thể LÀ vật chất, nhưng vật chất KHÔNG CHỈ là vật thể."
+ },
+ "211b-18": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "65",
+  "bai": "c2-b1",
+  "trich": "vật chất thuộc loại khái niệm rộng nhất, rộng đến cùng cực, cho nên không thể có một khái niệm nào rộng hơn nữa",
+  "giai_thich": "Lênin nói vật chất là “khái niệm rộng nhất, rộng đến cùng cực”. Khi ông gọi vật chất là một phạm trù triết học, ông muốn nhắc rằng đây là khái niệm khái quát nhất, không phải chất này hay chất kia mà vật lý, hóa học nghiên cứu.",
+  "sai": {
+   "A": "Dạng vật thể cụ thể là cái sờ thấy được; phạm trù thì không có sự tồn tại cảm tính.",
+   "C": "Thực tại khách quan là nội dung mà phạm trù này dùng để chỉ, không phải nghĩa của cụm phạm trù triết học.",
+   "D": "Nhầm khái niệm với thế giới thật; phạm trù là công cụ của tư duy, không phải bản thân thế giới."
+  },
+  "meo": "Phạm trù triết học = khái niệm rộng nhất."
+ },
+ "211b-24": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Các quy luật cơ bản của phép biện chứng duy vật",
+  "trang": "115",
+  "bai": "c2-b3",
+  "trich": "Việc nhận thức các quy luật khách quan, nhất là các quy luật phổ biến, có ý nghĩa thực tiễn to lớn, tạo điều kiện cho con người làm chủ tốt hơn tự nhiên và xã hội.",
+  "giai_thich": "Câu hỏi đảo lại câu này: điều kiện để “làm chủ tốt hơn tự nhiên và xã hội” là “nhận thức các quy luật khách quan, nhất là các quy luật phổ biến”. Người nông dân biết quy luật mùa vụ thì gieo trồng trúng, đó là làm chủ.",
+  "sai": {
+   "A": "Đây là chính sách kinh tế – xã hội cụ thể, không phải điều kiện triết học nêu.",
+   "C": "Thể chế dân chủ quan trọng nhưng không trả lời được cả vế tự nhiên.",
+   "D": "Bắt tự nhiên phục tùng ý muốn là duy ý chí, bất chấp quy luật."
+  },
+  "meo": "Muốn làm chủ thì phải HIỂU QUY LUẬT."
+ },
+ "211b-28": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "102",
+  "bai": "c2-b4",
+  "trich": "muốn nắm được bản chất của sự vật, hiện tượng cần xem xét sự hình thành, tồn tại và phát triển của nó vừa trong điều kiện, môi trường, hoàn cảnh vừa trong quá trình lịch sử, vừa ở từng giai đoạn cụ thể của quá trình đó",
+  "truc_tiep": false,
+  "giai_thich": "Câu tục ngữ không có trong giáo trình; đây là câu vận dụng. “Nhập gia tùy tục” nghĩa là vào nhà nào theo nếp nhà đó, tức là hành động phải tùy hoàn cảnh, đúng ý “trong điều kiện, môi trường, hoàn cảnh”.",
+  "sai": {
+   "A": "Thực tiễn nói về hoạt động cải tạo và kiểm nghiệm, không phải tùy hoàn cảnh.",
+   "B": "Toàn diện là xem xét nhiều mặt, câu này không nói đến.",
+   "D": "Phát triển là nói về cái mới ra đời, như “Còn da lông mọc, còn chồi nảy cây”."
+  },
+  "meo": "“Tùy” → tùy nơi, tùy lúc → LỊCH SỬ - CỤ THỂ."
+ },
+ "211b-34": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn giữa các mặt đối lập trong sự vật, hiện tượng là nguyên nhân, giải quyết mâu thuẫn đó là động lực của sự vận động, phát triển",
+  "giai_thich": "Giáo trình: mâu thuẫn “là nguyên nhân”, giải quyết mâu thuẫn “là động lực”. Nguyên nhân sinh ra vận động cũng chính là nguồn gốc của nó.",
+  "sai": {
+   "A": "Cách thức là phần của quy luật lượng – chất.",
+   "C": "Khuynh hướng là phần của quy luật phủ định của phủ định.",
+   "D": "Giáo trình không dùng chữ quy trình cho quy luật nào."
+  },
+  "meo": "Mâu thuẫn = NGUỒN GỐC, ĐỘNG LỰC."
+ },
+ "211b-35": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "69",
+  "bai": "c2-b1",
+  "trich": "Vận động, hiểu theo nghĩa chung nhất, - tức được hiểu là một phương thức tồn tại của vật chất, là một thuộc tính cố hữu của vật chất, - thì bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình trích định nghĩa này, còn tên tác phẩm không nằm trong phần chính văn. Theo xuất xứ phổ biến, câu này ở “Biện chứng của tự nhiên”. Suy luận theo nội dung cũng hợp: vận động ở đây kể từ việc đổi chỗ của vật, tức nói về giới tự nhiên.",
+  "sai": {
+   "A": "Tuyên ngôn của Đảng Cộng sản bàn về giai cấp và cách mạng.",
+   "B": "Bút ký triết học là của Lênin, không phải Ăngghen.",
+   "D": "Dễ nhầm vì cũng của Ăngghen, nhưng hay gắn với định nghĩa phép biện chứng và với câu nói về tính vật chất của thế giới."
+  },
+  "meo": "Vận động trong TỰ NHIÊN → Biện chứng của TỰ NHIÊN."
+ },
+ "211b-38": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "116",
+  "bai": "c2-b5",
+  "trich": "Song trong quan hệ giữa những con người cụ thể với nhau thì những thuộc tính của con người về nhân dạng, về dấu vân tay,... lại trở thành thuộc tính cơ bản.",
+  "giai_thich": "Giáo trình có đúng ví dụ này: giữa những con người cụ thể với nhau, vân tay và nhân dạng “trở thành thuộc tính cơ bản”. Lý do: khi so người với con vật, vân tay không quan trọng; nhưng khi phân biệt bạn với người khác thì chính vân tay là dấu hiệu quyết định.",
+  "sai": {
+   "A": "Bên trong hay bên ngoài không phải cách phân loại được nói ở đây.",
+   "B": "Chỉ đúng khi so con người với động vật, không đúng khi so người với người.",
+   "C": "Vân tay nhìn thấy ở ngoài nên dễ chọn nhầm, nhưng đề hỏi vai trò chứ không hỏi vị trí."
+  },
+  "meo": "Đổi mối quan hệ → đổi thuộc tính CƠ BẢN. Căn cước công dân dùng vân tay là vì vậy."
+ },
+ "211b-39": {
+  "chuong": 2,
+  "muc": "I.1.e",
+  "ten_muc": "Tính thống nhất vật chất của thế giới",
+  "trang": "76–77",
+  "bai": "c2-b1",
+  "trich": "Tính thống nhất thực sự của thế giới là tính vật chất của nó, và tính vật chất này được chứng minh không phải bằng vài ba lời lẽ khéo léo của kẻ làm trò ảo thuật, mà bằng sự phát triển lâu dài và khó khăn của triết học và khoa học tự nhiên",
+  "giai_thich": "Đề hỏi đúng vế cuối: “sự phát triển lâu dài và khó khăn của triết học và khoa học tự nhiên”. Ý Ăngghen là không thể chứng minh bằng vài câu nói hay, phải có cả quá trình dài tìm tòi của nhiều thế hệ.",
+  "sai": {
+   "A": "Chỉ nêu khoa học tự nhiên, thiếu triết học, lại chỉ nói thời hiện đại.",
+   "C": "Nghe hợp lý nhưng không phải lời Ăngghen và thiếu ý “lâu dài và khó khăn”.",
+   "D": "Triết học kinh nghiệm phê phán là trào lưu bị Lênin phê phán."
+  },
+  "meo": "Lâu dài + khó khăn + cả triết học lẫn khoa học tự nhiên."
+ },
+ "211c-01": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "quy luật phủ định của phủ định chỉ ra khuynh hướng (đi lên), hình thức (xoáy ốc), kết quả (sự vật, hiện tượng mới ra đời từ sự vật, hiện tượng cũ) của sự phát triển của chúng",
+  "giai_thich": "Ngay đầu câu giáo trình viết quy luật này “chỉ ra khuynh hướng (đi lên)”. Ba quy luật chia ba việc, quy luật này lo việc phát triển đi về đâu.",
+  "sai": {
+   "A": "Cách thức là của quy luật lượng – chất.",
+   "B": "Giáo trình không gắn chữ trình độ với quy luật nào trong ba quy luật.",
+   "C": "Nguồn gốc là của quy luật mâu thuẫn."
+  },
+  "meo": "Phủ định của phủ định = đi về đâu = KHUYNH HƯỚNG."
+ },
+ "211c-04": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "119",
+  "bai": "c2-b6",
+  "trich": "tư tưởng bảo thủ thường biểu hiện ở chỗ không dám thực hiện bước nhảy, coi sự phát triển chỉ là những thay đổi về lượng",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình mô tả đúng hành vi “không dám thực hiện bước nhảy” và gọi là “tư tưởng bảo thủ”. Chữ hữu khuynh không có trong đoạn này; đó là cách gọi quen thuộc cho thái độ bảo thủ, chậm trễ khi thời cơ đã chín.",
+  "sai": {
+   "A": "Tả khuynh thì ngược lại: nôn nóng, chưa đủ lượng đã đòi nhảy.",
+   "B": "Một hành vi không thể vừa quá vội vừa quá chậm.",
+   "C": "Không dám nhảy khi đã đủ điều kiện chắc chắn là một lệch lạc."
+  },
+  "meo": "TẢ = vội, nhảy non. HỮU = chậm, không dám nhảy."
+ },
+ "211c-07": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "mỗi sự vật, hiện tượng là một thể thống nhất giữa hai mặt chất và lượng, chúng tác động biện chứng lẫn nhau",
+  "giai_thich": "Đề hỏi ý SAI. Giáo trình nói chất và lượng là “một thể thống nhất”. Nói chúng tách rời, biệt lập là trái hẳn. Một cốc nước luôn vừa là nước (chất) vừa có bao nhiêu mililít (lượng).",
+  "sai": {
+   "A": "Ý đúng, trùng với câu trích.",
+   "B": "Ý đúng: “Sự phân biệt giữa chất và lượng chỉ có ý nghĩa tương đối” (tr. 117).",
+   "C": "Ý đúng: cả chất và lượng đều là tính quy định khách quan vốn có của sự vật."
+  },
+  "meo": "Hỏi câu sai → tìm chữ “tách rời, biệt lập”."
+ },
+ "211c-09": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "67",
+  "bai": "c2-b1",
+  "trich": "Đó cũng là câu trả lời theo lập trường nhất nguyên duy vật của V.I.Lênin đối với mặt thứ nhất vấn đề cơ bản của triết học.",
+  "giai_thich": "Đề chỉ trích nửa đầu định nghĩa: vật chất là thực tại khách quan, đem lại cảm giác cho con người. Nửa này cho biết vật chất có trước, cảm giác có sau, tức trả lời câu hỏi “cái nào có trước”, là mặt thứ nhất. Lênin trả lời theo “lập trường nhất nguyên duy vật”, và ở trang 68 giáo trình gọi rõ là lập trường của chủ nghĩa duy vật biện chứng.",
+  "sai": {
+   "A": "Sai cả hai: không phải mặt thứ hai, cũng không phải duy vật cổ đại.",
+   "C": "Đúng mặt thứ nhất nhưng sai lập trường; Lênin không theo duy vật cổ đại.",
+   "D": "Đúng lập trường nhưng sai mặt. Mặt thứ hai nằm ở vế “chép lại, chụp lại, phản ánh”."
+  },
+  "meo": "“Đem lại cảm giác” → mặt 1. “Chép lại, chụp lại, phản ánh” → mặt 2."
+ },
+ "211c-10": {
+  "chuong": 1,
+  "muc": "II.3",
+  "ten_muc": "Vai trò của triết học Mác - Lênin trong đời sống xã hội và trong sự nghiệp đổi mới ở Việt Nam hiện nay",
+  "trang": "56",
+  "bai": "c2-b4",
+  "trich": "thiếu sự hiểu biết tình hình thực tế sinh động diễn ra ở từng địa điểm và thời gian nhất định - thì việc vận dụng những nguyên lý chung không những không mang lại hiệu quả mà trong nhiều trường hợp còn có thể dẫn đến những sai lầm nghiên trọng",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không có nguyên câu điền khuyết này, nhưng có ý gần nhất: vận dụng nguyên lý chung mà không hiểu “tình hình thực tế sinh động” ở từng nơi, từng lúc thì không hiệu quả, còn dễ sai. Vì vậy phải vận dụng cụ thể cho từng việc, không bê nguyên công thức.",
+  "sai": {
+   "A": "Càng khái quát, trừu tượng thì càng xa thực tế, trái với ý trên.",
+   "B": "Quy luật mâu thuẫn quan trọng nhưng không thay được việc xem xét từng hoàn cảnh.",
+   "D": "Chữ “thích hợp” nghe hay, nhưng “tổng hòa trên nhiều quan điểm” dễ thành chắp vá kiểu chiết trung."
+  },
+  "meo": "Nguyên lý thì CHUNG, vận dụng thì CỤ THỂ.",
+  "ghi_chu": "Nên đối chiếu: chưa tìm được câu gốc của đề; đáp án chọn theo quan điểm lịch sử - cụ thể."
+ },
+ "203-01": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "dễ rơi vào thuật nguỵ biện (đánh tráo các mối liên hệ cơ bản thành không cơ bản hoặc ngược lại) và chủ nghĩa chiết trung (lắp ghép vô nguyên tắc các mối liên hệ trái ngược nhau vào một mối liên hệ phổ biến",
+  "giai_thich": "Giáo trình gọi tên đúng hai thứ này: “thuật nguỵ biện” và “chủ nghĩa chiết trung”. Cả hai đều có vẻ xét nhiều mặt nhưng xét sai: một bên đánh tráo chính với phụ, một bên chắp vá bừa.",
+  "sai": {
+   "A": "Không được chống “phương pháp biện chứng”, vì đó là phương pháp của ta.",
+   "C": "Giáo trình không nhắc đến hai trào lưu này ở nguyên lý mối liên hệ phổ biến.",
+   "D": "Đây không phải những thứ quan điểm toàn diện trực tiếp đối lập."
+  },
+  "meo": "Toàn diện chống 3 thứ: phiến diện, NGỤY BIỆN, CHIẾT TRUNG."
+ },
+ "203-03": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "74",
+  "bai": "c2-b1",
+  "trich": "Quan niệm đó đòi hỏi phải quán triệt nguyên tắc phương pháp luận về tính lịch sử - cụ thể trong nhận thức và hoạt động thực tiễn.",
+  "giai_thich": "“Quan niệm đó” là quan niệm về không gian và thời gian. Mọi sự vật đều ở một nơi nào đó, vào một lúc nào đó. Muốn hiểu đúng thì phải hỏi ở đâu, khi nào, và đó chính là “tính lịch sử - cụ thể”.",
+  "sai": {
+   "A": "Thống nhất lý luận và thực tiễn rút ra từ lý luận nhận thức, phần vai trò của thực tiễn.",
+   "B": "Khách quan, toàn diện gắn với tính thứ nhất của vật chất và mối liên hệ phổ biến.",
+   "D": "Phát triển rút ra từ nguyên lý về sự phát triển."
+  },
+  "meo": "Không gian → cụ thể (ở đâu). Thời gian → lịch sử (khi nào)."
+ },
+ "203-05": {
+  "chuong": 1,
+  "muc": "I.1.d",
+  "ten_muc": "Triết học - hạt nhân lý luận của thế giới quan",
+  "trang": "15",
+  "bai": "c2-b1",
+  "trich": "thế giới quan này đòi hỏi thế giới phải được xem xét trong dựa trên những nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển",
+  "giai_thich": "Câu trích nêu đúng hai nguyên lý. Nhìn thế giới theo cách duy vật biện chứng là luôn hỏi hai câu: cái này liên hệ với cái gì, và nó đang thay đổi ra sao.",
+  "sai": {
+   "A": "Thành tựu khoa học thế kỷ XIX là một tiền đề ra đời, không phải cách xem xét thế giới.",
+   "B": "Quy luật mâu thuẫn chỉ là một trong ba quy luật, chưa phải hai nguyên lý bao quát.",
+   "C": "Mác đã bỏ phần “thần bí, tư biện” của Hêghen nên không thể dựa vào đó."
+  },
+  "meo": "Hai nguyên lý: LIÊN HỆ và PHÁT TRIỂN."
+ },
+ "203-10": {
+  "chuong": 2,
+  "muc": "I.1.b",
+  "ten_muc": "Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX và sự phá sản của các quan điểm duy vật siêu hình về vật chất",
+  "trang": "64",
+  "bai": "c2-b1",
+  "trich": "sẽ chiến thắng tất cả mọi thứ khủng hoảng, nhưng với điều kiện tất yếu là chủ nghĩa duy vật biện chứng phải thay thế chủ nghĩa duy vật siêu hình",
+  "giai_thich": "Khủng hoảng vật lý xảy ra vì các nhà khoa học còn nghĩ theo lối siêu hình, tưởng nguyên tử vỡ thì vật chất biến mất. Muốn thoát ra, theo Lênin, phải thay cách nghĩ cũ bằng “chủ nghĩa duy vật biện chứng”.",
+  "sai": {
+   "B": "Duy tâm khách quan không phải lối thoát mà là chỗ các nhà khoa học bị trượt ngã.",
+   "C": "Duy vật chất phác là thời cổ đại, còn lạc hậu hơn duy vật siêu hình.",
+   "D": "Duy tâm chủ quan cũng là sai lầm cần chống."
+  },
+  "meo": "Siêu hình hỏng → biện chứng thay. Vẫn giữ DUY VẬT."
+ },
+ "203-11": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "116",
+  "bai": "c2-b6",
+  "trich": "Chất của sự vật không những được quy định bởi chất của những yếu tố tạo thành mà còn bởi phương thức liên kết giữa các yếu tố tạo thành, nghĩa là bởi kết cấu của sự vật.",
+  "giai_thich": "Đề hỏi câu SAI. Giáo trình nói chất do hai thứ quy định: “chất của những yếu tố tạo thành” và “phương thức liên kết”. Phương án sai đổi phương thức thành quá trình. Kim cương và than chì cùng là cácbon, khác nhau ở cách sắp xếp chứ không phải ở quá trình.",
+  "sai": {
+   "A": "Ý đúng: giáo trình ghi “bởi kết cấu của sự vật”.",
+   "B": "Ý đúng: “chất của những yếu tố tạo thành”.",
+   "C": "Ý đúng: “phương thức liên kết giữa các yếu tố tạo thành”."
+  },
+  "meo": "PHƯƠNG THỨC liên kết, không phải QUÁ TRÌNH liên kết."
+ },
+ "203-21": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "121",
+  "bai": "c2-b7",
+  "trich": "Mâu thuẫn cơ bản tác động trong suốt quá trình tồn tại của sự vật, hiện tượng; nó quy định bản chất, sự phát triển của chúng từ khi hình thành đến lúc tiêu vong.",
+  "giai_thich": "Đề chép nguyên văn. Hai dấu hiệu: “trong suốt quá trình tồn tại” và “quy định bản chất”. Có mặt từ đầu đến cuối thì là cơ bản.",
+  "sai": {
+   "A": "Mâu thuẫn chủ yếu chỉ nổi lên “ở mỗi giai đoạn phát triển”, không phải suốt quá trình.",
+   "B": "Đối kháng là xét lợi ích giai cấp, không xét độ dài tồn tại.",
+   "C": "Không cơ bản chỉ liên quan một phương diện và bị mâu thuẫn cơ bản chi phối."
+  },
+  "meo": "SUỐT ĐỜI → cơ bản. TỪNG GIAI ĐOẠN → chủ yếu."
+ },
+ "203-27": {
+  "chuong": 2,
+  "muc": "I.1.e",
+  "ten_muc": "Tính thống nhất vật chất của thế giới",
+  "trang": "74",
+  "bai": "c2-b1",
+  "trich": "Theo nghĩa chung nhất, tồn tại là phạm trù dùng để chỉ tính có thực của thế giới xung quanh con người.",
+  "giai_thich": "Câu hỏi về định nghĩa, đáp án chép nguyên cụm “tính có thực của thế giới xung quanh con người”. Nói gọn: tồn tại là có thật.",
+  "sai": {
+   "A": "Xuất hiện mới chỉ là lúc bắt đầu, còn tồn tại là có thật nói chung.",
+   "B": "Tất yếu khách quan nói về tính bắt buộc phải xảy ra, là chuyện khác.",
+   "D": "Đây là danh sách các khái niệm liên quan, không phải nghĩa của tồn tại."
+  },
+  "meo": "Tồn tại = CÓ THỰC."
+ },
+ "203-42": {
+  "chuong": 1,
+  "muc": "I.3.a",
+  "ten_muc": "Khái niệm biện chứng và siêu hình trong lịch sử",
+  "trang": "23",
+  "bai": "c2-b4",
+  "trich": "phương pháp tư duy biện chứng trở thành công cụ hữu hiệu giúp con người nhận thức và cải tạo thế giới và là phương pháp luận tối ưu của mọi khoa học",
+  "giai_thich": "Giáo trình ghi nguyên cụm “phương pháp luận tối ưu của mọi khoa học”. Chữ “mọi” là chìa khóa: bao gồm cả khoa học tự nhiên lẫn khoa học xã hội.",
+  "sai": {
+   "A": "Đây là công cụ nhận thức thế giới, không phục vụ cho triết học duy tâm, tư biện.",
+   "B": "Đúng một phần, thiếu khoa học xã hội.",
+   "C": "Đúng một phần, thiếu khoa học tự nhiên."
+  },
+  "meo": "Biện chứng dùng cho MỌI khoa học."
+ },
+ "203-47": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn",
+  "giai_thich": "Câu trích định nghĩa phát triển là vận động “từ thấp đến cao”, tức vận động theo hướng đi lên. Cứ nhớ: phát triển nằm trong vận động, và chỉ lấy phần đi lên.",
+  "sai": {
+   "A": "Không đồng nhất. Vận động gồm cả đi xuống, đi ngang.",
+   "C": "Tăng trưởng chỉ là tăng về lượng nên hẹp hơn phát triển, không phải rộng hơn.",
+   "D": "Ngược lại: vận động rộng hơn phát triển."
+  },
+  "meo": "Tăng trưởng < phát triển < vận động."
  },
  "203-50": {
   "chuong": 1,
@@ -45,6 +1157,570 @@
   },
   "meo": "Siêu hình: thấy CÂY không thấy RỪNG."
  },
+ "img-02": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "66",
+  "bai": "c2-b1",
+  "trich": "Thứ nhất, vật chất là thực tại khách quan - cái tồn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức.",
+  "giai_thich": "Khủng hoảng xảy ra vì người ta đồng nhất vật chất với nguyên tử, nên khi nguyên tử vỡ thì tưởng vật chất tiêu tan. Lênin không định nghĩa bằng một hạt nào cả, mà bằng dấu hiệu “không lệ thuộc vào ý thức”. Dù tìm thấy hạt mới nào, hễ có thật ngoài ý thức thì vẫn là vật chất.",
+  "sai": {
+   "A": "Lênin tránh đúng cách này: gắn vật chất với một dạng cụ thể thì sẽ lại khủng hoảng khi có phát hiện mới.",
+   "C": "Chủ nghĩa duy vật biện chứng coi không gian, thời gian là vô tận, không phải hữu hạn.",
+   "D": "Coi hai thực thể “song song tồn tại” là nhị nguyên luận."
+  },
+  "meo": "Lênin định nghĩa bằng TÍNH KHÁCH QUAN, không bằng hạt."
+ },
+ "img-03": {
+  "chuong": 2,
+  "muc": "I.3.b",
+  "ten_muc": "Quan điểm của chủ nghĩa duy vật biện chứng",
+  "trang": "90",
+  "bai": "c2-b3",
+  "trich": "vật chất và ý thức có mối quan hệ biện chứng, trong đó vật chất quyết định ý thức, còn ý thức tác động tích cực trở lại vật chất",
+  "giai_thich": "Quan hệ này có hai chiều. Chiều đi: “vật chất quyết định ý thức”. Chiều về: “ý thức tác động tích cực trở lại vật chất”. Đói thì nghĩ đến cơm (vật chất quyết định); nghĩ ra cách trồng lúa tốt hơn thì có nhiều cơm hơn (ý thức tác động lại).",
+  "sai": {
+   "B": "Sai ở “thụ động”, “máy móc”: đó là cách hiểu của duy vật siêu hình.",
+   "C": "Ý thức không phải một dạng vật chất, và nguồn gốc của nó còn có mặt xã hội.",
+   "D": "Tồn tại độc lập, không liên hệ là quan điểm nhị nguyên."
+  },
+  "meo": "Đi: quyết định. Về: tác động trở lại."
+ },
+ "img-04": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "99",
+  "bai": "c2-b4",
+  "trich": "Mối liên hệ qua lại, quy định, chuyển hóa lẫn nhau không những diễn ra ở mọi sự vật, hiện tượng tự nhiên, xã hội, tư duy, mà còn diễn ra giữa các mặt, các yếu tố, các quá trình của mỗi sự vật, hiện tượng.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ này; đây là câu vận dụng. Một lỗi nhỏ kéo sập cả hệ thống vì các bộ phận gắn với nhau, hỏng chỗ này ảnh hưởng chỗ kia. Giáo trình nói liên hệ diễn ra cả “giữa các mặt, các yếu tố, các quá trình của mỗi sự vật”.",
+  "sai": {
+   "A": "Phát triển là đi lên, còn đây là sụp đổ.",
+   "B": "Phủ định của phủ định nói về chu kỳ cái mới thay cái cũ qua nhiều lần.",
+   "C": "Không có hai mặt đối lập nào được nêu trong tình huống."
+  },
+  "meo": "Một chỗ hỏng, cả hệ sập → LIÊN HỆ."
+ },
+ "img-05": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "118–119",
+  "bai": "c2-b6",
+  "trich": "những sự thay đổi dần dần về lượng vượt quá giới hạn của độ sẽ dẫn đến sự thay đổi căn bản về chất của nó thông qua bước nhảy",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ này; đây là câu vận dụng. Đề đã chú thích sẵn: nhiệt độ là lượng, rắn hay lỏng là chất. Nhiệt tăng dần, tới điểm nóng chảy thì đổi thể, đúng là “thay đổi dần dần về lượng” dẫn đến “thay đổi căn bản về chất”.",
+  "sai": {
+   "A": "Không có hai mặt đối lập nào được nêu.",
+   "C": "Không có chuyện cái mới phủ định cái cũ rồi lặp lại ở trình độ cao hơn.",
+   "D": "Đây là định luật vật lý, không phải quy luật của phép biện chứng duy vật."
+  },
+  "meo": "Nung nóng, đun sôi, đóng băng → LƯỢNG – CHẤT."
+ },
+ "img-06": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "sự thống nhất và đấu tranh giữa các mặt đối lập này là nguyên nhân, động lực bên trong của sự vận động và phát triển, làm cho cái cũ mất đi và cái mới ra đời",
+  "giai_thich": "Giáo trình gọi sự thống nhất và đấu tranh của các mặt đối lập là “nguyên nhân, động lực bên trong”. Chữ “bên trong” quan trọng: sự vật tự vận động, không cần ai đẩy từ ngoài.",
+  "sai": {
+   "A": "Lực lượng siêu nhiên là cách giải thích của duy tâm, tôn giáo.",
+   "B": "Phát triển là khách quan, không phụ thuộc ý muốn con người.",
+   "D": "Xóa bỏ hoàn toàn cái cũ là phủ định sạch trơn kiểu siêu hình, không tạo ra phát triển."
+  },
+  "meo": "Nguồn gốc ở BÊN TRONG, là MÂU THUẪN."
+ },
+ "img-07": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "124",
+  "bai": "c2-b8",
+  "trich": "Như vậy, sự phát triển dường như lặp lại, nhưng trên cơ sở mới cao hơn là đặc điểm quan trọng nhất của quy luật phủ định của phủ định.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ này; đây là câu vận dụng. Từ khóa trong đề là “kế thừa” và “ở trình độ cao hơn”, khớp với “trên cơ sở mới cao hơn”. Nhiều thế hệ nối tiếp nhau, mỗi lần lên một bậc, là hình ảnh đường xoáy ốc.",
+  "sai": {
+   "A": "Quy luật này nói về sản xuất và quan hệ giữa người với người, không nói về con chip.",
+   "B": "Lượng – chất nhấn vào tích lũy rồi nhảy vọt, còn đề nhấn vào kế thừa.",
+   "D": "Quy luật giá trị thuộc kinh tế chính trị, không phải quy luật của phép biện chứng."
+  },
+  "meo": "KẾ THỪA + CAO HƠN → phủ định của phủ định."
+ },
+ "img-08": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Cái riêng và cái chung",
+  "trang": "104",
+  "bai": "c2-b5",
+  "trich": "Cái chung và cái đơn nhất đều chỉ tồn tại trong cái riêng, như là các mặt của cái riêng.",
+  "giai_thich": "Giáo trình viết cái chung “chỉ tồn tại trong cái riêng”. Không ai gặp “con chó nói chung” ngoài đường, chỉ gặp con Vàng, con Mực. Cái chung nằm trong từng con cụ thể.",
+  "sai": {
+   "A": "Đây là quan điểm của phái duy thực, giáo trình bác bỏ.",
+   "B": "Sai ở chỗ không liên hệ: cái riêng nào cũng chứa cái chung.",
+   "C": "Giáo trình cũng có ý “cái chung chỉ là bộ phận” (tr. 105), nên câu này không sai. Đề hỏi luận điểm thể hiện đúng nhất, và câu về cách tồn tại của cái chung nói được quan hệ cốt lõi hơn."
+  },
+  "meo": "Cái chung phải Ở NHỜ trong cái riêng."
+ },
+ "img-14": {
+  "chuong": 2,
+  "muc": "III.2",
+  "ten_muc": "Nguồn gốc, bản chất của nhận thức",
+  "trang": "129",
+  "bai": "c2-b9",
+  "trich": "hoạt động thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn để kiểm tra chân lý",
+  "giai_thich": "Giáo trình liệt kê đủ bốn vai trò: “cơ sở, động lực, mục đích của nhận thức” và “tiêu chuẩn để kiểm tra chân lý”. Chỉ một phương án có đủ bốn chữ này.",
+  "sai": {
+   "A": "Sai ở “duy nhất”: nhận thức còn hướng tới nhiều đối tượng khác của thế giới khách quan.",
+   "C": "Đảo ngược: thực tiễn quyết định nhận thức, không phải nhận thức lý luận quyết định thực tiễn.",
+   "D": "Sai ở “chỉ”: kiểm tra mới là một trong bốn vai trò."
+  },
+  "meo": "Cơ – Động – Mục – Tiêu: cơ sở, động lực, mục đích, tiêu chuẩn."
+ },
+ "img-18": {
+  "chuong": 2,
+  "muc": "I.2.b",
+  "ten_muc": "Bản chất của ý thức",
+  "trang": "82",
+  "bai": "c2-b2",
+  "trich": "Ý thức là hình ảnh chủ quan của thế giới khách quan",
+  "giai_thich": "Chia câu của Mác làm hai. “Vật chất được đem chuyển vào trong đầu óc” cho thấy nội dung lấy từ thế giới bên ngoài. “Được cải biến đi ở trong đó” cho thấy mỗi người xử lý theo cách của mình. Ghép lại chính là “hình ảnh chủ quan của thế giới khách quan”.",
+  "sai": {
+   "A": "Chuyển vào đầu là nói hình ảnh, không phải nhét vật thật vào nên không có cấu tạo vật lý như vật chất.",
+   "B": "Coi ý thức là năng lượng do não sinh ra gần với lối nghĩ duy vật tầm thường.",
+   "D": "Đồng nhất vật chất với ý thức là sai: một bên là bản gốc, một bên là hình ảnh."
+  },
+  "meo": "Nguyên liệu từ ngoài (khách quan) + chế biến trong đầu (chủ quan)."
+ },
+ "img-20": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "100",
+  "bai": "c2-b4",
+  "trich": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn",
+  "giai_thich": "Có ba dấu hiệu: “từ thấp đến cao”, “đến hoàn thiện hơn” và “từ chất cũ đến chất mới”. Phương án đúng gói đủ: tiến lên, từ thấp đến cao, có cái mới.",
+  "sai": {
+   "B": "Phát triển không thẳng tắp mà theo đường xoáy ốc, có lúc quanh co.",
+   "C": "Sai ở “lặp lại đơn thuần”: chỉ dường như lặp lại, thực ra trên cơ sở cao hơn và có chất mới.",
+   "D": "Thay đổi vị trí chỉ là vận động cơ học."
+  },
+  "meo": "Phát triển = ĐI LÊN + có CÁI MỚI."
+ },
+ "img-22": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Nguyên nhân và kết quả",
+  "trang": "107",
+  "bai": "c2-b5",
+  "trich": "Trong quá trình vận động, phát triển, nguyên nhân và kết quả có thể đổi chỗ, chuyển hóa cho nhau.",
+  "giai_thich": "Nhân quả không phải mũi tên một chiều. Giáo trình nói hai bên “có thể đổi chỗ, chuyển hóa cho nhau”. Ví dụ chăm học thì điểm cao, điểm cao lại làm bạn có hứng học hơn: kết quả quay lại tác động đến nguyên nhân.",
+  "sai": {
+   "A": "Sai ở “chỉ có thể ... duy nhất”: một nguyên nhân có thể gây ra nhiều kết quả khi hoàn cảnh khác nhau.",
+   "B": "Trái với giáo trình: “một kết quả có thể do nhiều nguyên nhân sinh ra” (tr. 107).",
+   "C": "Ý này giáo trình cũng có: “xét về mặt thời gian, nguyên nhân có trước kết quả” (tr. 107). Nhưng nó mới nói một chiều, chưa nêu được chiều tác động ngược lại nên đề coi là chưa đủ."
+  },
+  "meo": "Nhân ⇄ quả: sinh ra và tác động ngược."
+ },
+ "img-23": {
+  "chuong": 2,
+  "muc": "III.3",
+  "ten_muc": "Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "trang": "133",
+  "bai": "c2-b9",
+  "trich": "Dựa vào thực tiễn, người ta có thể chứng minh, kiểm nghiệm chân lý. Bởi lẽ, chỉ có thực tiễn mới có thể vật chất hoá được tri thức, hiện thực hoá được tư tưởng",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu tình huống này; đây là câu vận dụng. Sinh viên đã có lý thuyết rồi mới đem ra làm. Sản phẩm chạy được thì lý thuyết đúng, không chạy thì phải xem lại. Đó là “kiểm nghiệm chân lý” bằng thực tiễn.",
+  "sai": {
+   "A": "Cơ sở, động lực là chiều ngược lại: thực tiễn đặt ra vấn đề rồi mới sinh ra lý thuyết.",
+   "C": "Nguồn gốc tri thức cũng là chiều từ thực tiễn đến lý thuyết, không phải việc đem lý thuyết ra làm.",
+   "D": "Nhận thức cảm tính không phải điều tình huống nói tới và cũng không đóng vai trò quyết định."
+  },
+  "meo": "Lý thuyết → làm thử → đúng/sai: TIÊU CHUẨN kiểm tra.",
+  "ghi_chu": "Nên đối chiếu: tình huống cũng có thể hiểu là thực tiễn làm mục đích của nhận thức, nhưng ý đó không có trong các phương án."
+ },
+ "img-26": {
+  "chuong": 2,
+  "muc": "I.1.d",
+  "ten_muc": "Các hình thức tồn tại của vật chất",
+  "trang": "70",
+  "bai": "c2-b1",
+  "trich": "Ăngghen đã chia vận động của vật chất thành năm hình thức cơ bản: cơ học, vật lý, hoá học, sinh học và xã hội.",
+  "giai_thich": "Giáo trình liệt kê năm hình thức từ thấp đến cao, và xã hội đứng cuối cùng. Nguyên tắc là “hình thức vận động cao nảy sinh trên cơ sở của những hình thức vận động thấp và bao hàm hình thức vận động thấp” (tr. 70). Vận động xã hội bao gồm cả các hình thức kia nên phức tạp nhất.",
+  "sai": {
+   "A": "Cơ học là thấp nhất, đơn giản nhất.",
+   "B": "Vật lý chỉ đứng thứ hai.",
+   "C": "Hóa học ở giữa, vẫn dưới sinh học và xã hội."
+  },
+  "meo": "Danh sách Cơ – Lý – Hóa – Sinh – Xã: càng về cuối càng cao."
+ },
+ "img-29": {
+  "chuong": 2,
+  "muc": "III.5",
+  "ten_muc": "Tính chất của chân lý",
+  "trang": "138",
+  "bai": "c2-b9",
+  "trich": "những tri thức của chân lý đúng nhưng chưa hoàn toàn đầy đủ, nó mới phản ánh đúng một mặt, một bộ phận nào đó của hiện thực khách quan trong những điều kiện giới hạn xác định",
+  "giai_thich": "Giáo trình nói chân lý tương đối là “đúng nhưng chưa hoàn toàn đầy đủ”, chỉ đúng “trong những điều kiện giới hạn xác định”. Vì sao chưa đầy đủ? Vì con người “bị giới hạn bởi điều kiện lịch sử” (tr. 128): thời nào biết được tới mức của thời đó.",
+  "sai": {
+   "A": "Sai ở chỗ phủ nhận hoàn toàn cái đúng; giáo trình thừa nhận có chân lý tuyệt đối.",
+   "B": "Cho rằng tùy quan điểm cá nhân là phủ nhận tính khách quan của chân lý.",
+   "D": "Thế giới biến đổi là có thật, nhưng lý do chính của tính tương đối nằm ở giới hạn nhận thức của con người."
+  },
+  "meo": "Tương đối = đúng nhưng CHƯA ĐỦ, vì thời đại còn giới hạn."
+ },
+ "img-30": {
+  "chuong": 2,
+  "muc": "I.3.b",
+  "ten_muc": "Quan điểm của chủ nghĩa duy vật biện chứng",
+  "trang": "94",
+  "bai": "c2-b4",
+  "trich": "con người dựa vào các nguyên lý, được cụ thể hóa bằng các cặp phạm trù và quy luật cơ bản của phép biện chứng duy vật, để đề ra các nguyên tắc tương ứng, định hướng hoạt động lý luận và thực tiễn của mình",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu tình huống người kỹ sư; đây là câu vận dụng. Trong đề có đủ mối liên hệ (nguyên lý), nguyên nhân – kết quả (phạm trù), tìm cách giải quyết (quy luật). Giáo trình cũng nói dựa vào “các nguyên lý, được cụ thể hóa bằng các cặp phạm trù và quy luật cơ bản”.",
+  "sai": {
+   "A": "Sai ở “Chỉ cần”: một quy luật không bao quát hết tình huống.",
+   "B": "Cũng sai ở “Chỉ cần”.",
+   "D": "Bỏ lý luận, chỉ tin kinh nghiệm là bệnh kinh nghiệm chủ nghĩa."
+  },
+  "meo": "Ba phương án có “Chỉ cần” → chọn phương án TỔNG HỢP."
+ },
+ "sd-020": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "68",
+  "bai": "c2-b1",
+  "trich": "Nó còn tạo sự liên kết giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử thành một hệ thống lý luận thống nhất",
+  "giai_thich": "Đề hỏi phát biểu SAI. Giáo trình nói định nghĩa vật chất “tạo sự liên kết giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử”. Phương án cuối thêm chữ “Không” vào là thành ngược hẳn.",
+  "sai": {
+   "A": "Phát biểu đúng, trùng với ý “giải quyết hai mặt vấn đề cơ bản của triết học” (tr. 68).",
+   "B": "Phát biểu đúng: “cơ sở khoa học cho việc xác định vật chất trong lĩnh vực xã hội” (tr. 68)."
+  },
+  "meo": "Hỏi câu sai → để ý ngay chữ KHÔNG."
+ },
+ "sd-027": {
+  "chuong": 2,
+  "muc": "I.1.b",
+  "ten_muc": "Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX và sự phá sản của các quan điểm duy vật siêu hình về vật chất",
+  "trang": "63",
+  "bai": "c2-b1",
+  "trich": "Những phát hiện vĩ đại đó chứng tỏ rằng, nguyên tử không phải là phần tử nhỏ nhất mà nó có thể bị phân chia, chuyển hoá.",
+  "giai_thich": "Tiêu đề mục này trong giáo trình đã là câu trả lời: “sự phá sản của các quan điểm duy vật siêu hình về vật chất” (tr. 63). Duy vật siêu hình cho nguyên tử là nhỏ nhất và bất biến; khoa học chứng minh nguyên tử chia được, nên quan niệm ấy sụp đổ.",
+  "sai": {
+   "B": "Ngược lại, các phát hiện này phù hợp với duy vật biện chứng.",
+   "C": "Cách mạng khoa học tự nhiên trực tiếp đánh vào quan niệm siêu hình về nguyên tử; các nhà duy tâm khi đó còn tìm cách lợi dụng nó."
+  },
+  "meo": "Nguyên tử vỡ → SIÊU HÌNH vỡ theo."
+ },
+ "sd-029": {
+  "chuong": 2,
+  "muc": "I.1.c",
+  "ten_muc": "Quan niệm của triết học Mác - Lênin về vật chất",
+  "trang": "68",
+  "bai": "c2-b1",
+  "trich": "Như vậy, cảm giác là cơ sở duy nhất của mọi sự hiểu biết, song bản thân nó lại không ngừng chép lại, chụp lại, phản ánh hiện thực khách quan, nên về nguyên tắc, con người có thể nhận thức được thế giới vật chất.",
+  "giai_thich": "Cảm giác “chép lại, chụp lại, phản ánh” nghĩa là ý thức như tấm ảnh chụp thế giới thật. Từ đó có hai kết luận: con người nhận thức được thế giới, và cái có trước là vật chất được chụp chứ không phải tấm ảnh.",
+  "dung": {
+   "B": "Khớp với kết luận “con người có thể nhận thức được thế giới vật chất”.",
+   "C": "Giáo trình viết các hiện tượng tinh thần “luôn luôn có nguồn gốc từ các hiện tượng vật chất” (tr. 67)."
+  },
+  "sai": {
+   "A": "Ngược hẳn: nói con người không phản ánh đúng được là quan điểm bất khả tri."
+  },
+  "meo": "Chép lại, chụp lại → có bản gốc (vật chất) và chụp được (nhận thức được)."
+ },
+ "sd-030": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "101",
+  "bai": "c2-b4",
+  "trich": "Đặc điểm chung của sự phát triển là tính tiến lên theo đường xoáy ốc, có kế thừa, có sự dường như lặp lại sự vật, hiện tượng cũ nhưng trên cơ sở cao hơn.",
+  "giai_thich": "Giáo trình nói sự phát triển “tiến lên theo đường xoáy ốc”. Hãy hình dung cầu thang xoắn: đi vòng quanh, thấy như trở lại chỗ cũ nhưng thật ra đã cao hơn một tầng.",
+  "sai": {
+   "A": "Vòng tròn khép kín là quay về đúng chỗ cũ, không có tiến lên.",
+   "B": "Đường thẳng tắp thì bỏ qua những quanh co, thụt lùi tạm thời.",
+   "D": "Có ý từ thấp đến cao nhưng sai hình ảnh: zíc zắc không diễn tả được sự lặp lại trên cơ sở cao hơn."
+  },
+  "meo": "Cầu thang xoắn ốc: vòng lại mà cao hơn."
+ },
+ "sd-031": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115–116",
+  "bai": "c2-b6",
+  "trich": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác",
+  "giai_thich": "Cái “nói lên sự vật” là cái trả lời câu hỏi nó là gì, và đó là chất: làm cho sự vật “là nó mà không phải là sự vật, hiện tượng khác”. Chữ “trong một mối quan hệ nhất định” nhắc rằng đổi quan hệ thì thuộc tính cơ bản cũng có thể đổi.",
+  "sai": {
+   "B": "Lượng cho biết nhiều ít, nhanh chậm, chưa cho biết nó là gì.",
+   "C": "Độ là khoảng mà chất chưa đổi.",
+   "D": "Bước nhảy là giai đoạn chuyển chất."
+  },
+  "meo": "Nó LÀ GÌ → chất. BAO NHIÊU → lượng."
+ },
+ "sd-032": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115–116",
+  "bai": "c2-b6",
+  "trich": "Chất là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác",
+  "giai_thich": "Xác định sự vật tức là chỉ ra nó là cái gì, khác cái khác ở đâu. Giáo trình giao việc ấy cho chất: “tính quy định khách quan vốn có của sự vật”. Biết là nước thì mới gọi được tên, còn 1 lít hay 2 lít thì vẫn là nước.",
+  "sai": {
+   "A": "Lượng chỉ cho biết quy mô, mức độ.",
+   "B": "Một thuộc tính riêng lẻ chưa đủ, phải là tổng hợp các thuộc tính cơ bản.",
+   "D": "Nghe đầy đủ nhưng thừa: cái phân biệt sự vật này với sự vật khác là chất."
+  },
+  "meo": "Tên gọi của sự vật nằm ở CHẤT."
+ },
+ "sd-033": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "118",
+  "bai": "c2-b6",
+  "trich": "chất là mặt tương đối ổn định, lượng là mặt dễ biến đổi hơn",
+  "giai_thich": "Đề hỏi luận điểm SAI. Giáo trình: “chất là mặt tương đối ổn định”. Nói chất không có tính ổn định là sai. Nếu chất đổi liên tục thì ta không gọi tên được cái gì cả.",
+  "sai": {
+   "A": "Ý đúng: mỗi sự vật là “một thể thống nhất giữa hai mặt chất và lượng” (tr. 117).",
+   "B": "Ý đúng: chất nào thì có lượng ứng với nó.",
+   "D": "Ý đúng: “lượng là mặt dễ biến đổi hơn”."
+  },
+  "meo": "Chất: ỔN ĐỊNH (tương đối). Lượng: HAY ĐỔI."
+ },
+ "sd-034": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về mối liên hệ phổ biến",
+  "trang": "98",
+  "bai": "c2-b4",
+  "trich": "Như vậy, chính tính thống nhất vật chất của thế giới là cơ sở cho mọi liên hệ.",
+  "giai_thich": "“Chính tính thống nhất vật chất của thế giới là cơ sở cho mọi liên hệ”, câu này trùng hẳn với đáp án. Mọi vật đều là dạng của cùng một thế giới vật chất nên tất yếu gắn với nhau.",
+  "sai": {
+   "A": "Lực lượng siêu nhiên là cách giải thích của duy tâm, tôn giáo.",
+   "B": "Liên hệ là khách quan, không do ý thức hay cảm giác con người đặt ra."
+  },
+  "meo": "Chung một thế giới vật chất → có liên hệ."
+ },
+ "sd-035": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "121",
+  "bai": "c2-b7",
+  "trich": "Mâu thuẫn cơ bản tác động trong suốt quá trình tồn tại của sự vật, hiện tượng; nó quy định bản chất, sự phát triển của chúng từ khi hình thành đến lúc tiêu vong.",
+  "giai_thich": "Phương án đúng khớp hai ý của giáo trình: quy định “bản chất” và có mặt “từ khi hình thành đến lúc tiêu vong”. Vì gắn với bản chất nên giải quyết xong nó thì sự vật đổi chất.",
+  "sai": {
+   "B": "Đây là mâu thuẫn không cơ bản: chỉ “đặc trưng cho một phương diện nào đó” (tr. 121).",
+   "C": "Đây là mâu thuẫn chủ yếu: “nổi lên hàng đầu ở mỗi giai đoạn” (tr. 121)."
+  },
+  "meo": "Cơ bản: cả đời + bản chất."
+ },
+ "sd-036": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng có tính khách quan (sự vật, hiện tượng tự phủ định mình do mâu thuẫn bên trong nó gây ra), tính kế thừa (loại bỏ các yếu tố không phù hợp và cải tạo các yếu tố của sự vật, hiện tượng cũ còn phù hợp để đưa vào sự vật, hiện tượng mới).",
+  "giai_thich": "Giáo trình nêu đúng hai tính chất: “tính khách quan” và “tính kế thừa”. Khách quan vì sự vật tự phủ định do mâu thuẫn bên trong. Kế thừa vì giữ lại phần còn tốt.",
+  "sai": {
+   "A": "Đây là phủ định nói chung, chưa nói có kế thừa hay không.",
+   "C": "Tác động từ bên ngoài không phải đặc trưng; phủ định biện chứng đến từ bên trong."
+  },
+  "meo": "Phủ định biện chứng = KHÁCH QUAN + KẾ THỪA."
+ },
+ "sd-037": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "116",
+  "bai": "c2-b6",
+  "trich": "Những thuộc tính cơ bản được tổng hợp lại tạo thành chất của sự vật.",
+  "giai_thich": "Giáo trình có hai chữ bắt buộc: “thuộc tính cơ bản” và “được tổng hợp lại”. Con người không chỉ là biết dùng công cụ, mà là tổng hợp nhiều điểm cơ bản: biết tư duy, biết chế tạo công cụ, có quan hệ xã hội.",
+  "sai": {
+   "A": "Sai ở “Bất kỳ”: thuộc tính không cơ bản không làm nên chất.",
+   "B": "Thiếu chữ tổng hợp: một thuộc tính cơ bản riêng lẻ chưa phải là chất."
+  },
+  "meo": "Chất = TỔNG HỢP + CƠ BẢN."
+ },
+ "sd-038": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tồn tại của sự vật, hiện tượng mà trong đó, sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất",
+  "giai_thich": "Định nghĩa độ có hai ý: sự thống nhất giữa chất với lượng, và “giới hạn” mà trong đó lượng đổi “chưa dẫn đến sự thay đổi về chất”. Chỉ phương án cuối có đủ hai ý.",
+  "sai": {
+   "A": "Có ý liên hệ nhưng thiếu ý giới hạn.",
+   "B": "Có ý thống nhất nhưng cũng thiếu ý giới hạn."
+  },
+  "meo": "Nói đến Độ phải có chữ GIỚI HẠN."
+ },
+ "sd-039": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Yếu tố tạo thành mâu thuẫn biện chứng là các mặt đối lập, các bộ phận, các thuộc tính... có khuynh hướng biến đổi trái ngược nhau, nhưng cùng tồn tại khách quan trong mỗi sự vật, hiện tượng của tự nhiên, xã hội và tư duy.",
+  "giai_thich": "Mặt đối lập biện chứng phải đủ hai điều: trái ngược nhau, “nhưng cùng tồn tại khách quan trong mỗi sự vật”. Giáo trình còn nói chúng “làm tiền đề cho nhau tồn tại, không có mặt này thì không có mặt kia” (tr. 120). Như hai cực của một nam châm.",
+  "sai": {
+   "A": "Có trái ngược nhưng thiếu ý cùng tồn tại và gắn bó nhau.",
+   "B": "Có liên hệ nhưng thiếu ý trái ngược nhau."
+  },
+  "meo": "Vừa NGƯỢC nhau vừa CẦN nhau, trong CÙNG một sự vật."
+ },
+ "sd-040": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Nguyên nhân và kết quả",
+  "trang": "106",
+  "bai": "c2-b5",
+  "trich": "Nguyên nhân là phạm trù chỉ sự tác động lẫn nhau giữa các mặt trong một sự vật hoặc giữa các sự vật với nhau, gây ra một biến đổi nhất định nào đó.",
+  "giai_thich": "Định nghĩa có hai nơi xảy ra tác động (trong một sự vật hoặc giữa các sự vật) và một hệ quả (“gây ra một biến đổi nhất định”). Chỉ phương án cuối có đủ.",
+  "sai": {
+   "A": "Thiếu tác động giữa các sự vật và thiếu vế gây ra biến đổi.",
+   "B": "Thiếu tác động bên trong một sự vật và cũng thiếu vế gây ra biến đổi."
+  },
+  "meo": "Nguyên nhân = tác động + GÂY RA BIẾN ĐỔI."
+ },
+ "sd-041": {
+  "chuong": 2,
+  "muc": "II.2.b",
+  "ten_muc": "Cái riêng và cái chung",
+  "trang": "105",
+  "bai": "c2-b5",
+  "trich": "cái đơn nhất và cái chung không đơn giản tồn tại trong cái riêng, mà gắn bó hữu cơ với nhau và trong những điều kiện xác định có thể chuyển hóa vào nhau",
+  "giai_thich": "Từ khóa “gắn bó hữu cơ với nhau” khớp với “mối liên hệ hữu cơ” trong phương án. Duy vật biện chứng không bỏ bên nào: cái riêng, cái chung, cái đơn nhất đều có thật.",
+  "sai": {
+   "A": "Đây là phái duy thực: cho rằng cái chung tồn tại độc lập, không cần cái riêng.",
+   "B": "Đây là phái duy danh: coi cái chung “chỉ là tên gọi” (tr. 104)."
+  },
+  "meo": "Duy thực đề cao cái chung, duy danh đề cao cái riêng, biện chứng giữ CẢ BA."
+ },
+ "sd-042": {
+  "chuong": 1,
+  "muc": "II.1.c",
+  "ten_muc": "Thực chất và ý nghĩa cuộc cách mạng trong triết học do C.Mác và Ph.Ăngghen thực hiện",
+  "trang": "40",
+  "bai": "c2-b9",
+  "trich": "chỉ là kim chỉ nam cho nhận thức và hành động, cần phải vận dụng một cách sáng tạo trong những điều kiện hoàn cảnh cụ thể",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không xếp hạng các chức năng của lý luận. Ý gần nhất là ví lý luận như “kim chỉ nam cho nhận thức và hành động”. Kim chỉ nam là để chỉ hướng, nên đáp án là định hướng.",
+  "sai": {
+   "A": "Giáo dục là một tác dụng của lý luận, không phải quan trọng nhất.",
+   "B": "Nhận định, đánh giá cũng là một tác dụng, nhưng đánh giá xong vẫn phải biết đi hướng nào."
+  },
+  "meo": "Lý luận = KIM CHỈ NAM = định hướng.",
+  "ghi_chu": "Giáo trình không ghi trực tiếp ý này; đây là đáp án theo đề thi / cách hiểu phổ biến."
+ },
+ "sd-043": {
+  "chuong": 2,
+  "muc": "III.2",
+  "ten_muc": "Nguồn gốc, bản chất của nhận thức",
+  "trang": "129",
+  "bai": "c2-b9",
+  "trich": "hoạt động thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn để kiểm tra chân lý",
+  "giai_thich": "Câu trích mở đầu bằng “hoạt động thực tiễn là cơ sở, động lực” của nhận thức, trùng với đề. Người ta phải đo ruộng thì mới nghĩ ra hình học.",
+  "sai": {
+   "A": "Lý luận là sản phẩm của nhận thức, không phải cơ sở của nó.",
+   "C": "Nghiên cứu khoa học chỉ là một phần, hẹp hơn thực tiễn nói chung."
+  },
+  "meo": "LÀM trước, rồi mới BIẾT."
+ },
+ "sd-044": {
+  "chuong": 2,
+  "muc": "III.3",
+  "ten_muc": "Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "trang": "134",
+  "bai": "c2-b9",
+  "trich": "Bệnh giáo điều là khuynh hướng tư tưởng và hành động cường điệu lý luận coi nhẹ thực tiễn, tách lý luận khỏi thực tiễn, thiếu quan điểm lịch sử - cụ thể.",
+  "giai_thich": "Hãy nhìn cụm “tách lý luận khỏi thực tiễn”: đó là gốc của bệnh giáo điều. Bệnh kinh nghiệm thì lệch về phía kia, chỉ tin kinh nghiệm mà coi nhẹ lý luận. Cả hai đều làm đứt mối liên kết giữa lý luận với thực tiễn.",
+  "sai": {
+   "A": "Giáo điều cũng thiếu quan điểm lịch sử - cụ thể, nhưng đó là hệ quả, không phải biểu hiện trực tiếp của cả hai bệnh.",
+   "B": "Không tôn trọng khách quan thì dẫn tới bệnh chủ quan duy ý chí."
+  },
+  "meo": "Giáo điều: thừa sách, thiếu đời. Kinh nghiệm: thừa đời, thiếu sách."
+ },
+ "sd-045": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "125",
+  "bai": "c2-b8",
+  "trich": "cần ủng hộ sự vật, hiện tượng mới, tạo điều kiện cho nó phát triển hợp quy luật",
+  "giai_thich": "Đây là ý nghĩa phương pháp luận thứ tư của quy luật phủ định của phủ định. Giáo trình giải thích: cái mới sẽ thắng, nhưng lúc đầu cái cũ còn mạnh hơn, nên phải ủng hộ cái mới.",
+  "sai": {
+   "A": "Quy luật mâu thuẫn cho bài học tìm và giải quyết mâu thuẫn.",
+   "B": "Quy luật lượng – chất cho bài học tích lũy đủ lượng rồi mới nhảy."
+  },
+  "meo": "Mới thay cũ → PHỦ ĐỊNH CỦA PHỦ ĐỊNH."
+ },
+ "sd-046": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "119",
+  "bai": "c2-b7",
+  "trich": "Quy luật thống nhất và đấu tranh các mặt đối lập thể hiện bản chất, là hạt nhân của phép biện chứng duy vật, bởi",
+  "giai_thich": "Giáo trình gọi quy luật thống nhất và đấu tranh các mặt đối lập “là hạt nhân của phép biện chứng duy vật”. Lý do: nó trả lời câu hỏi quan trọng nhất, vì sao sự vật vận động và phát triển.",
+  "sai": {
+   "B": "Lượng – chất chỉ trả lời câu hỏi bằng cách nào.",
+   "C": "Phủ định của phủ định chỉ trả lời câu hỏi theo hướng nào."
+  },
+  "meo": "Hạt nhân = MÂU THUẪN."
+ },
+ "sd-047": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Thống nhất giữa các mặt đối lập là khái niệm dùng để chỉ sự liên hệ giữa chúng và được thể hiện ở, thứ nhất, các mặt đối lập cần đến nhau, nương tựa vào nhau, làm tiền đề cho nhau tồn tại, không có mặt này thì không có mặt kia",
+  "giai_thich": "Thống nhất là hai bên “cần đến nhau, nương tựa vào nhau”. Có người mua mới có người bán. Phương án đúng diễn đạt lại ý đó: liên hệ, quy định lẫn nhau thành một chỉnh thể.",
+  "sai": {
+   "A": "Bài trừ, gạt bỏ là đấu tranh của các mặt đối lập.",
+   "C": "Đây là đặc điểm của từng mặt đối lập, chưa phải sự thống nhất.",
+   "D": "Cái mới thay cái cũ là kết quả khi mâu thuẫn được giải quyết."
+  },
+  "meo": "Thống nhất = CẦN nhau. Đấu tranh = GẠT nhau."
+ },
+ "sd-049": {
+  "chuong": 2,
+  "muc": "III.3",
+  "ten_muc": "Thực tiễn và vai trò của thực tiễn đối với nhận thức",
+  "trang": "133",
+  "bai": "c2-b9",
+  "trich": "Từ vai trò của thực tiễn đối với nhận thức, chúng ta rút ranguyên tắcthực tiễn trong nhận thức và hoạt động.",
+  "giai_thich": "Giáo trình rút nguyên tắc về thực tiễn “từ vai trò của thực tiễn đối với nhận thức”, tức là từ phần lý luận nhận thức. Học thuyết về nhận thức chính là phần đó. Giáo trình gọi là nguyên tắc thực tiễn, còn đề gọi là nguyên tắc thống nhất giữa lý luận với thực tiễn.",
+  "sai": {
+   "B": "Học thuyết hình thái kinh tế - xã hội nói về các kiểu xã hội trong lịch sử.",
+   "C": "Học thuyết giai cấp nói về đấu tranh giữa các giai cấp."
+  },
+  "meo": "Lý luận – thực tiễn → thuộc phần NHẬN THỨC."
+ },
+ "sd-056": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Đấu tranh giữa các mặt đối lập là khái niệm dùng để chỉ sự tác động qua lại theo hướng bài trừ, phủ định lẫn nhau giữa chúng",
+  "giai_thich": "Dấu hiệu nhận ra đấu tranh là “bài trừ, phủ định lẫn nhau”. Chỉ một phương án có hai chữ này. Đấu tranh ở đây không nhất thiết là đánh nhau, mà là hai bên kéo ngược hướng.",
+  "sai": {
+   "B": "Hỗ trợ nhau là mặt thống nhất.",
+   "C": "Gắn bó với nhau cũng là mặt thống nhất.",
+   "D": "Tác động lẫn nhau thì quá chung, thiếu hướng bài trừ."
+  },
+  "meo": "Thấy BÀI TRỪ, PHỦ ĐỊNH → đấu tranh."
+ },
  "sd-057": {
   "chuong": 2,
   "muc": "II.2.c",
@@ -59,6 +1735,475 @@
    "C": "Nhầm “chất” trong triết học với “chất lượng” trong đời thường. Tốt hay xấu là đánh giá của con người, còn chất là cái khách quan, vốn có của sự vật."
   },
   "meo": "Chất trả lời câu hỏi “nó là cái gì?”, không phải “nó tốt hay xấu?” hay “nó làm bằng gì?”."
+ },
+ "sd-058": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng có tính khách quan (sự vật, hiện tượng tự phủ định mình do mâu thuẫn bên trong nó gây ra), tính kế thừa (loại bỏ các yếu tố không phù hợp và cải tạo các yếu tố của sự vật, hiện tượng cũ còn phù hợp để đưa vào sự vật, hiện tượng mới).",
+  "giai_thich": "Câu trích có “tính khách quan” và “tính kế thừa”, trong đó kế thừa là giữ và cải tạo “các yếu tố của sự vật, hiện tượng cũ còn phù hợp”. Phương án đúng có đủ hai ý này.",
+  "sai": {
+   "A": "Đúng một phần nhưng thiếu cả khách quan lẫn kế thừa.",
+   "B": "Ra đời sau chưa chắc là phủ định biện chứng, có thể chỉ là nối tiếp về thời gian.",
+   "D": "Tác động của sự vật khác là từ bên ngoài, không phải đặc trưng của phủ định biện chứng."
+  },
+  "meo": "Tìm phương án có đủ KHÁCH QUAN và KẾ THỪA."
+ },
+ "sd-059": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "125",
+  "bai": "c2-b8",
+  "trich": "Thứ ba, quy luật này giúp nhận thức đầy đủ hơn về sự vật, hiện tượng mới, ra đời phù hợp với quy luật phát triển, biểu hiện giai đoạn cao về chất trong sự phát triển.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không có câu định nghĩa cái mới đủ ba ý như đề, nhưng các ý đều có. Cái mới “ra đời phù hợp với quy luật phát triển” (ý a). Nó “ra đời từ sự vật, hiện tượng cũ” và giữ lại yếu tố còn tốt (ý b, tr. 101). Nó “biểu hiện giai đoạn cao về chất” nên mở đường đi tiếp (ý c).",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Cái mới: hợp quy luật, có kế thừa, mở đường."
+ },
+ "sd-060": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "là giới hạn tồn tại của sự vật, hiện tượng mà trong đó, sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất; sự vật, hiện tượng vẫn là nó, chưa chuyển hóa thành sự vật, hiện tượng khác",
+  "truc_tiep": false,
+  "giai_thich": "Câu ca dao không có trong giáo trình; đây là câu vận dụng. Độ chua, độ ngọt có thể tăng giảm (lượng), nhưng chanh vẫn là chanh, cam sành vẫn là cam sành (chất). Đó là ý “sự vật, hiện tượng vẫn là nó”.",
+  "sai": {
+   "B": "Không có quá trình cái mới thay cái cũ qua nhiều lần.",
+   "C": "Chua và ngọt ở đây thuộc hai loại quả khác nhau, không phải hai mặt đối lập trong một sự vật.",
+   "D": "Đề đã chấp nhận một phương án đúng."
+  },
+  "meo": "Bớt chua vẫn là CHANH → chất chưa đổi.",
+  "ghi_chu": "Nên đối chiếu: câu ca dao cũng có thể hiểu theo hướng bản chất và hiện tượng; đáp án giữ theo nguồn đề."
+ },
+ "sd-061": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "125",
+  "bai": "c2-b8",
+  "trich": "tuy sự vật, hiện tượng mới thắng sự vật, hiện tượng cũ, nhưng trong thời gian nào đó, sự vật, hiện tượng cũ còn mạnh hơn; vì vậy, cần ủng hộ sự vật, hiện tượng mới, tạo điều kiện cho nó phát triển hợp quy luật",
+  "giai_thich": "Giáo trình giải thích vì sao phải ủng hộ: “trong thời gian nào đó, sự vật, hiện tượng cũ còn mạnh hơn”. Cái mới như cây non, đúng giống tốt nhưng dễ bị cỏ dại lấn nên cần người chăm.",
+  "sai": {
+   "A": "Sai ở “nhu cầu chủ quan”: cái mới hợp quy luật khách quan, không phải hợp ý thích.",
+   "B": "Khác lạ chưa chắc là mới; mốt kỳ quặc cũng khác lạ.",
+   "D": "Đối lập với cái cũ không phải là lý do để ủng hộ."
+  },
+  "meo": "Cái mới ĐÚNG nhưng còn YẾU → cần ủng hộ."
+ },
+ "sd-062": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "125",
+  "bai": "c2-b8",
+  "trich": "phủ định biện chứng không phải là phủ định sạch trơn, không loại bỏ tất cả các yếu tố của sự vật, hiện tượng cũ, mà là điều kiện cho sự phát triển",
+  "giai_thich": "Giáo trình dùng đúng chữ “sạch trơn”: phủ định biện chứng “không phải là phủ định sạch trơn”. Học lớp mới không có nghĩa là vứt hết kiến thức lớp cũ.",
+  "sai": {
+   "A": "Nôn nóng, duy ý chí là lỗi bài học lượng – chất và quan hệ vật chất – ý thức nhắc tới.",
+   "B": "Bất chấp quy luật khách quan là bài học về nguyên tắc khách quan.",
+   "D": "Giáo điều là lỗi tách lý luận khỏi thực tiễn."
+  },
+  "meo": "Phủ định nhưng KHÔNG SẠCH TRƠN."
+ },
+ "sd-063": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Kế thừa biện chứng là khái niệm dùng để chỉ việc sự vật, hiện tượng mới ra đời vẫn giữ lại có chọn lọc và cải tạo yếu tố còn thích hợp để chuyển sang chúng; loại bỏ các yếu tố không còn thích hợp",
+  "giai_thich": "Chữ khóa là “giữ lại có chọn lọc”: chỉ giữ “yếu tố còn thích hợp”. Yếu tố thích hợp chính là yếu tố hợp quy luật, giúp phát triển, nên khớp với đáp án.",
+  "sai": {
+   "A": "Giữ lại toàn bộ là kế thừa siêu hình: “giữ lại nguyên si” (tr. 124).",
+   "B": "Chia nội dung thì giữ, hình thức thì bỏ là máy móc; hình thức còn phù hợp vẫn được giữ.",
+   "D": "Sai vì đã có phương án đúng."
+  },
+  "meo": "Kế thừa = CHỌN LỌC, không ôm hết, không bỏ hết."
+ },
+ "sd-064": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng có tính khách quan (sự vật, hiện tượng tự phủ định mình do mâu thuẫn bên trong nó gây ra), tính kế thừa (loại bỏ các yếu tố không phù hợp và cải tạo các yếu tố của sự vật, hiện tượng cũ còn phù hợp để đưa vào sự vật, hiện tượng mới).",
+  "giai_thich": "Giải thích trong ngoặc của giáo trình cho biết khách quan nghĩa là “tự phủ định mình do mâu thuẫn bên trong nó gây ra”, tức là có tính tự thân. Cùng với đó là “tính kế thừa”. Vậy cả hai ý đều đúng.",
+  "sai": {
+   "A": "Đúng nhưng thiếu tính tự thân.",
+   "B": "Đúng nhưng thiếu tính kế thừa.",
+   "D": "Sai vì cả hai tính chất đều đúng."
+  },
+  "meo": "TỰ mình đổi + GIỮ cái hay."
+ },
+ "sd-065": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "123",
+  "bai": "c2-b8",
+  "trich": "Phủ định biện chứng làm cho sự vật, hiện tượng mới ra đời thay thế sự vật, hiện tượng cũ và là yếu tố liên hệ giữa sự vật, hiện tượng cũ với sự vật, hiện tượng mới.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình định nghĩa phủ định biện chứng chứ không định nghĩa riêng chữ phủ định. Cách hiểu phổ biến: phủ định là thay thế. Có thể là vật này thay vật khác (nến thay bằng đèn), hoặc giai đoạn này thay giai đoạn khác của cùng một vật (sâu thành bướm).",
+  "sai": {
+   "A": "Đúng nhưng thiếu trường hợp trong cùng một sự vật.",
+   "B": "Đúng nhưng thiếu trường hợp giữa hai sự vật."
+  },
+  "meo": "Phủ định = THAY THẾ, cả ngoài lẫn trong."
+ },
+ "sd-066": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn biện chứng là khái niệm dùng để chỉ sự liên hệ, tác động theo cách vừa thống nhất, vừa đấu tranh; vừa đòi hỏi, vừa loại trừ, vừa chuyển hóa lẫn nhau giữa các mặt đối lập",
+  "giai_thich": "Định nghĩa có đủ: “liên hệ, tác động”, “vừa đòi hỏi, vừa loại trừ, vừa chuyển hóa lẫn nhau”. Ba phương án đầu là từng mảnh của định nghĩa này, nên phải lấy cả.",
+  "sai": {
+   "A": "Đúng nhưng mới là một dấu hiệu.",
+   "B": "Đúng nhưng mới là một dấu hiệu.",
+   "C": "Đúng nhưng mới là một dấu hiệu."
+  },
+  "meo": "Mâu thuẫn = quy định + tác động + chuyển hóa."
+ },
+ "sd-067": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Đấu tranh giữa các mặt đối lập là khái niệm dùng để chỉ sự tác động qua lại theo hướng bài trừ, phủ định lẫn nhau giữa chúng",
+  "giai_thich": "Câu trích có đủ chữ “bài trừ, phủ định lẫn nhau”. Vế dẫn đến chuyển hóa cũng có ở trang 120: đấu tranh phá vỡ sự ổn định “dẫn đến sự chuyển hóa về chất của chúng”. Vậy cả B và C cùng đúng.",
+  "sai": {
+   "A": "Xung đột gay gắt chỉ là một hình thức, không phải cuộc đấu tranh nào cũng gay gắt.",
+   "B": "Đúng nhưng thiếu vế chuyển hóa.",
+   "C": "Đúng nhưng thiếu vế bài trừ, gạt bỏ."
+  },
+  "meo": "Đấu tranh = bài trừ + phủ định → chuyển hóa."
+ },
+ "sd-068": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn biện chứng là khái niệm dùng để chỉ sự liên hệ, tác động theo cách vừa thống nhất, vừa đấu tranh; vừa đòi hỏi, vừa loại trừ, vừa chuyển hóa lẫn nhau giữa các mặt đối lập",
+  "truc_tiep": false,
+  "giai_thich": "Hai câu tục ngữ không có trong giáo trình; đây là câu vận dụng. Được cau thì mất lúa, kẻ thừa thì có người thiếu: hai mặt trái ngược cùng có mặt trong một hoàn cảnh. Đó là hình ảnh của mâu thuẫn.",
+  "sai": {
+   "B": "Không nói đến tích lũy rồi đổi chất.",
+   "C": "Nhân – quả là cặp phạm trù, không phải quy luật. Câu tục ngữ cũng không nói cái này sinh ra cái kia.",
+   "D": "Sai vì đã có đáp án phù hợp."
+  },
+  "meo": "“Được... mất”, “thừa... thiếu” → MÂU THUẪN."
+ },
+ "sd-069": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Yếu tố tạo thành mâu thuẫn biện chứng là các mặt đối lập, các bộ phận, các thuộc tính... có khuynh hướng biến đổi trái ngược nhau, nhưng cùng tồn tại khách quan trong mỗi sự vật, hiện tượng của tự nhiên, xã hội và tư duy.",
+  "giai_thich": "Giáo trình nói mặt đối lập “có khuynh hướng biến đổi trái ngược nhau”. Thuộc tính đối lập và xu thế vận động ngược nhau chính là hai ý B và C.",
+  "sai": {
+   "A": "Khác nhau thì chưa đủ. Bàn và ghế khác nhau nhưng không đối lập.",
+   "B": "Đúng nhưng thiếu xu thế vận động.",
+   "C": "Đúng nhưng thiếu thuộc tính đối lập."
+  },
+  "meo": "KHÁC chưa phải ĐỐI LẬP; phải trái ngược cả tính chất lẫn xu hướng."
+ },
+ "sd-070": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "giữa các mặt đối lập có sự tương đồng, đồng nhất do trong các mặt đối lập còn tồn tại những yếu tố giống nhau",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình coi “sự tương đồng, đồng nhất” là một biểu hiện của thống nhất, cùng với việc các mặt “làm tiền đề cho nhau tồn tại” (tr. 120). Đề gom các ý đó lại: chung gốc, cần nhau, chuyển hóa vào nhau. Cách diễn đạt cụ thể là của đề.",
+  "sai": {
+   "A": "Đúng theo đề nhưng mới là một ý.",
+   "B": "Đúng nhưng mới là một ý.",
+   "C": "Đúng theo đề nhưng mới là một ý."
+  },
+  "meo": "Đồng nhất ⊂ thống nhất: chung gốc, cần nhau, vào nhau."
+ },
+ "sd-071": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "thứ hai, các mặt đối lập tác động ngang nhau, cân bằng nhau thể hiện sự đấu tranh giữa cái mới đang hình thành với cái cũ chưa mất hẳn; thứ ba, giữa các mặt đối lập có sự tương đồng, đồng nhất do trong các mặt đối lập còn tồn tại những yếu tố giống nhau",
+  "giai_thich": "Giáo trình nêu thống nhất có ba biểu hiện. Thứ nhất, “cần đến nhau, nương tựa vào nhau” (quy định lẫn nhau). Thứ hai, “tác động ngang nhau, cân bằng nhau”. Thứ ba, “có sự tương đồng, đồng nhất”. Đủ cả ba phương án.",
+  "sai": {
+   "A": "Đúng nhưng mới là biểu hiện thứ nhất.",
+   "B": "Đúng nhưng mới là biểu hiện thứ ba.",
+   "C": "Đúng nhưng mới là biểu hiện thứ hai."
+  },
+  "meo": "Thống nhất: CẦN nhau – NGANG nhau – GIỐNG nhau."
+ },
+ "sd-072": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "Đấu tranh giữa các mặt đối lập là khái niệm dùng để chỉ sự tác động qua lại theo hướng bài trừ, phủ định lẫn nhau giữa chúng",
+  "giai_thich": "Đề chép gần nguyên định nghĩa: “sự tác động qua lại theo hướng bài trừ, phủ định lẫn nhau”. Khái niệm đứng đầu câu là đấu tranh.",
+  "sai": {
+   "A": "Thống nhất là nương tựa, làm tiền đề cho nhau, ngược với bài trừ."
+  },
+  "meo": "Bài trừ, phủ định → ĐẤU TRANH."
+ },
+ "sd-073": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn biện chứng là khái niệm dùng để chỉ sự liên hệ, tác động theo cách vừa thống nhất, vừa đấu tranh; vừa đòi hỏi, vừa loại trừ, vừa chuyển hóa lẫn nhau giữa các mặt đối lập",
+  "giai_thich": "Giáo trình định nghĩa mâu thuẫn biện chứng là “vừa thống nhất, vừa đấu tranh”. Phương án đúng nói được phần thống nhất, tức là hai mặt đối lập phải gắn với nhau thành một. Ba phương án kia chỉ nói có hai mặt, không nói chúng gắn với nhau.",
+  "sai": {
+   "A": "Khác nhau chưa đủ thành mâu thuẫn.",
+   "B": "Trái ngược mà không liên hệ thì cũng chưa phải mâu thuẫn biện chứng.",
+   "C": "Có hai mặt đối lập mới là điều kiện, thiếu sự gắn bó giữa chúng."
+  },
+  "meo": "Mâu thuẫn biện chứng = hai mặt đối lập + GẮN với nhau.",
+  "ghi_chu": "Nên đối chiếu: định nghĩa trong giáo trình đủ hơn, gồm cả thống nhất lẫn đấu tranh."
+ },
+ "sd-074": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn giữa các mặt đối lập trong sự vật, hiện tượng là nguyên nhân, giải quyết mâu thuẫn đó là động lực của sự vận động, phát triển",
+  "giai_thich": "Giáo trình nói rõ là mâu thuẫn “giữa các mặt đối lập trong sự vật”, tức mâu thuẫn biện chứng. Chữ mâu thuẫn trống không thì còn gồm cả kiểu nói trước quên sau, vốn chỉ là lỗi lập luận chứ không làm sự vật phát triển.",
+  "sai": {
+   "A": "Quá chung, gồm cả mâu thuẫn do nghĩ sai hoặc nói sai."
+  },
+  "meo": "Chọn cái đầy đủ: mâu thuẫn BIỆN CHỨNG."
+ },
+ "sd-075": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "các mặt đối lập cần đến nhau, nương tựa vào nhau, làm tiền đề cho nhau tồn tại, không có mặt này thì không có mặt kia",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không nêu ví dụ này ở phần mâu thuẫn; đây là câu vận dụng. Người mua muốn rẻ, người bán muốn đắt, tức là đối lập. Nhưng không có người mua thì người bán cũng hết việc: “không có mặt này thì không có mặt kia”. Đủ cả hai dấu hiệu.",
+  "sai": {
+   "B": "Sai vì cung và cầu thỏa cả điều kiện đối lập lẫn điều kiện cần nhau."
+  },
+  "meo": "Cung – cầu: NGƯỢC nhau mà CẦN nhau."
+ },
+ "sd-076": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "mâu thuẫn biện chứng là khái niệm dùng để chỉ sự liên hệ, tác động theo cách vừa thống nhất, vừa đấu tranh; vừa đòi hỏi, vừa loại trừ, vừa chuyển hóa lẫn nhau giữa các mặt đối lập",
+  "giai_thich": "Công thức là “vừa... vừa...”: “vừa thống nhất, vừa đấu tranh”. Phương án đúng cũng theo khuôn ấy: vừa đối lập, vừa là điều kiện tồn tại của nhau.",
+  "sai": {
+   "A": "Khác nhau và có liên hệ vẫn chưa phải là đối lập.",
+   "B": "Trái ngược thôi thì thiếu sự gắn bó.",
+   "D": "Thủ tiêu nhau thôi thì cũng thiếu mặt thống nhất."
+  },
+  "meo": "Mâu thuẫn biện chứng luôn có “VỪA... VỪA...”."
+ },
+ "sd-077": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "119",
+  "bai": "c2-b7",
+  "trich": "Quy luật thống nhất và đấu tranh các mặt đối lập thể hiện bản chất, là hạt nhân của phép biện chứng duy vật, bởi nó đề cập tới vấn đề cơ bản và quan trọng nhất của phép biện chứng duy vật - vấn đề nguyên nhân, động lực của sự vận động, phát triển",
+  "giai_thich": "Câu trích có cả hai dấu hiệu của đề: “là hạt nhân của phép biện chứng duy vật” và đề cập “nguyên nhân, động lực của sự vận động, phát triển”.",
+  "sai": {
+   "A": "Phủ định của phủ định nói về khuynh hướng.",
+   "B": "Lượng – chất nói về cách thức.",
+   "C": "Đây là quy luật của đời sống xã hội, không phải một trong ba quy luật của phép biện chứng."
+  },
+  "meo": "Hạt nhân + động lực = MÂU THUẪN."
+ },
+ "sd-078": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "116",
+  "bai": "c2-b6",
+  "trich": "Từ đó có thể thấy sự thay đổi về chất của sự vật phụ thuộc cả vào sự thay đổi các yếu tố cấu thành sự vật lẫn sự thay đổi phương thức liên kết giữa các yếu tố ấy.",
+  "truc_tiep": false,
+  "giai_thich": "Đáp án theo đề gộp cả ba. Ý điểm nút có trong giáo trình: thay đổi về chất “chỉ xảy ra khi lượng đã thay đổi đến giới hạn, tức là đến điểm nút” (tr. 119). Ý cấu trúc cũng có trong câu trích: chất đổi còn do đổi “phương thức liên kết”. Riêng ý lượng tương ứng với chất là cách diễn đạt của đề.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ, mới nói về mức độ.",
+   "B": "Đúng nhưng chưa đủ, mới nói về kết cấu.",
+   "C": "Đúng theo đề nhưng chưa đủ, mới nói về loại lượng cần tích lũy."
+  },
+  "meo": "Đủ lượng + đúng lượng + đổi kết cấu."
+ },
+ "sd-079": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115",
+  "bai": "c2-b6",
+  "trich": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển",
+  "giai_thich": "“Phương thức” trong phương án chính là “cách thức” trong giáo trình. Hiểu quy luật này là hiểu sự vật phát triển bằng cách nào.",
+  "sai": {
+   "B": "Động lực là điều ta hiểu được từ quy luật mâu thuẫn.",
+   "C": "Tính chu kỳ là điều ta hiểu được từ quy luật phủ định của phủ định.",
+   "D": "Sai vì B và C thuộc hai quy luật khác."
+  },
+  "meo": "Lượng – chất → cách thức, KHÔNG phải động lực, KHÔNG phải chu kỳ."
+ },
+ "sd-080": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "116",
+  "bai": "c2-b6",
+  "trich": "Từ đó có thể thấy sự thay đổi về chất của sự vật phụ thuộc cả vào sự thay đổi các yếu tố cấu thành sự vật lẫn sự thay đổi phương thức liên kết giữa các yếu tố ấy.",
+  "truc_tiep": false,
+  "giai_thich": "Đáp án gộp cả ba. Giáo trình nói muốn có bước nhảy thì phải tích lũy lượng (tr. 119), và câu trích cho biết đổi “phương thức liên kết” giữa các yếu tố cũng làm đổi chất. Ý tích lũy đúng loại lượng là cách diễn đạt của đề: muốn giỏi Toán thì phải luyện Toán, luyện chạy không giúp được.",
+  "sai": {
+   "A": "Đúng nhưng mới là tích lũy đủ.",
+   "B": "Đúng nhưng mới là tích lũy đúng loại.",
+   "C": "Đúng nhưng mới là thay đổi cách sắp xếp."
+  },
+  "meo": "Tích đủ – tích đúng – đổi cấu trúc."
+ },
+ "sd-081": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Sự phân biệt giữa chất và lượng chỉ có ý nghĩa tương đối, tuỳ theo từng mối quan hệ mà xác định đâu là lượng và đâu là chất; cái là lượng trong mối quan hệ này, lại có thể là chất trong mối quan hệ khác.",
+  "truc_tiep": false,
+  "giai_thich": "Câu ca dao không có trong giáo trình; đây là câu vận dụng. Gò và núi cùng là “loài cao” (cùng chất) nhưng cao ít, cao nhiều khác nhau (khác lượng). Bể với ao cũng vậy. Đó là chuyện giữa chất và lượng.",
+  "sai": {
+   "A": "Không có cái nào bị phủ định hay thay thế.",
+   "C": "Cao và thấp nghe như đối lập, nhưng câu ca dao không nói chúng thống nhất và đấu tranh với nhau mà xếp cùng loại theo mức độ."
+  },
+  "meo": "Cùng LOÀI (chất), khác CỠ (lượng)."
+ },
+ "sd-082": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Lượng là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận",
+  "giai_thich": "Các chữ “số lượng”, “quy mô”, “tốc độ”, “nhịp điệu” đều đo đếm được. Cái đo đếm được là lượng.",
+  "sai": {
+   "A": "Chất cho biết nó là gì, không phải nhiều ít.",
+   "C": "Độ là khoảng giới hạn giữ nguyên chất.",
+   "D": "Điểm nút là điểm tại đó chất bắt đầu đổi."
+  },
+  "meo": "Đo được, đếm được → LƯỢNG."
+ },
+ "sd-083": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Độ là khái niệm dùng để chỉ mối liên hệ thống nhất và quy định lẫn nhau giữa chất với lượng; là giới hạn tồn tại của sự vật, hiện tượng mà trong đó, sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất",
+  "giai_thich": "Từ khóa là “khoảng giới hạn” và “chưa làm thay đổi”. Giống như học lớp 10 cả năm: kiến thức tăng dần nhưng bạn vẫn là học sinh lớp 10. Cả khoảng thời gian đó là độ.",
+  "sai": {
+   "A": "Chất là cái được giữ nguyên trong khoảng ấy.",
+   "B": "Lượng là cái đang thay đổi trong khoảng ấy.",
+   "D": "Điểm nút là mốc ở hai đầu của khoảng, tại đó chất bắt đầu đổi."
+  },
+  "meo": "CHƯA đổi chất → Độ."
+ },
+ "sd-084": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Điểm giới hạn mà tại đó, sự thay đổi về lượng đạt tới chỗ phá vỡ độ cũ, làm cho chất của sự vật, hiện tượng thay đổi, chuyển thành chất mới, thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút.",
+  "giai_thich": "Từ khóa là “thời điểm mà tại đó”. Giáo trình viết gần y như vậy: “thời điểm mà tại đó bắt đầu xảy ra bước nhảy, gọi là điểm nút”.",
+  "sai": {
+   "A": "Chất là cái bị thay đổi, không phải thời điểm.",
+   "B": "Lượng là cái được tích lũy.",
+   "C": "Độ là cả khoảng, trong đó chất chưa đổi."
+  },
+  "meo": "THỜI ĐIỂM → điểm nút."
+ },
+ "sd-085": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Bước nhảy là khái niệm dùng để chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra",
+  "giai_thich": "Từ khóa là “sự chuyển hóa về chất”. Giáo trình định nghĩa bước nhảy là “giai đoạn chuyển hóa cơ bản về chất”. Tới điểm nút thì nhảy, cú nhảy ấy là bước nhảy.",
+  "sai": {
+   "A": "Chất là cái được chuyển hóa, không phải sự chuyển hóa.",
+   "B": "Lượng là nguyên nhân gây ra chuyển hóa.",
+   "C": "Điểm nút là nơi bắt đầu, chưa phải quá trình chuyển hóa."
+  },
+  "meo": "Điểm nút = vạch xuất phát; bước nhảy = cú NHẢY."
+ },
+ "sd-086": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "là giới hạn tồn tại của sự vật, hiện tượng mà trong đó, sự thay đổi về lượng chưa dẫn đến sự thay đổi về chất; sự vật, hiện tượng vẫn là nó, chưa chuyển hóa thành sự vật, hiện tượng khác",
+  "truc_tiep": false,
+  "giai_thich": "Câu ca dao không có trong giáo trình; đây là câu vận dụng. Trăng mờ đi, núi lở bớt là lượng giảm, nhưng trăng vẫn là trăng, núi vẫn là núi. Lượng đổi mà chưa ra khỏi độ thì “sự vật, hiện tượng vẫn là nó”.",
+  "sai": {
+   "B": "Không có chu kỳ cái mới thay cái cũ.",
+   "C": "Không có hai mặt đối lập trong cùng một sự vật.",
+   "D": "Sai vì đã có đáp án phù hợp."
+  },
+  "meo": "Giảm mà VẪN LÀ NÓ → còn trong độ → lượng – chất."
+ },
+ "sd-087": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "Lượng là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận",
+  "giai_thich": "Giáo trình ghi lượng là “tính quy định vốn có của sự vật”, nên chữ cần điền là tính quy định. Chữ khách quan thêm vào cũng hợp, vì giáo trình nói “Đặc điểm cơ bản của lượng là tính khách quan” (tr. 117).",
+  "sai": {
+   "A": "Cuối câu đề đã có chữ thuộc tính, điền vào nữa là lặp.",
+   "C": "Lượng không phải một mối quan hệ.",
+   "D": "Lượng là cái có thật ở sự vật, không phải tên gọi do ta đặt."
+  },
+  "meo": "Cả chất và lượng đều là TÍNH QUY ĐỊNH."
+ },
+ "sd-088": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "117",
+  "bai": "c2-b6",
+  "trich": "tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận, ở đại lượng, ở tốc độ và nhịp điệu vận động và phát triển của sự vật, hiện tượng",
+  "giai_thich": "Đối chiếu từng ý với định nghĩa: “quy mô” có, “số lượng”, “tổng số các bộ phận” có, “tốc độ và nhịp điệu” cũng có. Cả ba đều là lượng.",
+  "sai": {
+   "A": "Đúng nhưng mới là một biểu hiện.",
+   "B": "Đúng nhưng mới là một biểu hiện.",
+   "C": "Đúng nhưng mới là một biểu hiện."
+  },
+  "meo": "Lượng: SỐ – QUY MÔ – TỐC ĐỘ."
  },
  "sd-089": {
   "chuong": 2,
@@ -75,5 +2220,167 @@
   },
   "meo": "Thuộc tính có hai loại, nhưng chất chỉ lấy loại cơ bản.",
   "ghi_chu": "Đã sửa đáp án: tài liệu gốc chọn “Thuộc tính cơ bản và không cơ bản.” là sai, vì thuộc tính không cơ bản không quy định chất."
+ },
+ "sd-090": {
+  "chuong": 2,
+  "muc": "I.1.b",
+  "ten_muc": "Cuộc cách mạng trong khoa học tự nhiên cuối thế kỷ XIX, đầu thế kỷ XX và sự phá sản của các quan điểm duy vật siêu hình về vật chất",
+  "trang": "63",
+  "bai": "c2-b1",
+  "trich": "Những phát hiện vĩ đại đó chứng tỏ rằng, nguyên tử không phải là phần tử nhỏ nhất mà nó có thể bị phân chia, chuyển hoá.",
+  "truc_tiep": false,
+  "giai_thich": "Đáp án theo đề gộp hai khuynh hướng: duy vật chất phác coi vật chất là nước, lửa, nguyên tử; duy vật siêu hình coi vật chất là nguyên tử bất biến. Cả hai đều gắn vật chất với một dạng cụ thể, nên khi nguyên tử bị chia nhỏ thì đều không đứng vững. Riêng giáo trình, khi nói về cuộc cách mạng khoa học này, chỉ gọi tên “các quan điểm duy vật siêu hình về vật chất” (tr. 63).",
+  "sai": {
+   "A": "Chưa đủ theo đáp án của đề: còn duy vật siêu hình.",
+   "B": "Đây là khuynh hướng giáo trình gọi tên trực tiếp, nhưng đề coi là chưa đủ vì còn duy vật chất phác.",
+   "C": "Duy vật biện chứng không bị bác bỏ mà còn được khoa học củng cố."
+  },
+  "meo": "Cùng lỗi gắn vật chất với một hạt cụ thể → cùng bị bác bỏ."
+ },
+ "sd-091": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115",
+  "bai": "c2-b6",
+  "trich": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển",
+  "giai_thich": "Phương thức cũng là cách thức. Giáo trình nói quy luật lượng – chất “chỉ ra cách thức chung nhất của sự vận động và phát triển”.",
+  "sai": {
+   "A": "Quy luật này chỉ ra nguồn gốc, động lực, không phải phương thức."
+  },
+  "meo": "Phương thức = cách thức = LƯỢNG – CHẤT."
+ },
+ "sd-120": {
+  "chuong": 2,
+  "muc": "III.2",
+  "ten_muc": "Nguồn gốc, bản chất của nhận thức",
+  "trang": "127",
+  "bai": "c2-b9",
+  "trich": "Triết học Mác - Lênin khẳng định khả năng nhận thức thế giới của con người.",
+  "giai_thich": "Giáo trình trả lời dứt khoát: “khẳng định khả năng nhận thức thế giới của con người”. Có cái hôm nay chưa biết, nhưng không có cái gì là không thể biết.",
+  "sai": {
+   "B": "Đây là quan điểm bất khả tri.",
+   "C": "Lưng chừng như hoài nghi luận, trái với câu khẳng định của giáo trình.",
+   "D": "Nhờ Thượng đế mách bảo là quan điểm duy tâm, tôn giáo."
+  },
+  "meo": "Triết học Mác - Lênin = khả tri: CÓ.",
+  "ghi_chu": "Đã sửa đáp án: nguồn đề tô phương án D là sai, vì đó là quan điểm duy tâm."
+ },
+ "sd-121": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật phủ định của phủ định",
+  "trang": "125",
+  "bai": "c2-b8",
+  "trich": "phủ định biện chứng không phải là phủ định sạch trơn, không loại bỏ tất cả các yếu tố của sự vật, hiện tượng cũ, mà là điều kiện cho sự phát triển",
+  "giai_thich": "Giáo trình nói phủ định biện chứng “có tính khách quan” và “tính kế thừa” (tr. 123). Còn ý vừa phủ định vừa khẳng định thì suy ra từ câu trích: nó không bỏ hết mà giữ lại phần tích cực, tức là khẳng định phần đó.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Bỏ cái dở là phủ định, giữ cái hay là KHẲNG ĐỊNH."
+ },
+ "sd-122": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "sự thống nhất và đấu tranh giữa các mặt đối lập này là nguyên nhân, động lực bên trong của sự vận động và phát triển",
+  "giai_thich": "Giáo trình viết đó là “nguyên nhân, động lực bên trong của sự vận động và phát triển”. Nguyên nhân cũng là nguồn gốc, nên khớp với đáp án.",
+  "sai": {
+   "A": "Khuynh hướng là của quy luật phủ định của phủ định.",
+   "B": "Cách thức là của quy luật lượng – chất."
+  },
+  "meo": "Vì sao chuyển động? → MÂU THUẪN."
+ },
+ "sd-123": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "sự tác động đó cũng không tách rời sự khác nhau, thống nhất, đồng nhất giữa chúng trong một mâu thuẫn",
+  "giai_thich": "Giáo trình nói đấu tranh “không tách rời sự khác nhau, thống nhất, đồng nhất”. Muốn kéo co thì hai đội phải cùng nắm một sợi dây; buông dây ra thì hết kéo.",
+  "sai": {
+   "A": "Không cùng nằm trong một thể thống nhất thì lấy gì mà đấu tranh.",
+   "B": "Đã là hai mặt đối lập thì luôn có đấu tranh; chỉ có thống nhất thôi thì không còn là mâu thuẫn."
+  },
+  "meo": "Chung một sợi dây mới KÉO CO được."
+ },
+ "sd-124": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "120",
+  "bai": "c2-b7",
+  "trich": "còn đấu tranh có tính tuyệt đối, nghĩa là đấu tranh phá vỡ sự ổn định tương đối của chúng dẫn đến sự chuyển hóa về chất của chúng",
+  "giai_thich": "Giáo trình ghi thẳng “đấu tranh có tính tuyệt đối”. Cái tạm thời là sự thống nhất.",
+  "sai": {
+   "A": "Tạm thời là tính chất của thống nhất giữa các mặt đối lập, không phải của đấu tranh."
+  },
+  "meo": "Đấu tranh: TUYỆT ĐỐI. Thống nhất: tạm thời."
+ },
+ "sd-125": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "Mọi đối tượng đều bao gồm những mặt, những khuynh hướng, lực lượng... đối lập nhau tạo thành những mâu thuẫn trong chính nó",
+  "giai_thich": "Đề hỏi phán đoán SAI. Giáo trình nói mọi đối tượng đều có những mặt “đối lập nhau tạo thành những mâu thuẫn trong chính nó”. Phán đoán “không hề có mâu thuẫn” trái hẳn với câu này.",
+  "sai": {
+   "A": "Ý đúng: đó là “nguyên nhân, động lực bên trong của sự vận động và phát triển” (tr. 122).",
+   "B": "Ý đúng, là lời Lênin: “có thể định nghĩa vắn tắt phép biện chứng là học thuyết về sự thống nhất của các mặt đối lập” (tr. 119).",
+   "C": "Ý đúng, trùng với câu trích."
+  },
+  "meo": "Thấy “không hề có mâu thuẫn” → sai."
+ },
+ "sd-127": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "115",
+  "bai": "c2-b6",
+  "trich": "Quy luật này chỉ ra cách thức chung nhất của sự vận động và phát triển",
+  "giai_thich": "Đọc đến “cách thức chung nhất” là chọn được ngay. Ba quy luật chia nhau ba việc, quy luật này lo phần cách thức.",
+  "sai": {
+   "A": "Khuynh hướng thuộc quy luật phủ định của phủ định.",
+   "C": "Nguồn gốc thuộc quy luật mâu thuẫn.",
+   "D": "Động lực cũng thuộc quy luật mâu thuẫn."
+  },
+  "meo": "Lượng – chất = CÁCH THỨC."
+ },
+ "sd-128": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "118",
+  "bai": "c2-b6",
+  "trich": "Bước nhảy toàn bộ làm cho tất cả các mặt, các bộ phận, các yếu tố... của sự vật, hiện tượng thay đổi.",
+  "truc_tiep": false,
+  "giai_thich": "Giáo trình không lấy ví dụ này; đây là câu vận dụng. Cách mạng tháng Tám thay đổi cả chính quyền, chế độ, vị thế người dân, nên là lớn và toàn bộ (“tất cả các mặt, các bộ phận, các yếu tố”). Nó diễn ra trong thời gian rất ngắn nên gọi là đột biến; giáo trình dùng chữ “bước nhảy tức thời” (tr. 118).",
+  "sai": {
+   "A": "Sai ở “Dần dần”: tổng khởi nghĩa diễn ra chỉ trong khoảng hai tuần.",
+   "B": "Sai cả hai: không nhỏ, cũng không cục bộ.",
+   "D": "Đúng nhưng thiếu chữ toàn bộ."
+  },
+  "meo": "Tháng Tám 1945: LỚN – TOÀN BỘ – ĐỘT BIẾN."
+ },
+ "sd-129": {
+  "chuong": 2,
+  "muc": "II.2.a",
+  "ten_muc": "Nguyên lý về sự phát triển",
+  "trang": "102",
+  "bai": "c2-b4",
+  "trich": "Nói cách khác, cơ sở lý luận của nguyên tắc này là đồng thời nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển.",
+  "giai_thich": "“Nguyên tắc này” là nguyên tắc lịch sử - cụ thể. Nó dựa trên cả hai nguyên lý, trong đó có mối liên hệ phổ biến. Còn nguyên tắc toàn diện thì giáo trình rút trực tiếp từ nguyên lý này: “khái quát thành nguyên tắc toàn diện” (tr. 99). Gộp lại được hai quan điểm.",
+  "sai": {
+   "A": "Quan điểm phát triển rút ra từ nguyên lý về sự phát triển.",
+   "B": "Đúng nhưng thiếu toàn diện.",
+   "C": "Đúng nhưng thiếu lịch sử - cụ thể."
+  },
+  "meo": "Liên hệ phổ biến → TOÀN DIỆN + LỊCH SỬ - CỤ THỂ."
  }
 }

@@ -46,6 +46,21 @@
   },
   "meo": "Trước Mác: không triệt để. Từ Mác: triệt để."
  },
+ "211b-03": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật thống nhất và đấu tranh các mặt đối lập",
+  "trang": "122",
+  "bai": "c2-b7",
+  "trich": "Căn cứ vào tính chất của lợi ích cơ bản là đối lập nhau trong mối quan hệ giữa các giai cấp ở một giai đoạn lịch sử nhất định, trong xã hội có mâu thuẫn đối kháng và mâu thuẫn không đối kháng.",
+  "giai_thich": "Giáo trình chỉ nói “trong xã hội có mâu thuẫn đối kháng và mâu thuẫn không đối kháng”, vì loại này dựa trên lợi ích của các giai cấp. Cỏ cây, đất đá không có giai cấp nên không có loại mâu thuẫn này.",
+  "sai": {
+   "A": "Chủ yếu – thứ yếu chia theo vai trò trong từng giai đoạn, có ở mọi lĩnh vực.",
+   "B": "Giáo trình không nêu cách phân loại này.",
+   "C": "Cơ bản – không cơ bản cũng có ở mọi sự vật."
+  },
+  "meo": "Đối kháng là chuyện GIAI CẤP → chỉ trong xã hội."
+ },
  "sd-101": {
   "chuong": 3,
   "muc": "I.2.a",
@@ -63,5 +78,18 @@
    "D": "Phát biểu này đúng nên không chọn: “Công cụ lao động là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất” (tr. 144)."
   },
   "meo": "Người lao động: quyết định nhất. Công cụ lao động: động nhất."
+ },
+ "sd-126": {
+  "chuong": 2,
+  "muc": "II.2.c",
+  "ten_muc": "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+  "trang": "119",
+  "bai": "c2-b6",
+  "trich": "quy luật xã hội chỉ diễn ra thông qua hoạt động có ý thức của con người",
+  "giai_thich": "Giáo trình trả lời thẳng: quy luật xã hội “chỉ diễn ra thông qua hoạt động có ý thức của con người”. Nước tự sôi khi đủ nhiệt, nhưng một cuộc cách mạng không tự nổ ra nếu không có người làm.",
+  "sai": {
+   "A": "Không phải ngẫu nhiên, và luôn cần điều kiện."
+  },
+  "meo": "Tự nhiên: tự diễn ra. Xã hội: phải có NGƯỜI LÀM."
  }
 }
