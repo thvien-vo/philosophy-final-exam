@@ -209,7 +209,8 @@ html:has(dialog[open]){overflow:hidden}
   <div class="ht"><h1>Học chắc lý thuyết, vững tay vào phòng thi</h1>
    <p class="ld">Ôn thi cuối kỳ Triết học Mác – Lênin: học từng bài theo giáo trình bằng vở ghi và sơ đồ tư duy, rồi làm đề trắc nghiệm có tính giờ như trong phòng thi.</p>
    <div class="cta"><a class="btn" href="#ly-thuyet-1">Học lý thuyết</a><a class="btn o" href="#luyen-de">Làm đề ngay</a></div></div>
-  <div class="dev duo"><figure class="lap"><img src="assets/so-do.webp" alt="Sơ đồ tư duy bài Hai nguyên lý của phép biện chứng duy vật" width="1120" height="700" fetchpriority="high"></figure><figure class="pho"><img src="assets/cau-hoi.webp" alt="Câu hỏi trong phòng thi trên điện thoại" width="390" height="800"></figure></div>
+  <div class="dev hb"><figure class="lap"><img src="assets/so-do.webp" alt="Sơ đồ tư duy bài Hai nguyên lý của phép biện chứng duy vật" width="1120" height="700"></figure><figure class="pho"><img src="assets/cau-hoi.webp" alt="Câu hỏi trong phòng thi trên điện thoại" width="390" height="800"></figure>
+   <a class="hbk" href="#ly-thuyet-1"><span class="hb3"><i class="hb-b"></i><i class="hb-p"></i><i class="hb-s"></i><img src="assets/bia-giao-trinh-2021.webp" alt="Bìa Giáo trình Triết học Mác – Lênin, Bộ GD&amp;ĐT" width="800" height="1131" fetchpriority="high"></span></a></div>
  </div></div>
  <div class="wrap"><div class="stats" id="stats"></div></div>
  <div class="wrap">
@@ -832,6 +833,21 @@ a.card:hover,.xc:hover,.lcard:hover{box-shadow:0 0 0 2px #0b2d8c}
 .sr{border-radius:12px}.sr:hover,.sr:focus{background:#fff;border-color:#0b2d8c}
 @media(max-width:860px){.stats{padding-inline:4px}.stats>div{padding-inline:16px}}
 @media(max-width:700px){.lyh{grid-template-columns:minmax(0,1fr);padding-bottom:26px}.lyh .bkf{--w:104px;width:auto;display:flex;align-items:center;gap:40px}.ebar .clock{padding:8px 12px}.lyh .bk{--d:22px}}
+/* ===== quyển giáo trình ở đầu trang chủ ===== */
+.hb{display:grid;justify-items:center;padding-block:6px 18px}
+.hb::before{inset:5% 2% 3% 6%}
+.hb .lap{position:absolute;left:0;top:27%;width:74%;margin:0;z-index:0}
+.hb .pho{position:absolute;right:0;bottom:3%;width:18%;border-width:5px;border-radius:18px;z-index:1}
+.hbk{--w:clamp(290px,27vw,350px);--d:64px;--ry:-17deg;--sh:.5;position:relative;z-index:2;display:block;width:var(--w);margin-left:20px;perspective:2400px;border-radius:6px}
+.hb3{display:block;aspect-ratio:800/1131;position:relative;transform-style:preserve-3d;transform:rotateZ(-1.5deg) rotateY(var(--ry));transition:transform .25s ease-out}
+/* bìa dựng ở cỡ gấp đôi rồi thu lại một nửa để chữ nét trong lớp 3D */
+.hb3 img{position:absolute;left:0;top:0;width:200%;height:200%;max-width:none;transform-origin:0 0;transform:translateZ(calc(var(--d)/2)) scale(.5);border-radius:0 8px 8px 0}
+.hb-s{position:absolute;top:0;bottom:0;right:calc(100% - 1px);width:24px;transform:translateZ(calc(var(--d)/2));border-radius:7px 0 0 7px;background:linear-gradient(90deg,#2c1640 0,#4f2f69 38%,#6d4785 60%,#4a2b63 84%,#2c1640 100%)}
+.hb-p{position:absolute;top:6px;bottom:6px;right:calc(var(--d)/-2 + 4px);width:var(--d);transform:rotateY(90deg);background:linear-gradient(90deg,#fff 0 14%,#6b6455 18%,#fff 22% 36%,#6b6455 40%,#fff 44% 58%,#6b6455 62%,#fff 66% 80%,#6b6455 84%,#fff 88%)}
+.hb-b{position:absolute;inset:0 0 0 -20px;transform:translateZ(calc(var(--d)/-2));background:#4a2b63;border-radius:7px 4px 4px 7px;box-shadow:20px 26px 40px rgb(0 0 0/var(--sh)),6px 8px 14px rgb(0 0 0/var(--sh));transition:box-shadow .25s ease-out}
+@media(hover:hover){.hbk:hover{--ry:-24deg;--sh:.72}}
+@media(max-width:860px){.hb .lap{width:70%;left:2%}.hbk{--w:min(64vw,320px)}}
+@media(max-width:620px){.hb .lap,.hb .pho{display:none}.hbk{--d:46px;margin-left:14px}.hb-s{width:18px}.hb-b{left:-14px}.hb::before{inset:7% 3% 5%}}
 </style>
 <dialog id="palDlg" aria-label="Bảng câu hỏi">
  <div class="drh"><b>Bảng câu hỏi <span id="palN"></span></b><button class="ibtn" id="palX" aria-label="Đóng bảng câu hỏi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
