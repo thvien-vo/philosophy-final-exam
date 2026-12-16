@@ -224,7 +224,7 @@ html:has(dialog[open]){overflow:hidden}
    <li><b>Làm đề chương</b><p>20 câu trong 30 phút. Xem lại câu sai và quay về bài tương ứng.</p><a href="#luyen-de-theo-chuong">Chọn đề theo chương</a></li>
    <li><b>Thi thử</b><p>40 câu trong 50 phút, đủ cả 3 chương theo tỉ lệ đề thật.</p><a href="#luyen-de-thi-thu">Vào thi thử</a></li></ol></section>
   <section class="hs2 gt"><figure class="bkf"><div class="bkw"><div class="bk"><i class="bk-s"></i><i class="bk-p"></i><div class="bk-c"><img src="assets/bia-giao-trinh.webp" alt="Bìa Giáo trình Triết học Mác – Lênin" width="600" height="850" loading="lazy"></div></div></div><figcaption>Giáo trình Triết học Mác – Lênin, Bộ GD&amp;ĐT</figcaption></figure>
-   <div><h2>Giáo trình tham khảo</h2><p>Các bài học trên trang bám theo giáo trình này. Mỗi bài đều ghi mục và số trang để bạn mở sách đối chiếu.</p>
+   <div><h2>Giáo trình tham khảo</h2><p>Các bài học trên trang bám theo giáo trình này. Mỗi bài đều ghi mục và số trang để bạn mở sách đối chiếu. Số trang trong phần giải thích theo giáo trình bản 2019; bản in 2021 có thể lệch đôi chút.</p>
    <p class="note">Câu hỏi được tổng hợp nguyên văn từ đề thi các kỳ và tài liệu ôn tập. Đề cũ không có đáp án chính thức: đáp án và giải thích trên trang do người soạn giải theo giáo trình. Câu có nhãn <b>Đã sửa đáp án</b> là câu mà tài liệu gốc đánh sai; câu có nhãn <b>Nên đối chiếu</b> là câu còn có thể hiểu theo nhiều cách.</p></div></section>
   <section class="end"><div><h2>Bắt đầu từ một bài, hoặc thử ngay một đề</h2><p>Không cần tài khoản. Điểm và tiến độ được lưu trên trình duyệt bạn đang dùng.</p><div class="cta"><a class="btn" href="#ly-thuyet-1">Học bài đầu tiên</a><a class="btn o" href="#de-tt-1">Làm đề thi thử 1</a></div></div><svg viewBox="0 0 320 220" aria-hidden="true"><g stroke="#111" stroke-width="4" stroke-linejoin="round"><rect x="30" y="166" width="220" height="40" rx="5" fill="var(--a)"/><path d="M60 174h190v24H60z" fill="#fff"/><rect x="52" y="126" width="196" height="40" rx="5" fill="var(--b)"/><path d="M52 134h168v24H52z" fill="#fff"/><rect x="40" y="86" width="186" height="40" rx="5" fill="var(--c)"/><path d="M68 94h158v24H68z" fill="#fff"/></g><g stroke="#111" stroke-width="4" stroke-linejoin="round"><path d="M268 206V70l14-30 14 30v136z" fill="var(--c)"/><path d="M268 70l14-30 14 30z" fill="#fff"/><path d="M268 186h28v20h-28z" fill="var(--a)"/></g><circle cx="132" cy="46" r="34" fill="#fff" stroke="#111" stroke-width="4"/><path d="M116 46l12 13 22-26" fill="none" stroke="#12813a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></section>
  </div>
@@ -970,6 +970,19 @@ footer .brand b{color:#fff}footer .logo{background:#fff;border-radius:10px;paddi
 .qi{border-color:var(--k);border-top-width:8px}.qi .qh b{color:var(--k)}.qi .tag{background:var(--k);border-color:var(--k);color:#fff}
 .qi .ro{border-color:var(--k)}.qi .btn.o{border-color:var(--k);color:var(--k);box-shadow:inset 0 -3px 0 var(--k)}.qi .btn.o:hover{background:var(--k);color:#fff}
 .qi.hit{outline-color:#ff7a00}
+/* lời giải thích 4 phần */
+.gx{border-left:0;padding:14px 0 0;margin-top:14px;border-top:2px dashed #0b2d8c;font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+.gx p{margin:0 0 10px;max-width:none}
+.gx .gn{font-size:15px;line-height:1.55;background:#fff;border:2px solid #0b2d8c;color:#0b2d8c;border-radius:10px;padding:9px 13px}
+.gx .gn a{color:#0b2d8c;font-weight:800;text-decoration:underline;text-underline-offset:3px}.gx .gn a:hover{color:#6d22c9}
+.gx blockquote{margin:0 0 12px;border-left:8px solid #ff7a00;background:#fff;color:#111;padding:6px 16px;font-style:italic}
+.gx h5{font:800 16px var(--fh);color:#0b2d8c;margin:14px 0 4px}
+.gx ul{list-style:none;margin:0 0 10px;padding:0}
+.gx li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin:0 0 8px;align-items:start}
+.gx li>b{font:800 14px/28px "Be Vietnam Pro",sans-serif;height:28px;border-radius:8px;text-align:center;color:#fff;background:#c62828}.gx .gd li>b{background:#12813a}
+.gx .gm{background:#fff3c4;color:#111;border-radius:10px;padding:8px 13px}
+.gx .gk{background:#fff;border:2px solid #b98a00;color:#111;border-radius:10px;padding:8px 13px;font-size:16px}
+@media(max-width:600px){.gx{font-size:16px}.gx blockquote{padding:9px 12px}.gx .gk{font-size:15px}}
 #lyLes .exp{border-left-color:var(--k)}
 .fc{border-color:var(--k);border-top-width:8px}.fc small{color:var(--k);font-weight:800}.fc .a{border-top-color:var(--k);color:var(--k)}.h2s{color:var(--k)}
 /* thư viện đề: mỗi loại đề một màu */
@@ -1106,10 +1119,10 @@ function renderHome(){
 }
 function heroTry(){ // một câu thật trong đề cũ để làm thử ngay, không lưu kết quả
  const e=EX['hk211-14h'],i=Math.max(0,e.qs.findIndex(id=>/nôn nóng/.test(D.qs[id].q))),q=D.qs[e.qs[i]];
- $('#hTry').innerHTML='<div class="hd"><span>Thử một câu trong đề thi thật</span><span>'+hk(e)+' · Câu '+(i+1)+'/'+e.qs.length+'</span></div><p class="q tex">'+esc(q.q)+'</p>'+q.o.map((o,k)=>'<button class="o tex" data-k="'+k+'"><b>'+L[k]+'.</b><span>'+esc(o)+'</span></button>').join('')+'<p class="r" aria-live="polite">Chọn một phương án để xem đáp án.</p>';
+ $('#hTry').innerHTML='<div class="hd"><span>Thử một câu trong đề thi thật</span><span>'+hk(e)+' · Câu '+(i+1)+'/'+e.qs.length+'</span></div><p class="q tex">'+esc(q.q)+'</p>'+q.o.map((o,k)=>'<button class="o tex" data-k="'+k+'"><b>'+L[k]+'.</b><span>'+esc(o)+'</span></button>').join('')+'<p class="r" aria-live="polite">Chọn một phương án để xem đáp án.</p><div class="rg"></div>';
  $('#hTry').onclick=ev=>{const b=ev.target.closest('.o');if(!b||b.disabled)return;const k=+b.dataset.k,ok=q.a.includes(k);
   for(const x of $('#hTry').querySelectorAll('.o')){x.disabled=true;if(q.a.includes(+x.dataset.k))x.classList.add('ok');else if(x===b)x.classList.add('x')}
-  $('#hTry .r').innerHTML='<b>'+(ok?'Đúng.':'Chưa đúng, đáp án là '+q.a.map(a=>L[a]).join(', ')+'.')+'</b> '+esc(q.e)+' <a href="#de-'+e.id+'" style="color:var(--navy);font-weight:700">Làm cả đề này</a>'};
+  $('#hTry .r').innerHTML='<b>'+(ok?'Đúng.':'Chưa đúng, đáp án là '+q.a.map(a=>L[a]).join(', ')+'.')+'</b> <a href="#de-'+e.id+'" style="color:var(--navy);font-weight:700">Làm cả đề này</a>';$('#hTry .rg').innerHTML=giai(q)};
 }
 
 /* ---------- điều hướng ---------- */
@@ -1277,6 +1290,18 @@ function zoomSd(sd,dz){
  setZ(sd,Math.max(75,Math.min(130,dz>0?Math.floor(z/10)*10+10:Math.ceil(z/10)*10-10)));drawSd(sd);
 }
 
+/* ---------- lời giải thích dùng chung: xem lại bài, tab câu hỏi thi, thử một câu ---------- */
+function giai(q){
+ const g=q.g;if(!g)return '<div class="exp tex"><b>Giải thích.</b> '+esc(q.e)+'</div>';
+ const ds=(o,c)=>'<ul class="'+c+'">'+Object.entries(o).map(([k,v])=>'<li><b>'+k+'</b><span>'+esc(v)+'</span></li>').join('')+'</ul>';
+ return '<div class="exp gx tex"><p class="gn">📖 <b>Giáo trình Triết học Mác – Lênin (bản 2019, Bộ GD&amp;ĐT)</b> · '+esc(g.n)+' · Bài trên web: <a href="#bai-'+g.b+'">'+esc(LS[g.b].ten)+'</a></p>'+
+ '<blockquote>“'+esc(g.tr)+'”</blockquote>'+
+ (g.kt?'<p class="gk">Giáo trình không ghi trực tiếp ý này; đáp án theo đề thi / cách hiểu phổ biến.</p>':'')+
+ '<h5>Giải thích</h5><p>'+esc(g.gt)+'</p>'+(g.d?'<h5>Vì sao chọn</h5>'+ds(g.d,'gd'):'')+
+ (Object.keys(g.s).length?'<h5>Vì sao không chọn</h5>'+ds(g.s,'gs'):'')+
+ (g.m?'<p class="gm"><b>Mẹo nhớ:</b> '+esc(g.m)+'</p>':'')+(g.k?'<p class="gk">'+esc(g.k)+'</p>':'')+'</div>';
+}
+
 /* ---------- tab câu hỏi thi ---------- */
 function qTab(l){
  const ids=l.qids,n=Math.min(20,ids.length);
@@ -1284,7 +1309,7 @@ function qTab(l){
  return '<div class="qtop"><p>'+ids.length+' câu trong ngân hàng thuộc bài này. Đọc câu hỏi, tự chọn trong đầu rồi bấm <b>Xem đáp án</b>.<br>Luyện nhanh: '+n+' câu ngẫu nhiên · '+String(n*1.5).replace('.',',')+' phút, chấm điểm như đề thật.</p><a class="btn" href="#de-bai-'+l.id+'">Luyện nhanh bài này</a><button class="btn o" data-all="1">Hiện tất cả đáp án</button></div>'+
  ids.map((id,i)=>{const q=D.qs[id];return '<div class="qi" id="q-'+id+'"><div class="qh"><b>Câu '+(i+1)+'</b><span class="tag">'+esc(q.s)+'</span>'+(q.t==='m'?'<span class="tag">Nhiều đáp án</span>':'')+(q.f==='fix'?'<span class="badge fx">Đã sửa đáp án</span>':'')+(q.f==='unsure'?'<span class="badge un">Nên đối chiếu</span>':'')+'</div>'+
   '<p class="qtext tex">'+esc(q.q)+'</p><div class="tex">'+q.o.map((o,k)=>'<div class="ro"'+(q.a.includes(k)?' data-c="1"':'')+'><span class="k">'+L[k]+'</span><span>'+esc(o)+'</span><span class="lb">✓ Đáp án đúng</span></div>').join('')+'</div>'+
-  '<div class="exp tex"><b>Giải thích.</b> '+esc(q.e)+'</div><button class="btn o" data-a="1" aria-expanded="false">Xem đáp án</button></div>'}).join('')+
+  giai(q)+'<button class="btn o" data-a="1" aria-expanded="false">Xem đáp án</button></div>'}).join('')+
  (l.fc.length?'<h2 class="h2s">Tự kiểm tra nhanh</h2><p>Tự trả lời trong đầu rồi bấm vào thẻ để xem đáp án.</p><div class="fcs tex">'+l.fc.map((f,i)=>'<button class="fc"><small>Thẻ '+(i+1)+'</small><span>'+esc(f.q)+'</span><span class="a hide">'+esc(f.a)+'</span></button>').join('')+'</div>':'');
 }
 function openQ(qi,on){qi.classList.toggle('open',on);const b=qi.querySelector('[data-a]');b.textContent=on?'Ẩn đáp án':'Xem đáp án';b.setAttribute('aria-expanded',on)}
@@ -1559,7 +1584,7 @@ function showResult(e,ans,used,auto,label){
    const q=x.q,cls=x.ok?'r':x.na?'n':'w';
    return '<div class="rv '+cls+'"><div class="qh"><b>Câu '+(x.i+1)+'</b><span class="st">'+(x.ok?'Đúng':x.na?'Chưa làm':'Sai')+'</span><span class="tag">Chương '+q.c+'</span>'+(q.f==='fix'?'<span class="badge fx">Đã sửa đáp án</span>':'')+(q.f==='unsure'?'<span class="badge un">Nên đối chiếu</span>':'')+'</div>'+
    '<p class="qtext tex" style="font-size:19px;margin-bottom:10px">'+esc(q.q)+'</p><div class="tex">'+q.o.map((o,k)=>{const ok=q.a.includes(k),ch=x.s.includes(k);const cl=ok?(x.na?' okn':' ok'):ch?' x':'',lb=ok&&ch?'✓ Bạn chọn đúng':ok?'✓ Đáp án đúng':ch?'✗ Bạn chọn sai':'';return '<div class="ro'+cl+'"><span class="k">'+L[k]+'</span><span>'+esc(o)+'</span>'+(lb?'<span class="lb">'+lb+'</span>':'')+'</div>'}).join('')+'</div>'+
-   '<div class="exp tex"><b>Giải thích.</b> '+esc(q.e)+'</div><div class="src">Nguồn: '+esc(q.s)+'</div></div>'}).join('')||'<p>Không có câu nào trong mục này.</p>';
+   giai(q)+'<div class="src">Đề gốc: '+esc(q.s)+'</div></div>'}).join('')||'<p>Không có câu nào trong mục này.</p>';
  };
  draw('all');
  $('#rvTabs').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;for(const x of $('#rvTabs').children)x.setAttribute('aria-selected',x===b);draw(b.dataset.f)};

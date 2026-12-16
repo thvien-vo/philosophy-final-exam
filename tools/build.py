@@ -261,6 +261,47 @@ for lid, ten, gt in BAI:
             warn.append(f'{lid}: CẦN KIỂM TRA:{k.strip()}')
     lessons.append(L)
 
+# ---------------------------------------------------------------- lời giải thích (src/giai_thich/c1..c3.json)
+# Viết một lần cho mỗi câu gốc. Câu trùng ở đề khác có thể xếp phương án theo thứ tự khác,
+# nên chữ cái A/B/C/D được đổi theo nội dung phương án. Không khớp được thì câu đó phải viết riêng.
+GT = {}
+for ch in (1, 2, 3):
+    p = SRC / 'giai_thich' / f'c{ch}.json'
+    if p.exists(): GT.update(json.loads(p.read_text(encoding='utf-8')))
+QB = {q['id']: q for q in Q}
+
+
+def chuan(s):
+    return re.sub(r'[\W_]+', ' ', s.lower()).strip()
+
+
+def giai_thich(q):
+    g = GT.get(q['id'])
+    doi = {c: c for c in 'ABCDEFGH'}
+    if not g:
+        g = GT.get(q['group'])
+        if not g: return None
+        goc = QB[q['group']]
+        moi = {chuan(o): 'ABCDEFGH'[i] for i, o in enumerate(q['opts'])}
+        doi = {'ABCDEFGH'[i]: moi.get(chuan(o)) for i, o in enumerate(goc['opts'])}
+        if None in doi.values() or len(q['opts']) != len(goc['opts']) or \
+                {doi['ABCDEFGH'[a]] for a in goc['ans']} != {'ABCDEFGH'[a] for a in q['ans']}:
+            warn.append(f'{q["id"]}: phương án khác câu gốc {q["group"]}, cần lời giải thích riêng')
+            return None
+    sx = lambda d: dict(sorted((doi[k], v) for k, v in d.items()))
+    r = dict(n=f'Trang {g["trang"]} · Chương {g["chuong"]} · Mục {g["muc"]}: {g["ten_muc"]}', b=g['bai'],
+             tr=g['trich'], gt=g['giai_thich'], s=sx(g['sai']))
+    if g.get('dung'): r['d'] = sx(g['dung'])
+    if g.get('truc_tiep') is False: r['kt'] = 1
+    if g.get('meo'): r['m'] = g['meo']
+    if g.get('ghi_chu'): r['k'] = g['ghi_chu']
+    return r
+
+
+for q in Q:
+    g = giai_thich(q)
+    if g: qs[q['id']]['g'] = g
+
 # ---------------------------------------------------------------- ghi file
 # câu -> bài học; câu trùng giữa các đề đi theo câu đại diện (group)
 q2l = {i: lid for lid, ids in LQ.items() for i in ids}
@@ -269,7 +310,7 @@ data = dict(n=len([q for q in Q if q['group'] == q['id']]), qs=qs, exams=exams, 
 s = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 (ROOT / 'data.json').write_text(s, encoding='utf-8')
 ready = [l for l in lessons if l['ready']]
-print(len(s) // 1024, 'KB ·', len(exams), 'đề ·', len(qs), 'câu ·', f'{len(ready)}/{len(lessons)} bài đã soạn')
+print(len(s) // 1024, 'KB ·', len(exams), 'đề ·', len(qs), 'câu ·', f'{len(ready)}/{len(lessons)} bài đã soạn ·', sum('g' in q for q in qs.values()), 'câu có lời giải thích mới')
 kinds = {}
 for l in ready:
     nd = [x for x in l['sodo'] if x['loai'] == 'so-do']
