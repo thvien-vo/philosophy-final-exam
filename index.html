@@ -693,6 +693,7 @@ footer .fb{padding-right:60px;border-top:2px solid #0b2d8c;margin-top:22px;paddi
 .sr small{display:block;font-size:13.5px;font-weight:700}.sr b{display:block;font-size:17px;line-height:1.35}
 .sr span{display:block;font-size:15px;line-height:1.45}.sr span.tex{font-size:17px}
 .sr mark{padding:0 1px;border-radius:2px}
+button.sr{width:100%;text-align:left;background:none;font:inherit;cursor:pointer}.sr.sgt{color:#0b2d8c;font-weight:800}#sGT progress{display:block;width:calc(100% - 16px);margin:0 8px;height:12px;accent-color:#ff7a00}
 @media(max-width:600px){#sDlg{margin-top:8px;max-height:calc(100dvh - 16px)}}
 /* lên đầu trang, không tìm thấy */
 #toTop{position:fixed;right:20px;bottom:24px;z-index:25;width:48px;height:48px;border:2px solid #0b2d8c;border-radius:12px;background:#fff;color:#111;display:grid;place-items:center;box-shadow:var(--sh)}
@@ -1042,7 +1043,7 @@ body:has(#v-404:not(.hide)) footer{margin-top:0}
  <div class="legend"><span><i style="background:var(--navy);border-color:var(--navy)"></i>Đã làm</span><span><i></i>Chưa làm</span><span><i style="border-radius:50%;background:var(--warn);border-color:var(--warn)"></i>Đánh dấu</span></div>
 </dialog>
 <dialog id="sDlg" aria-label="Tìm kiếm">
- <div class="sh1"><label class="fld"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input id="sQ" type="search" autocomplete="off" placeholder="Tìm bài học, câu hỏi" aria-label="Từ khóa"></label><button class="ibtn" id="sX" aria-label="Đóng tìm kiếm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+ <div class="sh1"><label class="fld"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input id="sQ" type="search" autocomplete="off" placeholder="Tìm bài học, câu hỏi, giáo trình" aria-label="Từ khóa"></label><button class="ibtn" id="sX" aria-label="Đóng tìm kiếm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
  <div id="sRes" aria-live="polite"></div>
 </dialog>
 <style>
@@ -1484,9 +1485,26 @@ function search(){
  const A=find(IDX.l),B=find(IDX.q),M=30,re=x=>x.s>=4?ph:any;
  R.innerHTML=(A.length?'<h3>Bài học ('+A.length+')</h3>'+A.map(x=>'<a class="sr" href="#bai-'+x.o.l.id+'"><small>Chương '+x.o.l.ch+' · Bài '+x.o.l.b+'</small><b>'+hiText(x.o.a,x.o.na,re(x))+'</b><span>'+hiText(x.o.b,x.o.nb,re(x),150)+'</span></a>').join(''):'')+
   (B.length?'<h3>Câu hỏi ('+B.length+')</h3>'+B.slice(0,M).map(x=>'<a class="sr" href="#bai-'+x.o.l.id+'/cau-hoi/'+x.o.id+'"><small>Chương '+x.o.l.ch+' · Bài '+x.o.l.b+' · Câu '+(x.o.i+1)+' · '+esc(D.qs[x.o.id].s)+'</small><span class="tex">'+hiText(x.o.a,x.o.na,re(x))+'</span>'+(T(re(x),x.o.na)?'':'<span class="tex">'+hiText(x.o.b,x.o.nb,re(x),140)+'</span>')+'</a>').join('')+(B.length>M?'<p>Còn '+(B.length-M)+' câu nữa. Gõ thêm từ để thu hẹp.</p>':''):'')||
-  '<p>Không tìm thấy kết quả cho "'+esc(raw)+'". Thử ít từ hơn hoặc từ khác.</p>';
- R.scrollTop=0;
+  '<p>Không có bài học hay câu hỏi nào khớp với "'+esc(raw)+'". Thử ít từ hơn hoặc từ khác.</p>';
+ R.insertAdjacentHTML('beforeend','<div id="sGT"></div>');R.scrollTop=0;timGT(raw);
 }
+/* nhóm "Trong giáo trình": chỉ tìm trong file PDF người dùng đã chọn, chỉ mục nằm trong trình duyệt */
+let TS=null;
+async function timGT(raw){
+ const B=$('#sGT'),con=()=>B.isConnected,h='<h3>Trong giáo trình</h3>';if(document.body.classList.contains('thi'))return;
+ try{
+  TS=TS||await import('./assets/doc-sach/tim-sach.js');
+  if(!await TS.coTep()){if(con())B.innerHTML=h+'<button class="sr sgt" data-gt="">Chọn file giáo trình để tìm trong sách</button>';return}
+  if(!TS.sanSang()){const t=TS.tienDo();B.innerHTML=h+'<p role="status">Đang chuẩn bị tìm kiếm…'+(t?' '+t.xong+'/'+t.tong+' trang':'')+'</p><progress max="'+(t?t.tong:1)+'" value="'+(t?t.xong:0)+'"></progress>';await TS.chuanBi()}
+  if(!con())return;
+  const r=TS.tim(raw),n=r.kq.length;
+  B.innerHTML='<h3>Trong giáo trình'+(n?' ('+n+(r.kieu==='tu'?' trang':'')+')':'')+'</h3>'+(n?(r.kieu==='tu'?'<p>Không thấy nguyên cụm, đây là các trang có đủ các từ.</p>':'')+
+   r.kq.slice(0,5).map((x,k)=>'<button class="sr" data-gt="'+k+'"><small>Trang '+TS.trangIn(x.p)+' · '+esc(TS.noi(x).nho)+'</small><span>'+TS.doan(x,'y')+'</span></button>').join('')+
+   '<button class="sr sgt" data-gt="">Xem tất cả kết quả trong giáo trình</button>':'<p>Giáo trình không có "'+esc(raw)+'".'+(r.goiY?' Sách có cụm "'+esc(r.goiY)+'".':'')+'</p>');
+ }catch(e){console.warn(e);if(con())B.innerHTML=h+'<p>Không tìm được trong giáo trình lúc này.</p>'}
+}
+document.addEventListener('chimuc',e=>{const p=$('#sGT p'),g=$('#sGT progress');if(g){p.textContent='Đang chuẩn bị tìm kiếm… '+e.detail.xong+'/'+e.detail.tong+' trang';g.max=e.detail.tong;g.value=e.detail.xong}});
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-gt]');if(b)moSach({tim:{q:$('#sQ').value.trim(),k:b.dataset.gt===''?null:+b.dataset.gt}})});
 function openSearch(){if(!D||document.body.classList.contains('thi')||$('#sDlg').open)return;if($('#drawer').open)$('#drawer').close();closeModal();ddClose();$('#sDlg').showModal();$('#sQ').focus();$('#sQ').select();search()}
 $('#sQ').oninput=search;
 $('#libQ').oninput=ev=>{lib.q=ev.target.value;drawLib()};

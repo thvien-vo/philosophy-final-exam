@@ -1,5 +1,7 @@
 // Trình đọc giáo trình. File PDF do người dùng tự chọn, chỉ nằm trong IndexedDB của trình duyệt, không gửi đi đâu.
 import { PageFlip } from '../vendor/page-flip/page-flip.module.js';
+import * as TS from './tim-sach.js';
+import { tachTrang } from './chu.js';
 
 const url = p => new URL(p, import.meta.url).href;
 const PDFJS = '../vendor/pdfjs/';
@@ -13,27 +15,10 @@ const ls = {
 const IC = {
   menu: '<path d="M4 6h16M4 12h16M4 18h16"/>', x: '<path d="M5 5l14 14M19 5L5 19"/>', cong: '<path d="M12 5v14M5 12h14"/>', tru: '<path d="M5 12h14"/>',
   trai: '<path d="M15 4l-8 8 8 8"/>', phai: '<path d="M9 4l8 8-8 8"/>', them: '<path stroke-width="3.6" d="M12 5h.01M12 12h.01M12 19h.01"/>',
-  sach: '<path d="M12 6.5C10 4.8 7 4 3 4v14c4 0 7 .8 9 2.5 2-1.7 5-2.5 9-2.5V4c-4 0-7 .8-9 2.5zM12 6.5v14"/>', mui: '<path d="M9 6l6 6-6 6"/>'
+  sach: '<path d="M12 6.5C10 4.8 7 4 3 4v14c4 0 7 .8 9 2.5 2-1.7 5-2.5 9-2.5V4c-4 0-7 .8-9 2.5zM12 6.5v14"/>', mui: '<path d="M9 6l6 6-6 6"/>',
+  kinh: '<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>'
 };
 const ic = k => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + IC[k] + '</svg>';
-
-/* ---------------- kho file trong trình duyệt ---------------- */
-const KHOA = 'triet_book';
-function kho(kieu, viec) {
-  return new Promise((ok, loi) => {
-    const r = indexedDB.open(KHOA, 1);
-    r.onupgradeneeded = () => r.result.createObjectStore('file');
-    r.onerror = () => loi(r.error);
-    r.onsuccess = () => {
-      const db = r.result, t = db.transaction('file', kieu), q = viec(t.objectStore('file'));
-      t.oncomplete = () => { db.close(); ok(q.result) };
-      t.onerror = t.onabort = () => { db.close(); loi(t.error) };
-    };
-  });
-}
-const docFile = () => kho('readonly', s => s.get(KHOA)).catch(() => null);
-const luuFile = v => kho('readwrite', s => s.put(v, KHOA));
-const xoaFile = () => kho('readwrite', s => s.delete(KHOA));
 
 /* ---------------- trạng thái ---------------- */
 let goc, pdfjs, pdf = null, tin = null;   // tin: {name, n, lech, ban: '2019' | 'khac' | 'la'}
@@ -47,9 +32,7 @@ const hep = matchMedia('(max-width:820px)');
 /* Quy đổi trang PDF <-> trang in (cùng cách với trang_in() trong tools/verify_quotes.py: đọc số in ở chân trang).
    Bản 2019: hai số trùng nhau, lech = 0. */
 const inCua = i => i + 1 + tin.lech;
-const pdfCua = so => kep(so - 1 - tin.lech, 0, N - 1);
-// số trang của bản 2019 (mục lục, trích dẫn) -> trang PDF; bản khác số trang nhiều thì ước theo tỉ lệ
-const tu2019 = so => tin.ban !== '2019' && Math.abs(N - 249) > 30 ? kep(Math.round((so - 1) / 248 * (N - 1)), 0, N - 1) : pdfCua(so);
+const pdfCua = so => TS.pdfCua(so, tin), tu2019 = so => TS.tu2019(so, tin);
 const gon = s => s.normalize('NFC').replace(/\s+/g, '').replace(/[–—]/g, '-').toLowerCase();
 const chuCua = async i => { const p = await pdf.getPage(i + 1), t = await p.getTextContent(); return t.items.filter(x => x.str) };
 function soChanTrang(items) {
@@ -81,13 +64,18 @@ function dung() {
   goc.innerHTML =
     '<div class="s-thanh"><button class="s-nut" data-v="muc" aria-label="Mục lục" title="Mục lục" aria-expanded="false" aria-controls="sMuc">' + ic('menu') + '</button>' +
     '<b class="s-ten">Giáo trình Triết học Mác – Lênin</b>' +
+    '<form class="s-tim" role="search" hidden><label class="s-o">' + ic('kinh') + '<input id="sTim" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" maxlength="120" placeholder="Tìm trong giáo trình" aria-label="Tìm trong giáo trình"></label>' +
+    '<button type="button" class="s-dem" data-v="dskq" title="Danh sách kết quả" hidden></button><button type="button" class="s-nut" data-v="kqt" aria-label="Kết quả trước" title="Kết quả trước (Shift+Enter)" disabled>' + ic('trai') + '</button><button type="button" class="s-nut" data-v="kqs" aria-label="Kết quả sau" title="Kết quả sau (Enter)" disabled>' + ic('phai') + '</button>' +
+    '<button type="button" class="s-nut" data-v="xoatim" aria-label="Xóa tìm kiếm" title="Xóa tìm kiếm và bỏ tô vàng (Esc)">' + ic('x') + '</button></form>' +
+    '<button class="s-nut" data-v="tim" aria-label="Tìm trong sách" title="Tìm trong sách (Ctrl+F)">' + ic('kinh') + '</button>' +
     '<form class="s-den"><label for="sDen">Đến trang</label><input id="sDen" inputmode="numeric" autocomplete="off" maxlength="3" aria-label="Đến trang (số trang in)"></form>' +
     '<span class="s-ph"><button class="s-nut" data-v="nho" aria-label="Thu nhỏ" title="Thu nhỏ">' + ic('tru') + '</button><output id="sPt">100%</output><button class="s-nut" data-v="to" aria-label="Phóng to" title="Phóng to">' + ic('cong') + '</button></span>' +
     '<span class="s-tc"><button class="s-nut" data-v="them" aria-label="Tùy chọn file" title="Tùy chọn file" aria-expanded="false">' + ic('them') + '</button><span class="s-menu" hidden><button data-v="doi">Đổi file giáo trình</button><button data-v="xoa">Xóa file khỏi trình duyệt</button></span></span>' +
     '<button class="s-nut s-dong" data-v="dong" aria-label="Đóng sách" title="Đóng sách (Esc)">' + ic('x') + '</button></div>' +
     '<div class="s-ve" hidden><button data-v="dong">' + ic('trai') + 'Quay lại câu hỏi</button><span role="status"></span></div>' +
     '<p class="s-bao" role="status" hidden><span></span><button aria-label="Ẩn thông báo" data-v="anbao">' + ic('x') + '</button></p>' +
-    '<div class="s-than"><nav id="sMuc" class="s-muc" aria-label="Mục lục giáo trình"><div class="s-mt"><b>Mục lục</b><button class="s-nut" data-v="muc" aria-label="Đóng mục lục">' + ic('x') + '</button></div><div class="s-cay"></div></nav><div class="s-phu" data-v="muc"></div>' +
+    '<div class="s-than"><nav id="sMuc" class="s-muc" aria-label="Mục lục và kết quả tìm"><div class="s-mt"><div class="s-tab" role="tablist"><button role="tab" id="sT1" data-v="tabmuc" aria-controls="sCay" aria-selected="true">Mục lục</button><button role="tab" id="sT2" data-v="tabkq" aria-controls="sKq" aria-selected="false">Kết quả tìm</button></div><button class="s-nut" data-v="muc" aria-label="Đóng thanh bên">' + ic('x') + '</button></div>' +
+    '<div class="s-cay" id="sCay" role="tabpanel" aria-labelledby="sT1"></div><div class="s-kq" id="sKq" role="tabpanel" aria-labelledby="sT2" hidden></div></nav><div class="s-phu" data-v="muc"></div>' +
     '<div class="s-san"><button class="s-lat" data-v="truoc" aria-label="Trang trước">' + ic('trai') + '</button>' +
     '<div class="s-khung" tabindex="-1"><div class="s-le"><div class="s-quyen"><div class="s-bia"></div><div class="s-giay"></div></div></div></div>' +
     '<button class="s-lat" data-v="sau" aria-label="Trang sau">' + ic('phai') + '</button></div></div>' +
@@ -100,6 +88,7 @@ function dung() {
     if (!pdf || !v) return ghiSo();
     den(pdfCua(v)); $('#sDen').blur();
   };
+  cuTim();
   $('#sDen').onfocus = e => e.target.select();
   $('#sDen').onblur = ghiSo;
   document.addEventListener('keydown', phim, true);
@@ -125,9 +114,20 @@ function bam(e) {
   else if (v === 'anbao') $('.s-bao').hidden = true;
   else if (v === 'saunay') { pdf ? dongHop() : dong() }
   else if (v === 'giu') dongHop();
-  else if (v === 'xoahan') xoaFile().catch(() => { }).then(() => { boSach(); hopChon('Đã xóa file khỏi trình duyệt.') });
+  else if (v === 'xoahan') TS.xoaFile().catch(() => { }).then(() => { boSach(); TS.datTep(null); hopChon('Đã xóa file khỏi trình duyệt.') });
   else if (v === 'gap') { const li = b.closest('li'); li.classList.toggle('mo'); b.setAttribute('aria-expanded', String(li.classList.contains('mo'))) }
   else if (v === 'toi') toiMuc(b);
+  else if (v === 'tim') moTim();
+  else if (v === 'xoatim') { xoaTim(); $('.s-khung').focus({ preventScroll: true }) }
+  else if (v === 'kqt') nhay(-1);
+  else if (v === 'kqs') nhay(1);
+  else if (v === 'kq') { if (hep.matches) batMuc(false); chonKq(+b.dataset.k) }
+  else if (v === 'themkq') { hienKq += 200; veDs() }
+  else if (v === 'goiy') { $('#sTim').value = b.textContent; timNgay() }
+  else if (v === 'lapkq') timNgay();
+  else if (v === 'tabmuc') batTab(false);
+  else if (v === 'tabkq') batTab(true);
+  else if (v === 'dskq') { if (goc.classList.contains('co-muc') && !$('.s-kq').hidden) batMuc(false); else { batTab(true); batMuc(true) } }
 }
 function phim(e) {
   if (!mo_) return;
@@ -136,9 +136,12 @@ function phim(e) {
     if (!$('.s-menu').hidden) return void ($('.s-menu').hidden = true);
     if (!$('.s-hop').hidden && pdf) return dongHop();
     if (hep.matches && goc.classList.contains('co-muc')) return batMuc(false);
+    if (!$('.s-tim').hidden) { xoaTim(); return $('.s-khung').focus({ preventScroll: true }) }
     return dong();
   }
+  if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'f' && pdf && $('.s-hop').hidden) { e.preventDefault(); e.stopPropagation(); return moTim() }
   if (!pdf || !$('.s-hop').hidden || e.target.matches('input') || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === 'Enter' && kq && !e.target.closest('button')) { e.preventDefault(); return nhay(e.shiftKey ? -1 : 1) }
   const k = { ArrowLeft: () => lat(-1), ArrowRight: () => lat(1), PageUp: () => lat(-1), PageDown: () => lat(1), '+': () => phong(zoom * 1.25), '=': () => phong(zoom * 1.25), '-': () => phong(zoom / 1.25) }[e.key];
   if (k) { e.preventDefault(); e.stopPropagation(); k() }
 }
@@ -171,8 +174,11 @@ async function nhan(file) {
   boSach(); pdf = moi; N = pdf.numPages;
   tin = { name: file.name, ...(await nhanDien()) };
   let luu = true;
-  try { await luuFile({ blob: new Blob([file], { type: 'application/pdf' }), tin }) } catch (e) { luu = false }
+  const t = { blob: new Blob([file], { type: 'application/pdf' }), tin };
+  try { await TS.luuFile(t) } catch (e) { luu = false }
+  TS.datTep(null); TS.datTep(t);
   await dungSach();
+  if (timCho) timTu(); else TS.chuanBi().catch(e => console.warn('Chưa lập được chỉ mục tìm kiếm', e)); // lập sẵn chỉ mục cho lần tìm đầu tiên
   if (!luu) bao('Trình duyệt không cho lưu file (có thể do chế độ ẩn danh). Lần sau bạn cần chọn lại.');
 }
 async function moPdf(blob) {
@@ -185,7 +191,7 @@ async function moPdf(blob) {
   return pdfjs.getDocument({ data: await blob.arrayBuffer(), standardFontDataUrl: url(PDFJS + 'standard_fonts/'), isEvalSupported: false }).promise;
 }
 function boSach() {
-  luot++; boDau();
+  luot++; boDau(); xoaTim();
   for (const i of [...o.keys()]) thaO(i);
   if (pf) { pf.getUI().destroy(); pf = null; $('.s-giay').replaceWith(Object.assign(document.createElement('div'), { className: 's-giay' })) }
   if (pdf) { pdf.destroy(); pdf = null }
@@ -210,7 +216,9 @@ async function dungSach() {
     // StPageFlip chạy vòng requestAnimationFrame mãi mãi; chặn lại và tự vẽ chỉ khi đang lật
     const raf = window.requestAnimationFrame; window.requestAnimationFrame = () => 0;
     try { pf.loadFromHTML(ds) } finally { window.requestAnimationFrame = raf }
-    const r = pf.getRender();
+    const r = pf.getRender(), fc = pf.getFlipController();
+    // chế độ một trang: bản gốc đặt điểm bắt đầu lật lùi ngoài góc trang nên lật lùi không chạy
+    fc.flipPrev = phia => { const R = r.getRect(); fc.flip({ x: R.left + 10, y: phia === 'top' ? 1 : R.height - 2 }) };
     r.clear = function () { // bản gốc ghi style cho mọi trang ở mỗi khung hình
       for (const p of pf.getPageCollection().getPages()) {
         if (p !== this.leftPage && p !== this.rightPage && p !== this.flippingPage && p !== this.bottomPage) { const s = p.getElement().style; if (s.display !== 'none') s.cssText = 'display:none' }
@@ -230,7 +238,7 @@ async function dungSach() {
     pf.on('changeState', e => { doi = e.data !== 'read'; r.timer = performance.now(); thuc(); if (!doi) veGan() });
   }
   zoom = 1; doCo();
-  const i = trich ? await danhDau() : kep(luu - 1, 0, N - 1);
+  const i = trich ? await danhDau() : timCho && timCho.p != null ? timCho.p : kep(luu - 1, 0, N - 1);
   if (l !== luot || !pf || !mo_) return;
   pf.turnToPage(i); trang = pf.getCurrentPageIndex(); doiTrang();
   veCay();
@@ -347,6 +355,7 @@ function veGan() {
   const ds = []; for (let i = a; i <= b; i++) ds.push(i);
   ds.sort((x, y) => Math.min(...t.map(k => Math.abs(k - x))) - Math.min(...t.map(k => Math.abs(k - y))));
   for (const i of ds) ve(i, t.includes(i));
+  toKq();
 }
 function ghiSo() { if (pf) $('#sDen').value = Math.max(1, inCua(thay()[0])) }
 function doiBia() { const b = $('.s-bia').style, m = doc(); b.left = !m && trang === 0 ? '50%' : '-9px'; b.right = !m && N % 2 === 0 && trang === N - 1 ? '50%' : '-9px' }
@@ -481,7 +490,18 @@ async function timTrich(s, a, b) {
   return kt.slice(p, q + 1);
 }
 const but = document.createElement('canvas').getContext('2d');
-function boDau() { if (goc) goc.querySelectorAll('.s-to').forEach(x => x.remove()) }
+function boDau() { if (goc) goc.querySelectorAll('.s-to:not(.kq)').forEach(x => x.remove()) }
+// lớp tô vàng của một trang; dong: [{a, b, y, co}] theo tọa độ PDF, k: số thứ tự kết quả tìm (nếu có)
+function lopTo(v, dong) {
+  const d = document.createElement('div'); d.className = 's-to';
+  for (const x of dong) {
+    const [x1, y1, x2, y2] = v.convertToViewportRectangle([x.a - 1, x.y - x.co * .24, x.b + 1, x.y + x.co * .8]), u = document.createElement('u');
+    u.style.cssText = `left:${Math.min(x1, x2) / v.width * 100}%;top:${Math.min(y1, y2) / v.height * 100}%;width:${Math.abs(x2 - x1) / v.width * 100}%;height:${Math.abs(y2 - y1) / v.height * 100}%`;
+    if (x.k != null) u.dataset.k = x.k;
+    d.append(u);
+  }
+  return d;
+}
 // tô câu trích, trả về trang PDF cần mở
 async function danhDau() {
   const t = trich, dau = tu2019(t.dau), cuoi = Math.max(dau, tu2019(t.cuoi)), l = luot; boDau();
@@ -500,12 +520,7 @@ async function danhDau() {
   }
   for (const i of new Set(dong.map(x => x.i))) {
     const v = (await pdf.getPage(i + 1)).getViewport({ scale: 1 }); if (l !== luot || !pf) return dau;
-    const d = document.createElement('div'); d.className = 's-to';
-    for (const x of dong) if (x.i === i) {
-      const [x1, y1, x2, y2] = v.convertToViewportRectangle([x.a - 1, x.y - x.co * .24, x.b + 1, x.y + x.co * .8]), u = document.createElement('u');
-      u.style.cssText = `left:${Math.min(x1, x2) / v.width * 100}%;top:${Math.min(y1, y2) / v.height * 100}%;width:${Math.abs(x2 - x1) / v.width * 100}%;height:${Math.abs(y2 - y1) / v.height * 100}%`; d.append(u);
-    }
-    pf.getPage(i).getElement().append(d);
+    pf.getPage(i).getElement().append(lopTo(v, dong.filter(x => x.i === i)));
   }
   const a = ds[0].i, b = ds[ds.length - 1].i;
   noi.textContent = 'Câu trích tô vàng ở trang ' + inCua(a) + (b > a ? ' và ' + inCua(b) : '');
@@ -513,9 +528,7 @@ async function danhDau() {
 }
 
 /* ---------------- mục lục ---------------- */
-async function napMucLuc() { if (!mucLuc.length) mucLuc = await (await fetch(url('muc-luc.json'))).json() }
-const cap = m => !m[1] ? 0 : m[1].split('.').length + (m[1].endsWith('*') ? 1 : 0);
-const so_ = m => !m[1] ? (m[0] ? 'Chương ' + m[0] + '.' : '') : m[1].endsWith('*') ? '•' : m[1].split('.').pop() + '.';
+const cap = TS.cap, so_ = TS.soMuc;
 function veCay() {
   const c = $('.s-cay'); if (c.firstChild) return;
   const dong = (m, k, con) => '<li data-c="' + m[0] + '"><div class="s-d c' + cap(m) + '">' + (con ? '<button class="s-gap" data-v="gap" aria-expanded="false" aria-label="Mở các mục con">' + ic('mui') + '</button>' : '<span class="s-gap"></span>') +
@@ -561,19 +574,147 @@ function toMuc() {
   const x = goc.querySelector('[data-k="' + k + '"]'), c = $('.s-cay');
   if (x && goc.classList.contains('co-muc')) { const a = x.getBoundingClientRect(), r = c.getBoundingClientRect(); if (a.top < r.top + 40 || a.bottom > r.bottom - 40) c.scrollTop += a.top - r.top - r.height / 3 }
 }
-function batMuc(on) {
+function batMuc(on, tam) {               // tam: mở để xem kết quả tìm, không ghi nhớ
   goc.classList.toggle('co-muc', on);
   $('.s-thanh [data-v=muc]').setAttribute('aria-expanded', String(on));
   $('#sMuc').inert = !on;
-  if (!hep.matches) { ls.set('toc', on); if (pf && mo_) doCo() }
+  if (!hep.matches) { if (!tam) ls.set('toc', on); if (pf && mo_) doCo() }
   if (on) toMuc();
+}
+
+/* ---------------- tìm trong sách ---------------- */
+let kq = null, kieuKq = '', chonK = -1, hienKq = 200, luotTim = 0, henTim = 0, tuMo = false, timCho = null; // timCho: {q, k, p} khi mở từ ô tìm kiếm chung
+const lop = new Map();                    // trang đã tô: i -> việc tô (Promise)
+const boDauChu = () => ls.get('khongdau', true);
+function cuTim() {
+  const f = $('.s-tim'), q = $('#sTim');
+  f.onsubmit = e => e.preventDefault();
+  q.oninput = () => { clearTimeout(henTim); henTim = setTimeout(timNgay, 180) };
+  q.onkeydown = e => {
+    if (e.key !== 'Enter' || e.isComposing) return;
+    e.preventDefault(); const lui = e.shiftKey;
+    Promise.resolve(q.value.trim() !== q.dataset.q ? timNgay() : 0).then(() => { if (!kq) return; if (hep.matches) { batMuc(false); q.blur() } nhay(lui ? -1 : 1) });
+  };
+  document.addEventListener('chimuc', e => { const t = $('.s-kq .s-tien'); if (mo_ && t) t.innerHTML = tienTrinh(e.detail) });
+  $('.s-kq').onchange = e => { if (e.target.id === 'sDau') { ls.set('khongdau', e.target.checked); timNgay().then(() => $('#sDau') && $('#sDau').focus()) } };
+}
+const tienTrinh = t => '<b>Đang chuẩn bị tìm kiếm… ' + (t ? t.xong + '/' + t.tong + ' trang' : '') + '</b><progress max="' + (t ? t.tong : 1) + '" value="' + (t ? t.xong : 0) + '"></progress>';
+function batTab(tim) {
+  $('.s-cay').hidden = tim; $('.s-kq').hidden = !tim;
+  $('#sT1').setAttribute('aria-selected', String(!tim)); $('#sT2').setAttribute('aria-selected', String(tim));
+  if (tim && !$('.s-kq').firstChild) veDs();
+  if (!tim) toMuc();
+}
+function moTim() {
+  if (!pdf) return;
+  $('.s-tim').hidden = false; goc.classList.add('co-tim');
+  const q = $('#sTim'); q.focus(); q.select();
+  if (!TS.sanSang()) timNgay();            // lần đầu: lập chỉ mục ngay khi mở ô tìm
+}
+function moDs() { batTab(true); if (!goc.classList.contains('co-muc')) { tuMo = true; batMuc(true, true) } }
+function xoaTim() {
+  clearTimeout(henTim); luotTim++; kq = null; kieuKq = ''; chonK = -1; boTo();
+  const q = $('#sTim'); q.value = ''; q.dataset.q = ''; $('.s-tim').hidden = true; goc.classList.remove('co-tim'); $('.s-kq').innerHTML = '';
+  batTab(false); dem();
+  if (tuMo) { tuMo = false; batMuc(false, true) }
+}
+function boTo() { lop.clear(); goc.querySelectorAll('.s-to.kq').forEach(x => x.remove()) }
+function dem() {
+  const n = kq ? kq.length : 0, d = $('.s-dem');
+  d.hidden = !n; d.textContent = (chonK < 0 ? '–' : chonK + 1) + '/' + n;
+  $('[data-v=kqt]').disabled = $('[data-v=kqs]').disabled = !n;
+}
+async function timNgay() {
+  clearTimeout(henTim);
+  const o = $('#sTim'), q = o.value.trim(), l = ++luotTim; o.dataset.q = q;
+  kq = null; kieuKq = ''; chonK = -1; hienKq = 200; boTo(); dem();
+  if (!TS.sanSang()) {
+    moDs(); $('.s-kq').innerHTML = '<div class="s-tien" role="status">' + tienTrinh(TS.tienDo()) + '</div>';
+    try { await TS.chuanBi() } catch (e) {
+      console.warn(e); if (l === luotTim) $('.s-kq').innerHTML = '<p class="s-loi" role="alert">Không chuẩn bị được phần tìm kiếm.</p><p>Trình duyệt có thể đã quá cũ. Hãy cập nhật trình duyệt rồi thử lại.</p><button class="s-phu2" data-v="lapkq">Thử lại</button>';
+      return;
+    }
+    if (l !== luotTim || !mo_ || !pdf) return;
+  }
+  if (!q) return veDs();
+  const r = TS.tim(q, boDauChu()); kieuKq = r.kieu; if (r.kq.length) kq = r.kq;
+  kq && (kq.soTrang = r.soTrang); veDs(r.goiY); moDs(); dem(); toKq();
+}
+// mở sách từ ô tìm kiếm chung
+async function timTu() {
+  const t = timCho; timCho = null; if (!t || !pf) return;
+  $('.s-tim').hidden = false; goc.classList.add('co-tim'); $('#sTim').value = t.q; ls.set('khongdau', true);
+  await timNgay();
+  if (t.k != null && kq && kq[t.k]) { if (hep.matches) batMuc(false); await chonKq(t.k) }
+}
+function veDs(goiY) {
+  const c = $('.s-kq'), q = $('#sTim').value.trim(); let h = '';
+  const tuy = '<label class="s-dau"><input type="checkbox" id="sDau"' + (boDauChu() ? ' checked' : '') + '>Không phân biệt dấu</label>';
+  if (kq) {
+    const n = kq.length;
+    h = '<div class="s-tong"><p role="status">' + (kieuKq === 'tu' ? '<span>Không thấy nguyên cụm, đây là các trang có đủ các từ.</span><b>Tìm thấy ' + n + ' trang</b>' : '<b>Tìm thấy ' + n + ' kết quả trên ' + kq.soTrang + ' trang</b>') + '</p>' + tuy + '</div>';
+    let ch = null, mu = null;
+    for (let k = 0; k < Math.min(n, hienKq); k++) {
+      const x = TS.noi(kq[k]);
+      if (x.chuong !== ch) { ch = x.chuong; mu = null; h += '<h3 data-c="' + (kq[k].m >= 0 ? mucLuc[kq[k].m][0] : 0) + '">' + esc(ch) + '</h3>' }
+      if (x.muc !== mu) { mu = x.muc; if (mu) h += '<h4>' + esc(mu) + '</h4>' }
+      h += '<button class="s-k" data-v="kq" data-k="' + k + '"><small><b>Trang ' + TS.trangIn(kq[k].p) + '</b> · ' + esc(x.nho) + '</small><span>' + TS.doan(kq[k]) + '</span></button>';
+    }
+    if (n > hienKq) h += '<button class="s-phu2 s-them" data-v="themkq">Hiện thêm kết quả (còn ' + (n - hienKq) + ')</button>';
+  } else if (kieuKq === 'khong') h = '<div class="s-tong"><p role="status"><b>Không tìm thấy “' + esc(q) + '” trong giáo trình.</b></p>' + (goiY ? '<p>Sách có cụm <button class="s-goiy" data-v="goiy">' + esc(goiY) + '</button></p>' : '<p>Thử ít từ hơn hoặc cách viết khác.</p>') + tuy + '</div>';
+  else h = '<div class="s-tong"><p>' + (q ? 'Gõ ít nhất 2 chữ cái.' : 'Gõ từ khóa vào ô tìm ở thanh trên cùng. Có thể gõ không dấu, ví dụ: luc luong san xuat.') + '</p>' + tuy + '</div>';
+  const cuon = chonK >= 0 ? c.scrollTop : 0; c.innerHTML = h; c.scrollTop = cuon; danhChon();
+}
+function danhChon() {
+  const c = $('.s-kq'); for (const x of c.querySelectorAll('[aria-current]')) x.removeAttribute('aria-current');
+  for (const u of goc.querySelectorAll('.s-to.kq u')) u.classList.toggle('chon', +u.dataset.k === chonK);
+  const b = chonK >= 0 && c.querySelector('[data-k="' + chonK + '"]'); if (!b) return;
+  b.setAttribute('aria-current', 'true');
+  const a = b.getBoundingClientRect(), r = c.getBoundingClientRect(); if (a.top < r.top + 8 || a.bottom > r.bottom - 8) c.scrollTop += a.top - r.top - r.height / 3;
+}
+function nhay(d) {
+  if (!kq) return;
+  let k = chonK + d;
+  if (chonK < 0) { const t = trang; k = kq.findIndex(r => r.p >= t); if (d < 0) k = (k < 0 ? kq.length : k) - 1; else if (k < 0) k = 0 } // lần đầu: từ trang đang đọc
+  return chonKq((k + kq.length) % kq.length);
+}
+async function chonKq(k) {
+  if (!kq || !kq[k] || !pf) return;
+  chonK = k; dem(); if (k >= hienKq) { hienKq = Math.ceil((k + 1) / 200) * 200; veDs() }
+  const i = kq[k].p, l = luotTim; await toTrang(i); if (l !== luotTim || chonK !== k || !pf) return;
+  danhChon(); await den(i);
+  const u = goc.classList.contains('phong') && pf && pf.getPage(i).getElement().querySelector('.kq .chon'), K = $('.s-khung'); // đang phóng to: đưa chỗ tô vào giữa khung
+  if (u) { const a = u.getBoundingClientRect(), r = K.getBoundingClientRect(); K.scrollLeft += a.left + a.width / 2 - r.left - r.width / 2; K.scrollTop += a.top - r.top - r.height / 2.5 }
+}
+// tô mọi chỗ khớp ở các trang đang thấy và trang kề bên (để lúc lật đã có sẵn màu)
+async function toKq() { if (!kq) return; const t = thay(); for (const i of [...t, t[t.length - 1] + 1, t[0] - 1, t[t.length - 1] + 2, t[0] - 2]) if (i >= 0 && i < N) await toTrang(i) }
+async function toTrang(i) {
+  const l = luotTim; if (!kq || lop.has(i)) return lop.get(i);
+  const ds = TS.choTo(kq, i); if (!ds.length) return void lop.set(i, null);
+  const viec = (async () => {
+    const p = await pdf.getPage(i + 1), c = tachTrang((await p.getTextContent()).items), dong = [];
+    if (l !== luotTim || !pf) return;
+    for (const d of ds) {
+      const mau = new Map(); for (const q of (d.f ? c.chan : c.than).vt.slice(d.a, d.b)) if (q) { const m = mau.get(q.x); if (m) m.b = q.k; else mau.set(q.x, { a: q.k, b: q.k }) }
+      let cu = null;
+      for (const [x, m] of mau) {
+        but.font = x.co + 'px "Times New Roman",Times,serif';
+        const ca = but.measureText(x.s).width || 1, f = n => x.x + but.measureText(x.s.slice(0, n)).width / ca * x.rong, a = f(m.a), b = f(m.b + 1);
+        if (cu && Math.abs(cu.y - x.y) < 2 && a - cu.b < x.co * 3) cu.b = Math.max(cu.b, b); else dong.push(cu = { a, b, y: x.y, co: x.co, k: d.k });
+      }
+    }
+    const e = lopTo(p.getViewport({ scale: 1 }), dong); e.classList.add('kq'); pf.getPage(i).getElement().append(e);
+    for (const u of e.children) u.classList.toggle('chon', +u.dataset.k === chonK);
+  })().catch(e => { if (l === luotTim) lop.delete(i); if (pdf) console.warn('Không tô được trang', i + 1, e) });
+  lop.set(i, viec); return viec;
 }
 
 /* ---------------- mở, đóng ---------------- */
 const nen = () => [...document.body.children].filter(x => x !== goc && !/^(SCRIPT|STYLE|LINK)$/.test(x.tagName));
 let cssXong = null;
 export const dangMo = () => mo_;
-/** opts.lessons: danh sách bài của web; opts.trich: {tr: câu trích, dau, cuoi: trang in bản 2019, ve(): chạy khi đóng sách để về câu hỏi} */
+/** opts.lessons: danh sách bài của web; opts.trich: {tr: câu trích, dau, cuoi: trang in bản 2019, ve(): chạy khi đóng sách để về câu hỏi};
+    opts.tim: {q: từ khóa, k: thứ tự kết quả cần mở (bỏ trống: chỉ hiện danh sách)} */
 export async function mo(opts = {}) {
   if (mo_) return;
   mo_ = true;
@@ -583,7 +724,8 @@ export async function mo(opts = {}) {
   try { await cssXong } catch (e) { cssXong = null; mo_ = false; throw e }
   if (!goc) dung();
   bai = (opts.lessons || []).map(l => ({ id: l.id, ch: l.ch, b: l.b, ten: l.ten, tr: +(l.gt.match(/tr\.\s*(\d+)/) || [])[1] })).filter(b => b.tr);
-  trich = opts.trich || null;
+  trich = opts.trich || null; timCho = null;
+  if (opts.tim) { timCho = { ...opts.tim }; if (timCho.k != null && TS.sanSang()) { const r = TS.tim(timCho.q).kq[timCho.k]; if (r) timCho.p = r.p } }
   $('.s-ve').hidden = !trich; $('.s-ve span').textContent = '';
   goc.hidden = false; document.documentElement.classList.add('sach-mo');
   for (const x of nen()) x.inert = true;
@@ -591,19 +733,20 @@ export async function mo(opts = {}) {
   batMuc(!hep.matches && ls.get('toc', innerWidth >= 1400));
   document.dispatchEvent(new CustomEvent('sach', { detail: true }));
   try {
-    await napMucLuc();
+    mucLuc = await TS.napMucLuc();
     if (pdf) { // file đã mở từ trước trong phiên này
       zoom = 1; doCo();
       if (trich) { const l = ++luot, i = await danhDau(); if (l !== luot || !pf || !mo_) return; pf.turnToPage(i); trang = pf.getCurrentPageIndex() }
-      doiTrang();
-      return $('.s-khung').focus({ preventScroll: true });
+      else if (timCho && timCho.p != null) { pf.turnToPage(timCho.p); trang = pf.getCurrentPageIndex() }
+      doiTrang(); $('.s-khung').focus({ preventScroll: true });
+      return timTu();
     }
     hopCho('Đang mở sách…');
-    const f = await docFile();
+    const f = await TS.docFile();
     if (!f) return hopChon();
     try { pdf = await moPdf(f.blob) } catch (e) { return hopChon('Không mở được file đã lưu. Hãy chọn lại file.') }
-    N = pdf.numPages; tin = f.tin;
-    if (mo_) await dungSach();
+    N = pdf.numPages; tin = f.tin; TS.datTep(f);
+    if (mo_) { await dungSach(); if (mo_) await timTu() }
   } catch (e) { console.error(e); if (mo_) moHop('<h2>Không mở được trình đọc</h2><p>Hãy kiểm tra mạng rồi thử lại.</p><div class="s-hn"><button class="s-chinh" data-v="dong">Đóng</button></div>') }
 }
 function an() {
@@ -615,7 +758,7 @@ function an() {
   document.documentElement.classList.remove('sach-mo');
   for (const x of nen()) x.inert = false;
   document.dispatchEvent(new CustomEvent('sach', { detail: false }));
-  const v = trich && trich.ve; trich = null; boDau();
+  const v = trich && trich.ve; trich = null; boDau(); xoaTim(); timCho = null;
   if (v) return v();
   const b = document.getElementById('bSach'); if (b) b.focus({ preventScroll: true });
 }
