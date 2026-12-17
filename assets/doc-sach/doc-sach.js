@@ -123,7 +123,6 @@ function bam(e) {
   else if (v === 'kqs') nhay(1);
   else if (v === 'kq') { if (hep.matches) batMuc(false); chonKq(+b.dataset.k) }
   else if (v === 'themkq') { hienKq += 200; veDs() }
-  else if (v === 'goiy') { $('#sTim').value = b.textContent; timNgay() }
   else if (v === 'lapkq') timNgay();
   else if (v === 'tabmuc') batTab(false);
   else if (v === 'tabkq') batTab(true);
@@ -638,7 +637,7 @@ async function timNgay() {
   }
   if (!q) return veDs();
   const r = TS.tim(q, boDauChu()); kieuKq = r.kieu; if (r.kq.length) kq = r.kq;
-  kq && (kq.soTrang = r.soTrang); veDs(r.goiY); moDs(); dem(); toKq();
+  kq && (kq.soTrang = r.soTrang); veDs(); moDs(); dem(); toKq();
 }
 // mở sách từ ô tìm kiếm chung
 async function timTu() {
@@ -647,7 +646,7 @@ async function timTu() {
   await timNgay();
   if (t.k != null && kq && kq[t.k]) { if (hep.matches) batMuc(false); await chonKq(t.k) }
 }
-function veDs(goiY) {
+function veDs() {
   const c = $('.s-kq'), q = $('#sTim').value.trim(); let h = '';
   const tuy = '<label class="s-dau"><input type="checkbox" id="sDau"' + (boDauChu() ? ' checked' : '') + '>Không phân biệt dấu</label>';
   if (kq) {
@@ -661,7 +660,7 @@ function veDs(goiY) {
       h += '<button class="s-k" data-v="kq" data-k="' + k + '"><small><b>Trang ' + TS.trangIn(kq[k].p) + '</b> · ' + esc(x.nho) + '</small><span>' + TS.doan(kq[k]) + '</span></button>';
     }
     if (n > hienKq) h += '<button class="s-phu2 s-them" data-v="themkq">Hiện thêm kết quả (còn ' + (n - hienKq) + ')</button>';
-  } else if (kieuKq === 'khong') h = '<div class="s-tong"><p role="status"><b>Không tìm thấy “' + esc(q) + '” trong giáo trình.</b></p>' + (goiY ? '<p>Sách có cụm <button class="s-goiy" data-v="goiy">' + esc(goiY) + '</button></p>' : '<p>Thử ít từ hơn hoặc cách viết khác.</p>') + tuy + '</div>';
+  } else if (kieuKq === 'khong') h = '<div class="s-tong"><p role="status"><b>Không tìm thấy “' + esc(q) + '” trong giáo trình.</b></p>' + tuy + '</div>';
   else h = '<div class="s-tong"><p>' + (q ? 'Gõ ít nhất 2 chữ cái.' : 'Gõ từ khóa vào ô tìm ở thanh trên cùng. Có thể gõ không dấu, ví dụ: luc luong san xuat.') + '</p>' + tuy + '</div>';
   const cuon = chonK >= 0 ? c.scrollTop : 0; c.innerHTML = h; c.scrollTop = cuon; danhChon();
 }

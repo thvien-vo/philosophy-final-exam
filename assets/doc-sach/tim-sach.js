@@ -139,7 +139,6 @@ function mucCua(x, i) {
 /**
  * Trả về { kieu, kq, soTrang }.
  * kieu: 'ngan' (từ khóa quá ngắn) | 'cum' (khớp cả cụm) | 'tu' (không có nguyên cụm: mỗi kết quả là một trang có đủ các từ) | 'khong'.
- * goiY: khi 'khong', một phần của cụm mà sách có.
  * Mỗi kết quả: { p: trang PDF từ 0, a, b: từ đầu và từ cuối, o: [[từ đầu, từ cuối]…] các chỗ cần tô, them: các chỗ khớp khác trên trang, m: mục }.
  */
 export function tim(q, boDau = true) {
@@ -160,11 +159,7 @@ export function tim(q, boDau = true) {
   const do_ = [...dung_.slice(0, -1), boDau ? co(k => k.startsWith(t[n - 1])) : Uint8Array.from(x.tu, k => k.toLowerCase().startsWith(cuoi))];
   let kieu = 'cum', kq = cum(dung_); if (!kq.length) kq = cum(do_);
   if (!kq.length && n > 1) { kieu = 'tu'; kq = duTu(x, dung_, t); if (!kq.length) kq = duTu(x, do_, t) }
-  if (!kq.length) {                        // gợi ý phần dài nhất của cụm có trong sách
-    const g = tachTu(q);
-    for (let d = n - 1; d > 1; d--) for (let i = 0; i + d <= n; i++) { const c = g.slice(i, i + d).join(' '), r = tim(c, boDau); if (r.kieu === 'cum') return { kieu: 'khong', kq, soTrang: 0, goiY: c } }
-    return { kieu: 'khong', kq, soTrang: 0 };
-  }
+  if (!kq.length) return { kieu: 'khong', kq, soTrang: 0 };
   kq.sort((a, b) => a.p - b.p || a.a - b.a);
   for (const r of kq) r.m = mucCua(x, r.a);
   return { kieu, kq, soTrang: new Set(kq.map(r => r.p)).size };

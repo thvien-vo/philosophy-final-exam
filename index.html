@@ -1500,7 +1500,7 @@ async function timGT(raw){
   const r=TS.tim(raw),n=r.kq.length;
   B.innerHTML='<h3>Trong giáo trình'+(n?' ('+n+(r.kieu==='tu'?' trang':'')+')':'')+'</h3>'+(n?(r.kieu==='tu'?'<p>Không thấy nguyên cụm, đây là các trang có đủ các từ.</p>':'')+
    r.kq.slice(0,5).map((x,k)=>'<button class="sr" data-gt="'+k+'"><small>Trang '+TS.trangIn(x.p)+' · '+esc(TS.noi(x).nho)+'</small><span>'+TS.doan(x,'y')+'</span></button>').join('')+
-   '<button class="sr sgt" data-gt="">Xem tất cả kết quả trong giáo trình</button>':'<p>Giáo trình không có "'+esc(raw)+'".'+(r.goiY?' Sách có cụm "'+esc(r.goiY)+'".':'')+'</p>');
+   '<button class="sr sgt" data-gt="">Xem tất cả kết quả trong giáo trình</button>':'<p>Không tìm thấy “'+esc(raw)+'” trong giáo trình.</p>');
  }catch(e){console.warn(e);if(con())B.innerHTML=h+'<p>Không tìm được trong giáo trình lúc này.</p>'}
 }
 document.addEventListener('chimuc',e=>{const p=$('#sGT p'),g=$('#sGT progress');if(g){p.textContent='Đang chuẩn bị tìm kiếm… '+e.detail.xong+'/'+e.detail.tong+' trang';g.max=e.detail.tong;g.value=e.detail.xong}});

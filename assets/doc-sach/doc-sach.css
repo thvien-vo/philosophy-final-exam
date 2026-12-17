@@ -91,7 +91,6 @@ html.sach-mo{overflow:hidden}
 .s-k small{display:block;font-size:13.5px;line-height:1.4;font-weight:600;color:#0b2d8c;margin-bottom:3px}.s-k span{display:block;font-size:15px;line-height:1.5}
 #sach .s-k:hover{border-color:#0b2d8c}#sach .s-k[aria-current]{background:#fff3c4;border-color:#ff7a00}
 .s-kq mark{background:#ffe14d;color:#111;font-weight:800;border-radius:2px;padding:0 1px}
-#sach .s-goiy{border:0;background:none;color:#0b2d8c;font-weight:800;text-decoration:underline;padding:4px 2px}
 .s-them{width:100%;margin-top:12px}.s-tien{padding:18px 8px}.s-tien b{display:block;margin-bottom:10px;font-variant-numeric:tabular-nums}.s-kq .s-loi{margin:14px 0}
 .s-tien progress{display:block;width:100%;height:14px;accent-color:#ff7a00}
 .s-cay{flex:1;overflow:auto;overscroll-behavior:contain;padding:8px 8px 96px}
